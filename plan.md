@@ -1,6 +1,6 @@
 # Wall-to-wall driving project plan
 
-*Revised 2026-12-16 to include the pilot and full-area test runs. Results, run times and caveats are in [REPORT.md](REPORT.md).*
+*Results, run times and caveats are in [REPORT.md](REPORT.md).*
 
 ## Goal and test area
 
