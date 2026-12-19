@@ -1,0 +1,11 @@
+area,stage,start,end,wall_s,note
+full,"1 network build, reachability, audit",2026-12-14T12:22:58,2026-12-14T12:23:35,36.6,
+full,2 baseline route + validation,2026-12-14T12:23:35,2026-12-14T12:33:43,607.7,search limit 600s
+full,2b 1x repeat-cost run,2026-12-14T12:33:43,2026-12-14T12:43:47,604.9,search limit 600s
+full,2c open-route run,2026-12-14T12:43:47,2026-12-14T12:48:52,304.9,search limit 300s
+full,2d no-freeway scope run,2026-12-14T12:48:52,2026-12-14T12:53:57,304.9,search limit 300s
+full,"4 driver handoff (GPX, maneuvers, maps)",2026-12-14T12:53:57,2026-12-14T12:53:59,1.9,
+full,5 omission scenario 99% floor,2026-12-14T12:53:59,2026-12-14T13:04:08,608.5,greedy 6s + rerun limit 600s
+full,5 omission scenario 95% floor,2026-12-14T13:04:08,2026-12-14T13:14:21,613.7,greedy 12s + rerun limit 600s
+full,3 exceptions table + maps,2026-12-14T13:14:21,2026-12-14T13:14:24,3.1,
+full,total,2026-12-14T12:22:58,2026-12-14T13:14:24,3086.2,whole run

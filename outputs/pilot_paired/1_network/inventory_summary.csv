@@ -1,0 +1,17 @@
+status,reason,highway,in_area_km
+eligible,,residential,5.083387418684763
+eligible,,motorway,3.571638023183809
+eligible,,motorway_link,2.5038648073818877
+eligible,,tertiary,2.1322351383787943
+eligible,,primary,0.9571992924421223
+eligible,,secondary,0.701900800015616
+eligible,,unclassified,0.46671256573881115
+eligible,,primary_link,0.30103650622592654
+excluded,"service road, access=private",service,1.99947943842996
+excluded,access=no,motorway_link,0.16665946971655954
+excluded,"service road, access=no",service,0.14641909457573235
+excluded,highway=construction (not open),construction,0.011426108401180673
+review,service=parking_aisle,service,3.19930374819202
+review,service=driveway,service,1.6644333874014852
+review,service road (unclassified access),service,1.6018553081623388
+review,service=alley,service,1.4516788436993384

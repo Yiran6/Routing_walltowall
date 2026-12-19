@@ -1,0 +1,867 @@
+seg_id,unit_id,divided_pair,osm_way_id,name,highway,length_m,passes,unit_covered
+17,17,False,4848787,,motorway_link,348.0355771162736,2,True
+18,18,False,4856784,1st Avenue South,motorway,68.43800772445373,3,True
+20,20,False,4856789,,trunk_link,108.13037087040378,1,True
+21,21,False,4856796,West Marginal Way South,motorway,10.70000000001413,3,True
+22,22,True,4856796,West Marginal Way South,motorway,50.99999999981219,3,True
+23,23,True,4856796,West Marginal Way South,motorway,21.669901389823924,3,True
+24,24,False,4856798,,motorway_link,120.80142558219913,2,True
+31,31,False,6316547,,motorway_link,182.202849253395,1,True
+32,32,False,6317736,,motorway_link,167.20186380941684,1,True
+33,33,False,6320004,,motorway_link,192.23207682943678,3,True
+42,42,False,6328622,,motorway_link,171.3359588893852,2,True
+43,43,False,6328930,,motorway_link,355.4329999996026,1,True
+62,62,False,6333701,,motorway_link,98.98600000014603,1,True
+73,73,False,6336341,,motorway_link,219.05312569560326,2,True
+74,74,False,6336343,,motorway_link,156.06558198385284,2,True
+82,82,False,6339539,2nd Avenue Southwest,residential,127.28615255105862,2,True
+185,185,False,6347533,3rd Avenue South,unclassified,127.72921589508559,1,True
+189,189,False,6347537,3rd Avenue South,residential,55.570047266557744,2,True
+194,194,False,6347544,3rd Avenue South,residential,1.1255647852665285,2,True
+195,195,False,6347544,3rd Avenue South,residential,204.11051623723844,2,True
+229,229,False,6347778,South Morgan Street,residential,219.8992218104638,1,True
+230,230,False,6347778,South Morgan Street,residential,25.90999999996521,1,True
+236,236,False,6347779,South Morgan Street,residential,172.50575311635885,1,True
+278,278,False,6350677,Fox Avenue South,unclassified,7.749323431751435,2,True
+279,279,False,6350677,Fox Avenue South,unclassified,113.18134756604478,1,True
+280,280,False,6350677,Fox Avenue South,unclassified,217.7431028005609,2,True
+301,301,False,6351285,29th Avenue South,residential,47.5162678828464,1,True
+302,302,False,6351285,29th Avenue South,residential,141.90593242656044,1,True
+304,304,False,6351764,South Director Street,residential,168.57816383451058,1,True
+328,328,False,6354799,30th Avenue South,residential,72.59756610371801,1,True
+329,329,False,6354807,30th Avenue South,residential,76.75112461613617,2,True
+341,341,False,6355757,Southwest Elmgrove Street,residential,44.011913992602906,2,True
+368,368,False,6358755,27th Avenue South,residential,57.859310595373614,1,True
+369,369,False,6358755,27th Avenue South,residential,169.41761554073068,1,True
+374,374,False,6359769,South Fontanelle Street,residential,129.13045916899227,2,True
+375,375,False,6359773,South Fontanelle Street,unclassified,78.89187664420993,1,True
+376,376,False,6359773,South Fontanelle Street,unclassified,77.15244820909516,2,True
+377,377,False,6359773,South Fontanelle Street,unclassified,72.13098172523746,1,True
+428,428,True,6368825,Olson Place Southwest,primary,26.499999999701757,2,True
+429,429,True,6368825,Olson Place Southwest,primary,18.55278003715905,2,True
+458,458,False,6371253,32nd Avenue South,residential,76.20174506536671,1,True
+459,459,False,6371253,32nd Avenue South,residential,65.35129553621542,1,True
+464,464,False,6371581,South Warsaw Street,residential,36.06447254572419,2,True
+465,465,False,6371581,South Warsaw Street,residential,108.55770714850189,1,True
+466,466,False,6371581,South Warsaw Street,residential,51.09859670780977,1,True
+467,467,False,6371581,South Warsaw Street,residential,186.9193258516698,1,True
+469,469,False,6371599,South Warsaw Street,residential,24.593085752567013,1,True
+552,552,False,6379022,Military Road South,unclassified,427.4152464189636,2,True
+553,553,False,6379028,South Othello Street,unclassified,219.25323489805317,2,True
+554,554,False,6379028,South Othello Street,unclassified,97.37477252249403,2,True
+597,597,False,6383801,4th Avenue South,unclassified,126.3488809832939,1,True
+599,599,False,6383843,4th Avenue South,unclassified,117.66499999987249,1,True
+603,603,False,6384024,Military Road South,residential,56.85403550756785,2,True
+604,604,False,6384024,Military Road South,residential,102.1156325581976,1,True
+635,635,False,6391178,South Trenton Street,residential,10.600222056915946,2,True
+636,636,False,6391178,South Trenton Street,residential,81.46017378189582,1,True
+637,637,False,6391178,South Trenton Street,residential,77.82140942675848,1,True
+638,638,False,6391178,South Trenton Street,residential,111.0481728472303,2,True
+645,645,False,6391192,South Trenton Street,residential,84.59308298933445,2,True
+646,646,False,6391192,South Trenton Street,residential,121.99340060648542,2,True
+647,647,False,6391196,South Trenton Street,residential,92.13318739436356,2,True
+648,648,False,6391199,South Trenton Street,residential,120.06323355182258,2,True
+649,649,False,6391205,South Trenton Street,residential,197.40467137833514,1,True
+664,664,False,6392002,South Austin Street,unclassified,242.28102576614305,1,True
+665,665,False,6392006,South Austin Street,residential,113.3381588661004,2,True
+666,666,False,6392006,South Austin Street,residential,168.50700000002524,1,True
+704,704,False,6397174,2nd Avenue South,residential,194.63006037895275,1,True
+705,705,False,6397174,2nd Avenue South,residential,96.245674612204,2,True
+706,706,False,6397202,2nd Avenue South,unclassified,221.3593483346246,2,True
+707,707,False,6397202,2nd Avenue South,unclassified,129.3689731445919,1,True
+708,708,False,6397202,2nd Avenue South,unclassified,81.41291632352298,1,True
+709,709,False,6397207,South Holden Street,tertiary,7.579580770520446,3,True
+804,804,False,6402662,10th Avenue South,residential,137.06116935021655,1,True
+805,805,False,6402662,10th Avenue South,residential,31.241879546955715,2,True
+806,806,False,6402662,10th Avenue South,residential,46.01261297829233,1,True
+807,807,False,6402662,10th Avenue South,residential,81.98051637953422,1,True
+838,838,False,6405031,14th Avenue South,unclassified,105.82600074438768,2,True
+867,867,False,6413333,12th Avenue South,residential,89.92044486064223,1,True
+868,868,False,6413333,12th Avenue South,residential,89.52995408234784,2,True
+869,869,False,6413338,12th Avenue South,residential,52.73900318346446,2,True
+870,870,False,6413338,12th Avenue South,residential,96.85499212628136,2,True
+871,871,False,6413338,12th Avenue South,residential,91.2168109344307,1,True
+872,872,False,6413338,12th Avenue South,residential,49.27551495046319,2,True
+901,901,False,6413883,South Henderson Street,residential,194.77721270516508,1,True
+902,902,False,6413883,South Henderson Street,residential,202.24775340187114,2,True
+903,903,False,6413883,South Henderson Street,residential,79.63187682549955,2,True
+904,904,False,6413888,South Henderson Street,residential,198.20546540939281,2,True
+905,905,False,6413888,South Henderson Street,residential,202.93287699613484,1,True
+906,906,False,6413895,South Henderson Street,residential,78.2391098601367,1,True
+907,907,False,6413895,South Henderson Street,residential,80.22220806005679,1,True
+908,908,False,6413895,South Henderson Street,residential,4.0654277400475785,2,True
+909,909,False,6414360,South Willow Street,unclassified,239.20959233102496,1,True
+911,911,False,6414387,South Willow Street,residential,62.44400000003589,2,True
+915,915,False,6414392,South Willow Street,residential,81.97141612670279,2,True
+916,916,False,6414396,South Willow Street,residential,61.69605722422287,1,True
+917,917,False,6414396,South Willow Street,residential,77.49374591008717,2,True
+918,918,False,6414396,South Willow Street,residential,84.08455689723364,1,True
+930,930,False,6416376,South Donovan Street,residential,197.0299976092939,1,True
+931,931,False,6416376,South Donovan Street,residential,25.339015051018404,2,True
+932,932,False,6416385,South Donovan Street,residential,197.41617315015873,1,True
+933,933,False,6416385,South Donovan Street,residential,97.78771858123643,2,True
+989,989,False,6421674,Southwest Othello Street,residential,31.592999999962743,2,True
+1035,1035,False,6425457,Southwest Myrtle Street,unclassified,67.17669390562752,1,True
+1040,1040,False,6425481,South Myrtle Street,tertiary,70.12825881511417,2,True
+1041,1041,False,6425481,South Myrtle Street,tertiary,133.81762540303856,1,True
+1066,1066,True,6427324,Myers Way South,primary,26.899999999613442,1,True
+1067,1067,True,6427324,Myers Way South,primary,32.241482830560145,1,True
+1077,1077,False,6429132,,motorway_link,307.77141331664967,2,True
+1081,1081,False,6429205,South Elmgrove Street,residential,103.23907486548569,1,True
+1082,1082,False,6429210,South Elmgrove Street,unclassified,199.56039403462228,1,True
+1083,1083,False,6429210,South Elmgrove Street,unclassified,11.125889203699094,2,True
+1105,1105,False,6432002,Southwest Kenyon Street,unclassified,179.28725811011634,1,True
+1131,1131,False,6435882,South Holly Street,residential,124.09261371763165,2,True
+1132,1132,False,6435882,South Holly Street,residential,111.24893439215259,1,True
+1144,1144,False,6437174,Occidental Avenue South,tertiary,374.97639588202867,1,True
+1179,1179,False,6440794,1st Avenue South,primary,118.09442307135731,2,True
+1184,1184,False,6440940,1st Avenue South,primary,49.461724312434974,1,True
+1186,1186,False,6441800,South Monroe Street,residential,104.97669412594186,2,True
+1187,1187,False,6441800,South Monroe Street,residential,7.493000000000763,1,True
+1189,1189,False,6441805,South Monroe Street,unclassified,14.295710714514454,1,True
+1190,1190,False,6441805,South Monroe Street,unclassified,201.89397461169685,1,True
+1193,1193,False,6442186,Highland Park Way Southwest,secondary,42.66058241378276,1,True
+1227,1227,False,6444523,South Corgiat Drive,unclassified,45.934247300579045,2,True
+1230,1230,False,6444791,Mars Avenue South,residential,308.1707140407884,1,True
+1235,1235,False,6444887,5th Avenue South,unclassified,122.89582020178563,1,True
+1236,1236,False,6444887,5th Avenue South,unclassified,79.48795129297355,2,True
+1237,1237,False,6444920,5th Avenue South,tertiary,158.62641099997745,2,True
+1296,1296,True,6448179,West Marginal Way South,motorway,12.499999999793367,2,True
+1297,1297,True,6448179,West Marginal Way South,motorway,507.5864169369419,2,True
+1307,1307,False,6448661,Southwest Austin Place,residential,3.560685754535702,2,True
+1325,1325,False,6449937,South Brighton Street,unclassified,230.67814572915483,1,True
+1330,1330,False,6449948,South Brighton Street,residential,72.45673218763434,1,True
+1331,1331,False,6449951,South Brighton Street,residential,52.330591121798996,2,True
+1332,1332,False,6449953,South Brighton Street,residential,23.758813724057568,1,True
+1333,1333,False,6449953,South Brighton Street,residential,100.11125836390477,1,True
+1345,1345,False,6452325,7th Avenue South,unclassified,79.39870829850997,1,True
+1346,1346,False,6452357,7th Avenue South,residential,47.14578586041047,2,True
+1347,1347,False,6452372,7th Avenue South,unclassified,11.60556161042522,1,True
+1348,1348,False,6452372,7th Avenue South,unclassified,78.66603918582082,2,True
+1349,1349,False,6452372,7th Avenue South,unclassified,79.57309347688799,1,True
+1351,1351,False,6452387,7th Avenue South,residential,236.7999999999978,2,True
+1367,1367,False,6453866,South Portland Street,residential,2.4689151728288024,3,True
+1368,1368,False,6453866,South Portland Street,residential,23.651000000033072,1,True
+1372,1372,False,6453869,South Portland Street,unclassified,206.75482298744467,2,True
+1373,1373,False,6453869,South Portland Street,unclassified,200.45283396336936,1,True
+1374,1374,False,6453869,South Portland Street,unclassified,201.3928313087416,2,True
+1489,1489,False,6461222,23rd Avenue South,residential,85.73964669794354,1,True
+1544,1544,False,6465115,17th Avenue South,residential,104.74034639853694,1,True
+1550,1550,False,6465830,Highland Park Way Southwest,secondary,16.506767147379996,2,True
+1552,1552,False,6466678,Southwest Elmgrove Street,residential,6.4976455595364,2,True
+1553,1553,False,6466678,Southwest Elmgrove Street,residential,51.607689203730985,2,True
+1560,1560,False,6467156,Dallas Avenue South,residential,24.836898175629752,2,True
+1561,1561,False,6467156,Dallas Avenue South,residential,139.69152958162255,1,True
+1562,1562,False,6467156,Dallas Avenue South,residential,82.17045512050986,1,True
+1579,1579,False,6468272,South Sullivan Street,residential,191.39246870072023,1,True
+1582,1582,False,6468279,South Sullivan Street,tertiary,231.8038145738207,1,True
+1654,1654,False,6473607,36th Avenue South,residential,64.80651233333802,2,True
+1718,1718,False,6478131,South Orchard Street,unclassified,116.0065593893244,1,True
+1722,1722,False,6478806,34th Avenue South,residential,145.1600366000083,1,True
+1739,1739,False,6479181,6th Avenue Southwest,residential,108.43160914099815,2,True
+1740,1740,False,6479301,Vista Avenue South,residential,246.26427742003938,1,True
+1742,1742,False,6479970,South Concord Street,residential,196.72837282161305,1,True
+1743,1743,False,6479970,South Concord Street,residential,201.50943354221553,1,True
+1744,1744,False,6479971,South Concord Street,residential,80.1081140465109,2,True
+1745,1745,False,6479974,South Concord Street,residential,81.60315444181842,2,True
+1746,1746,False,6479974,South Concord Street,residential,59.41274561167144,2,True
+1754,1754,False,6482047,South Southern Street,residential,135.67653884785028,2,True
+1755,1755,False,6482047,South Southern Street,residential,30.169982791696867,2,True
+1781,1781,False,6484350,South Rose Street,residential,25.50308121315476,2,True
+1782,1782,False,6484354,South Rose Street,residential,54.54999999998934,1,True
+1812,1812,False,6487129,Cecil Avenue South,residential,20.260811599120935,2,True
+1813,1813,False,6487129,Cecil Avenue South,residential,86.55469749980948,3,True
+1820,1820,False,6487449,24th Avenue South,residential,79.67583428799705,1,True
+1821,1821,False,6487449,24th Avenue South,residential,75.35428629854613,2,True
+1824,1824,False,6487469,24th Avenue South,residential,67.03556769002512,2,True
+1833,1833,False,6489763,28th Avenue South,residential,102.54998444746947,2,True
+1834,1834,False,6489763,28th Avenue South,residential,191.1421116223944,2,True
+1835,1835,False,6489763,28th Avenue South,residential,47.86568651581443,2,True
+1836,1836,False,6489763,28th Avenue South,residential,22.54140673536916,1,True
+1871,1871,False,6494601,South Holden Street,tertiary,237.29788773395313,3,True
+1876,1876,False,6494609,South Holden Street,residential,75.92051970688124,2,True
+1877,1877,False,6494609,South Holden Street,residential,195.54899999997943,1,True
+1913,1913,False,6498541,South Riverside Drive,residential,94.89706388546995,1,True
+1914,1914,False,6498541,South Riverside Drive,residential,87.58518291143619,1,True
+1931,1931,False,6499317,8th Avenue South,residential,77.26408018633315,2,True
+1932,1932,False,6499317,8th Avenue South,residential,78.67886613811132,1,True
+1933,1933,False,6499323,8th Avenue South,unclassified,79.89210705267148,1,True
+1934,1934,False,6499323,8th Avenue South,unclassified,158.60979889456343,2,True
+1935,1935,False,6499323,8th Avenue South,unclassified,181.90245473582172,2,True
+2004,2004,False,6502396,5th Avenue Southwest,residential,3.9370000003011616,1,True
+2007,2007,False,6502411,5th Avenue Southwest,residential,170.33860745752568,2,True
+2008,2008,False,6502414,5th Avenue Southwest,residential,207.77858247735762,2,True
+2021,2021,False,6502882,South Webster Street,unclassified,87.2593509184218,2,True
+2022,2022,False,6502882,South Webster Street,unclassified,77.36417249768097,3,True
+2023,2023,False,6502882,South Webster Street,unclassified,74.66306158829065,2,True
+2024,2024,False,6502882,South Webster Street,unclassified,98.61698143125804,1,True
+2077,2077,False,6506752,16th Avenue South,primary,229.68205770952954,1,True
+2078,2078,False,6506754,16th Avenue South,residential,42.7006523511205,2,True
+2079,2079,False,6506754,16th Avenue South,residential,90.61668415709845,1,True
+2100,2100,False,6508461,2nd Avenue Southwest,primary,95.40094057084322,1,True
+2118,2118,False,6510852,South Kenyon Street,tertiary,209.73683163530833,2,True
+2120,2120,False,6511085,South Chicago Street,unclassified,134.67150548362406,2,True
+2121,2121,False,6511092,South Chicago Street,residential,100.16128371846048,2,True
+2122,2122,False,6511092,South Chicago Street,residential,54.793999999982425,2,True
+2126,2126,False,6511100,South Chicago Street,residential,25.672056547529174,2,True
+2127,2127,False,6511100,South Chicago Street,residential,64.01053784949512,2,True
+2160,2160,False,6513296,4th Avenue Southwest,residential,402.5439999998679,2,True
+2184,2184,False,6513894,Flora Avenue South,residential,254.18073494584374,1,True
+2208,2208,False,6515236,South Frontenac Street,residential,205.3355765360008,2,True
+2213,2213,False,6515361,South Barton Street,residential,76.8962564132022,2,True
+2217,2217,False,6515369,South Barton Street,residential,135.72078474396562,2,True
+2242,2242,False,6516588,South Avon Crest Place,residential,135.21846465682924,1,True
+2288,2288,False,6519485,South Thistle Street,residential,195.26942021289852,1,True
+2314,2314,False,6521971,Covello Drive South,residential,233.07582757513052,1,True
+2321,2321,True,6522352,Highland Park Way Southwest,trunk,64.39999999994139,1,True
+2322,2322,True,6522352,Highland Park Way Southwest,trunk,23.133606234792097,1,True
+2351,2351,False,8044410,Airport Way South,secondary,1594.1512278460157,1,True
+2364,2364,True,8116984,SR 509,motorway,305.4163374670598,1,True
+2365,2365,False,8117133,1st Avenue South,tertiary,57.817102316375255,2,True
+2369,2369,True,8468954,SR 509,motorway,414.3160000001147,2,True
+2405,2405,False,22953745,36th Avenue South,residential,107.17719215374227,2,True
+2406,2406,False,22953868,16th Avenue South,primary,92.36882731489348,1,True
+2407,2407,False,22953869,16th Avenue South,primary,284.9672943078804,1,True
+2435,2435,True,26229911,I 5,motorway,732.9469999995879,1,True
+2438,2438,True,26231313,1st Avenue South Bridge,motorway,178.59999999980872,4,True
+2439,2439,True,26231313,1st Avenue South Bridge,motorway,97.84921323760713,4,True
+2453,2453,False,28712872,14th Avenue South,primary,47.324317931898115,1,True
+2454,2454,False,28712872,14th Avenue South,primary,94.94339713224738,2,True
+2455,2455,False,28712872,14th Avenue South,primary,94.05833904853736,2,True
+2456,2456,False,28712872,14th Avenue South,primary,94.58993243753417,2,True
+2486,2486,False,29315808,,motorway_link,23.772083764388654,1,True
+2487,2487,False,29315808,,motorway_link,252.6853379435214,2,True
+2488,2488,False,29315809,,motorway_link,83.74478760704858,1,True
+2489,2489,False,29315815,,motorway_link,138.43225807173528,1,True
+2490,2490,False,29315819,,motorway_link,145.94617691195293,1,True
+2572,2572,False,31068289,South Cloverdale Street,secondary,115.79662411709025,2,True
+2573,2573,False,31068295,South Cloverdale Street,primary,34.271463641759006,2,True
+2574,2574,False,31068301,,motorway_link,64.17200903734759,1,True
+2576,2576,False,31137208,,motorway_link,140.87123643721176,1,True
+2577,2577,False,31137213,,motorway_link,254.07848865855468,1,True
+2578,2578,False,31137249,South Cloverdale Street,primary,70.1909421563795,2,True
+2579,2579,False,31137260,,motorway_link,47.363719475766345,3,True
+2580,2580,False,31137270,,motorway_link,433.7707421252341,3,True
+2643,2643,False,32136301,South Trenton Street,tertiary,188.91481102833427,1,True
+2644,2644,False,32142392,,primary_link,144.16541132701394,1,True
+2645,2645,False,32142462,,motorway_link,50.390399928392235,3,True
+2646,22,True,32142507,West Marginal Way South,motorway,50.993711566806255,2,True
+2647,2647,False,32142687,5th Avenue South,residential,46.61219524231085,4,True
+2648,2648,False,32142687,5th Avenue South,residential,94.57109914093269,3,True
+2649,2649,False,32142687,5th Avenue South,residential,17.608145660357657,2,True
+2650,2650,False,32142687,5th Avenue South,residential,77.85416166293467,2,True
+2659,2659,False,32217337,Corson Avenue South,tertiary,195.7939999997211,1,True
+2750,2750,False,47283272,Corgiat Drive South,unclassified,98.79641054357415,2,True
+2769,2769,True,51865290,West Marginal Way South,motorway,11.800000000195785,4,True
+2770,2770,True,51865290,West Marginal Way South,motorway,212.0771421129965,4,True
+2771,2771,True,51865290,West Marginal Way South,motorway,131.6000000001152,5,True
+2772,2772,True,51865290,West Marginal Way South,motorway,230.07383118044606,5,True
+2773,2769,True,51865292,West Marginal Way South,motorway,11.900000000291088,2,True
+2774,2774,True,51865292,West Marginal Way South,motorway,14.729199131200795,2,True
+2775,1296,True,51865293,West Marginal Way South,motorway,12.999999999656152,4,True
+2776,2774,True,51865293,West Marginal Way South,motorway,14.871035911657627,4,True
+2781,2781,False,53621278,Perimeter Road South,unclassified,1202.789803555162,2,True
+2782,2782,False,53621395,Military Road South,unclassified,182.75728699067113,2,True
+2810,2810,True,68522648,West Marginal Way South,motorway,68.60000000031188,4,True
+2811,1297,True,68522648,West Marginal Way South,motorway,505.24195675654465,4,True
+2814,2814,True,68522661,West Marginal Way South,motorway,228.67346139401968,5,True
+2816,2816,False,68522663,West Marginal Way South,motorway,17.399999999805182,1,True
+2817,2817,True,68522663,West Marginal Way South,motorway,215.09608792704213,1,True
+2838,2838,False,71324233,South Cloverdale Street,residential,154.9983299854509,1,True
+2851,2851,False,87079662,Ursula Place South,unclassified,84.23056200234737,2,True
+2876,2876,False,103929898,West Marginal Way Southwest,secondary,116.17719376485937,1,True
+2878,2878,False,104178633,1st Avenue South,tertiary,32.441166072331995,1,True
+2879,2879,False,104178633,1st Avenue South,tertiary,45.28464537537191,2,True
+2880,2880,False,104178633,1st Avenue South,tertiary,104.53811901675637,1,True
+2881,2881,False,104178635,Southwest Michigan Street,tertiary,45.12214514454948,1,True
+2885,2885,False,118408410,South Othello Street,residential,41.51000000001457,1,True
+2891,2891,True,124272591,SR 509,motorway,367.5999999995929,0,True
+2892,2892,True,124272591,SR 509,motorway,60.46873476606621,0,True
+2894,2894,True,124272595,SR 509,motorway,239.90000000032302,2,True
+2895,2895,True,124272595,SR 509,motorway,188.1020916039186,2,True
+2935,2935,False,155229032,,primary_link,82.40936238629908,1,True
+2951,2951,False,156201453,Carleton Avenue South,residential,224.44548638338844,1,True
+3091,3091,False,157480644,South Holly Street,residential,73.66975413383595,1,True
+3092,3092,False,157480644,South Holly Street,residential,17.824999999988457,1,True
+3118,3118,False,157571719,,motorway_link,122.24699999989093,1,True
+3179,3179,False,158465370,,motorway_link,254.3371313167797,1,True
+3180,3180,False,158465371,,motorway_link,258.59086914503075,1,True
+3344,3344,False,163116897,South Donovan Street,residential,18.835561096077164,2,True
+3345,3345,False,163116897,South Donovan Street,residential,44.88806436088913,2,True
+3376,3376,False,173554486,East Marginal Way South,primary,176.72832556156976,2,True
+3377,3377,False,173554486,East Marginal Way South,primary,115.20676846745144,1,True
+3378,3378,False,173554486,East Marginal Way South,primary,81.65885525618526,2,True
+3403,3403,False,177042895,2nd Avenue Southwest,tertiary,13.381301525217005,1,True
+3413,3413,False,190846557,29th Avenue South,residential,57.983538316892265,1,True
+3414,3414,False,190847023,South Webster Street,residential,212.40899999998675,1,True
+3418,3418,False,190857249,37th Avenue South,residential,98.01517683539731,2,True
+3434,3434,False,206974055,,trunk_link,46.20915634235146,1,True
+3435,3435,False,214922553,1st Avenue South Bridge,motorway,42.20000000010852,4,True
+3436,3436,True,214922553,1st Avenue South Bridge,motorway,53.09691726455439,4,True
+3438,3438,False,223890157,West Marginal Way Southwest,secondary,8.556273643739143,3,True
+3439,3439,False,223890160,West Marginal Way Southwest,secondary,41.76847307194606,2,True
+3452,3452,False,231283174,,primary_link,43.99524665451795,1,True
+3465,3465,False,243609110,6th Avenue Southwest,residential,248.43699999990378,2,True
+3468,3468,True,245193481,West Marginal Way South,motorway,56.565123225033346,1,True
+3469,3469,False,245193634,,motorway_link,295.12099357977763,3,True
+3470,3470,False,245193735,,motorway_link,146.3617197111692,1,True
+3484,3484,True,245579463,1st Avenue South Bridge,motorway,37.10000000028538,3,True
+3485,3485,True,245579463,1st Avenue South Bridge,motorway,84.99999999968198,3,True
+3486,2439,True,245579463,1st Avenue South Bridge,motorway,99.1218990245613,3,True
+3567,3567,False,246170037,,primary_link,51.27302148252163,1,True
+3568,3568,False,247346356,,motorway_link,118.47273629715573,1,True
+3593,3593,False,247762615,Southwest Thistle Street,residential,9.282745183969904,2,True
+3594,3594,False,247762615,Southwest Thistle Street,residential,53.09277161101505,2,True
+3598,3598,False,248720481,South Kenyon Street,unclassified,96.0610913043759,2,True
+3599,3599,False,248724409,South Sullivan Street,residential,184.059345848249,2,True
+3600,3600,False,248757383,South Rose Street,residential,156.73627920684694,2,True
+3601,3601,False,248757384,South Orr Street,residential,10.568808164167285,3,True
+3602,3602,False,248757384,South Orr Street,residential,183.52772721381558,1,True
+3603,3603,False,248757631,16th Avenue South,residential,13.94826801477205,2,True
+3604,3604,False,248757632,South Thistle Street,unclassified,85.77233930821122,1,True
+3605,3605,False,248757633,South Donovan Street,residential,132.62704975240925,1,True
+3606,3606,False,248757633,South Donovan Street,residential,71.29729403987376,1,True
+3617,3617,False,250051060,South Cloverdale Street,tertiary,35.825153241270925,1,True
+3618,3618,False,250051060,South Cloverdale Street,tertiary,32.69399999995592,1,True
+3625,3625,False,250051171,34th Avenue South,residential,38.6480236164308,2,True
+3626,3626,False,250051676,South Thistle Street,residential,107.31418728306954,2,True
+3631,3631,False,250163224,Military Road South,residential,77.24373849672622,2,True
+3687,3687,False,251550670,3rd Avenue Southwest,residential,350.3018053796799,2,True
+3728,3728,False,251671811,South Henderson Street,residential,36.30270036425608,2,True
+3729,3729,False,251671812,36th Avenue South,residential,86.3169999997699,1,True
+3769,3769,False,260373854,8th Avenue South,tertiary,77.98935637595102,1,True
+3770,3770,False,260373854,8th Avenue South,tertiary,78.31565327512219,2,True
+3771,3771,False,260373854,8th Avenue South,tertiary,80.62314197728382,2,True
+3772,3772,False,260373854,8th Avenue South,tertiary,88.84763539249865,1,True
+3773,3773,False,260373854,8th Avenue South,tertiary,94.09588256463405,2,True
+3774,3774,False,260373854,8th Avenue South,tertiary,95.4565081719924,1,True
+3775,3775,False,260373854,8th Avenue South,tertiary,93.8717805107426,2,True
+3776,3776,False,260373855,South Henderson Street,residential,87.92298182472328,2,True
+3777,3777,False,260373857,South Kenyon Street,residential,44.91514943282705,1,True
+3778,3778,False,260373859,5th Avenue South,unclassified,73.46441746401072,2,True
+3779,3779,False,260373859,5th Avenue South,unclassified,7.713311144015915,1,True
+3780,3780,False,260373861,South Kenyon Street,tertiary,200.9782254164934,1,True
+3781,3781,False,260373862,South Holden Street,unclassified,199.27890581791746,1,True
+3782,3782,False,260374047,East Marginal Way South,primary,331.8969681557901,1,True
+3785,3785,False,260374049,East Marginal Way South,primary,361.20643676185074,2,True
+3786,3786,False,260374507,South Myrtle Place,tertiary,135.69500000006025,1,True
+3794,3794,False,260375962,14th Avenue South,secondary,42.766042624832764,2,True
+3795,3795,False,260375966,14th Avenue South,primary,49.24261418559681,2,True
+3796,3796,False,260375968,14th Avenue South,primary,44.453238405543416,4,True
+3837,3837,False,263720280,Swift Avenue South,tertiary,109.10188589073834,2,True
+3838,3838,False,263720280,Swift Avenue South,tertiary,117.82141126546827,2,True
+3839,3839,False,263720280,Swift Avenue South,tertiary,273.5382628527218,1,True
+3840,3840,False,263720280,Swift Avenue South,tertiary,167.8515786964949,2,True
+3841,3841,False,263720280,Swift Avenue South,tertiary,86.76268259594522,1,True
+3867,3867,False,263820699,East Marginal Way South,primary,37.92180932936958,1,True
+3868,3868,False,263821300,South Cloverdale Street,secondary,177.8376967852943,1,True
+3869,3869,False,263821300,South Cloverdale Street,secondary,199.95591630186485,2,True
+3870,3870,False,263821300,South Cloverdale Street,secondary,167.06105558293166,1,True
+3871,3871,False,263821573,7th Avenue South,unclassified,79.61204270469875,1,True
+3872,3872,False,263821573,7th Avenue South,unclassified,77.86766932336464,1,True
+3873,3873,False,263821573,7th Avenue South,unclassified,79.77939632991857,2,True
+3874,3874,False,263821573,7th Avenue South,unclassified,88.95023705050653,2,True
+3875,3875,False,263821573,7th Avenue South,unclassified,47.82202690476873,2,True
+3876,3876,False,263821675,5th Avenue South,unclassified,81.24363508675715,1,True
+3877,3877,False,263821676,2nd Avenue South,unclassified,77.80212143084213,2,True
+3878,3878,False,263821677,South Austin Street,unclassified,151.51794869418893,2,True
+3912,3912,False,295135973,South Kenyon Street,tertiary,49.011981986511614,2,True
+3913,3913,False,295135974,2nd Avenue South,residential,162.73171389407315,2,True
+3918,3918,True,297224937,West Marginal Way South,trunk,32.20000000006351,2,True
+3919,3919,True,297224937,West Marginal Way South,trunk,30.834162989789892,2,True
+3920,3920,True,297224938,Highland Park Way Southwest,trunk,69.1426756497601,1,True
+3952,2894,True,305216103,SR 509,motorway,243.7000000002104,0,True
+3953,3953,True,305216103,SR 509,motorway,40.39999999946626,0,True
+3954,3954,True,305216103,SR 509,motorway,111.96796550883894,0,True
+3962,3962,True,306258918,I 5,motorway,44.73667272112197,1,True
+3963,3962,True,306258921,I 5,motorway,48.28222924223229,1,True
+3964,3964,True,306258922,I 5,motorway,373.91200000009644,0,True
+3997,3997,False,316458627,,motorway_link,111.47499999962874,1,True
+4003,4003,False,329240967,5th Avenue Southwest,residential,202.71038406687023,2,True
+4004,4004,False,330262662,,tertiary_link,24.566393689702522,2,True
+4024,4024,False,332485443,South Holden Street,tertiary_link,19.584977589543378,2,True
+4025,4025,False,332485445,West Marginal Way South,trunk,145.05879483842406,2,True
+4026,4026,False,332485607,1st Avenue South,primary,72.22906115581601,6,True
+4027,4027,False,332485608,1st Avenue South,primary,52.91469759627011,5,True
+4028,4028,False,332485609,1st Avenue South,primary,85.7687572092124,2,True
+4029,4029,True,332485610,Myers Way South,primary,57.55079073679024,2,True
+4034,4034,False,332485612,Olson Place Southwest,primary,50.1559999998568,2,True
+4036,4036,False,332485613,Olson Place Southwest,primary,37.7238028963387,5,True
+4037,4037,False,332485614,,primary_link,29.49176786479952,1,True
+4041,4041,False,332485899,South Director Street,residential,148.45489296155415,2,True
+4042,4042,False,332485899,South Director Street,residential,202.66412970412276,1,True
+4125,4125,False,347250318,1st Avenue South,primary,7.411618892910511,3,True
+4126,4126,False,347250321,1st Avenue South,tertiary,30.831945363844238,2,True
+4127,4127,False,347250327,2nd Avenue Southwest,primary,56.78406806842953,1,True
+4128,4128,False,347250330,2nd Avenue Southwest,primary,47.741265207959955,2,True
+4129,4129,False,347250333,2nd Avenue Southwest,primary,70.9433695959177,3,True
+4130,4130,True,347250340,Highland Park Way Southwest,trunk,25.29999999993875,2,True
+4131,3920,True,347250340,Highland Park Way Southwest,trunk,63.00000000020658,2,True
+4132,4132,True,347250340,Highland Park Way Southwest,trunk,13.43897411334656,2,True
+4133,4133,False,347250344,Southwest Michigan Street,unclassified,233.7986362715248,2,True
+4134,4134,False,347250346,,motorway_link,82.85636385607465,1,True
+4135,4135,False,347250349,,motorway_link,104.52608936967013,1,True
+4136,4136,False,347250351,,motorway_link,32.14295151278478,2,True
+4137,4137,False,347250354,West Marginal Way Southwest,secondary,57.62777124180568,2,True
+4138,4138,False,347250361,West Marginal Way South,trunk,54.067261387556876,2,True
+4139,4139,False,347402546,1st Avenue South,tertiary,178.32708612867205,3,True
+4140,4140,False,347402546,1st Avenue South,tertiary,627.4328084041434,2,True
+4141,4141,False,347402547,2nd Avenue Southwest,tertiary,8.646981075075248,1,True
+4142,4142,False,347402548,2nd Avenue Southwest,tertiary,24.695568660716162,1,True
+4143,4143,False,347402549,2nd Avenue Southwest,tertiary,11.758762182720519,1,True
+4144,4144,False,347402550,2nd Avenue Southwest,tertiary,12.069920795716017,1,True
+4145,4145,False,347402551,2nd Avenue Southwest,primary,58.018128950549034,3,True
+4146,4146,False,347402552,2nd Avenue Southwest,primary,69.59278060600069,2,True
+4147,4147,False,347402553,2nd Avenue Southwest,tertiary,31.07507622562595,1,True
+4148,4148,False,347402554,2nd Avenue Southwest,primary,158.58886035308487,3,True
+4149,4149,False,347402555,Detroit Avenue Southwest,unclassified,925.745862058017,1,True
+4150,4150,False,347402556,Highland Park Way Southwest,primary,25.307802889426874,2,True
+4151,4151,False,347402557,Highland Park Way Southwest,primary,66.29494760347742,2,True
+4152,2321,True,347402558,Highland Park Way Southwest,trunk,66.26245075248178,1,True
+4153,4153,False,347402559,Highland Park Way Southwest,primary,161.33652017268176,2,True
+4154,4154,False,347402560,Highland Park Way Southwest,secondary,76.38388425929448,2,True
+4155,4130,True,347402561,Highland Park Way Southwest,trunk,30.39999999987264,1,True
+4156,2322,True,347402561,Highland Park Way Southwest,trunk,22.284752779504707,1,True
+4157,4157,False,347402562,Highland Park Way Southwest,primary,126.0371416798349,1,True
+4158,4158,False,347402567,,secondary_link,32.93172048290405,1,True
+4159,4159,False,347402568,SR 99,motorway_link,69.40664723563816,1,True
+4160,4160,False,347402569,West Marginal Way Southwest,secondary,296.74748544354094,3,True
+4161,4161,False,347402570,West Marginal Way Southwest,secondary,51.33439604304704,1,True
+4162,4162,False,347402571,West Marginal Way Southwest,secondary,35.9163236117911,1,True
+4163,4163,False,347402572,West Marginal Way Southwest,secondary,23.26035996914992,3,True
+4164,4164,False,347402573,West Marginal Way Southwest,secondary,76.38700569063404,2,True
+4165,4165,False,347402574,West Marginal Way Southwest,primary,86.77660693877652,2,True
+4166,4166,False,347402575,West Marginal Way South,trunk,65.1515337256089,4,True
+4167,4167,False,347402576,West Marginal Way South,trunk,45.720423272648176,4,True
+4168,3919,True,347402577,West Marginal Way South,trunk,33.30020424263943,2,True
+4169,4169,False,347402578,West Marginal Way South,trunk,229.02777545517012,4,True
+4170,4170,False,347402579,West Marginal Way South,trunk,60.642648656730536,1,True
+4171,3918,True,347402580,West Marginal Way South,trunk,31.70000000000603,1,True
+4172,4172,False,347402580,West Marginal Way South,trunk,26.202339294207874,1,True
+4176,4176,False,351456189,14th Avenue South,primary,94.11306324922595,1,True
+4207,4207,False,363207044,South Myrtle Street,unclassified,157.33281691221495,2,True
+4208,4208,False,363207044,South Myrtle Street,unclassified,31.66396064292354,2,True
+4209,4209,False,363207044,South Myrtle Street,unclassified,191.78400312727166,1,True
+4210,4210,False,363207044,South Myrtle Street,unclassified,51.72641417290924,1,True
+4211,4211,False,363207047,South Thistle Street,unclassified,118.70260117305457,1,True
+4227,4227,False,365159180,5th Avenue South,tertiary,111.96688636868456,1,True
+4228,4228,False,365159181,,motorway_link,40.81185468709586,1,True
+4549,2438,True,428020226,1st Avenue South Bridge,motorway,182.40000000014453,3,True
+4550,3436,True,428020226,1st Avenue South Bridge,motorway,52.94159111894011,3,True
+4577,4577,True,428021332,SR 509,motorway,80.30000000015184,1,True
+4578,4578,False,428021332,SR 509,motorway,10.767593615517319,1,True
+4579,4579,True,428021333,West Marginal Way South,motorway,13.471938771632816,3,True
+4580,23,True,428021334,West Marginal Way South,motorway,27.51444374256453,5,True
+4581,4581,True,428021335,West Marginal Way South,motorway,12.79171848553298,3,True
+4593,4593,False,428023369,East Marginal Way South,primary,27.42128887851779,1,True
+4594,4594,False,428023370,East Marginal Way South,primary,33.215763702633325,1,True
+4595,4595,False,428023376,East Marginal Way South,primary,26.900586531604784,1,True
+4596,4596,False,428023380,East Marginal Way South,primary,71.62060477348817,1,True
+4597,4597,False,428023383,East Marginal Way South,primary,52.78258276925166,1,True
+4598,4598,False,428023388,East Marginal Way South,primary,59.67490905527314,1,True
+4599,4599,False,428028504,1st Avenue South,primary,17.41148798583941,2,True
+4600,4600,False,428028511,1st Avenue South,primary,94.09582502216226,5,True
+4603,4603,False,428028535,South Cloverdale Street,secondary,155.48950310313705,1,True
+4604,4604,False,428028538,South Cloverdale Street,secondary,26.62579757093098,3,True
+4605,4605,False,428028543,South Cloverdale Street,secondary,20.694262269116372,1,True
+4606,4606,False,428028547,South Cloverdale Street,secondary,23.84849096614625,1,True
+4607,4607,False,428028552,South Cloverdale Street,secondary,23.313718632909058,1,True
+4608,4608,False,428028557,South Cloverdale Street,secondary,28.77907756820204,2,True
+4609,4609,False,428028561,South Cloverdale Street,primary,11.796043599029488,1,True
+4610,4610,False,428028566,South Cloverdale Street,secondary,118.18645319339109,3,True
+4611,4611,False,428028566,South Cloverdale Street,secondary,53.72639330582397,2,True
+4612,4612,False,428028570,South Cloverdale Street,secondary,94.35509782828373,3,True
+4613,4613,True,428028574,West Marginal Way South,motorway,49.659691133290686,1,True
+4614,4614,False,428028579,,motorway_link,112.07255587380519,1,True
+4615,4615,False,428030017,Olson Place Southwest,primary,22.270702474906237,6,True
+4617,4617,False,428031752,West Marginal Way Southwest,primary,55.17706697352405,4,True
+4623,4623,False,428033712,16th Avenue South,primary,65.1910212929476,1,True
+4624,4624,False,428033716,East Marginal Way South,primary,64.72410983101165,2,True
+4625,4625,False,428033717,East Marginal Way South,primary,66.92990028124204,2,True
+4626,4626,False,428033718,East Marginal Way South,primary,95.786281075833,2,True
+4627,4627,False,428033719,East Marginal Way South,primary,172.83281678778079,1,True
+4628,4628,False,428033720,East Marginal Way South,primary,21.89242315890943,1,True
+4629,4629,False,428033950,14th Avenue South,primary,46.33656850824589,1,True
+4630,4630,False,428033951,14th Avenue South,primary,103.54221022940624,1,True
+4631,4631,False,428042773,South Cloverdale Street,secondary,35.90128339261307,1,True
+4632,4632,False,428044960,East Marginal Way South,primary,24.129414878582697,1,True
+4635,4635,False,428044963,East Marginal Way South,primary,64.79661590514448,1,True
+4639,4639,False,428044967,East Marginal Way South,primary,65.02593575186977,1,True
+4641,4641,False,428044969,East Marginal Way South,primary,54.207829179991805,1,True
+4642,4642,False,428044970,East Marginal Way South,primary,120.7580842256571,1,True
+4644,4644,False,428044972,East Marginal Way South,primary,122.01700000032747,1,True
+4646,4646,False,428044973,East Marginal Way South,primary,50.80758260284161,1,True
+4647,4647,False,428044975,East Marginal Way South,primary,18.788518388915055,1,True
+4649,4649,False,428044977,East Marginal Way South,primary,59.624824003519336,1,True
+4651,4651,False,428044979,East Marginal Way South,primary,20.37659400459498,1,True
+4652,4652,False,428044980,East Marginal Way South,primary,62.733001531497024,1,True
+4653,4653,False,428044981,East Marginal Way South,primary,51.1833835958927,1,True
+4654,4654,False,428044982,East Marginal Way South,primary,11.042206007342582,1,True
+4655,4655,False,428044983,East Marginal Way South,primary,41.319356247006795,1,True
+4656,4656,False,428044984,East Marginal Way South,primary,98.80837637760129,1,True
+4658,4658,False,428044986,East Marginal Way South,primary,36.10405241893545,1,True
+4660,4660,False,428044988,East Marginal Way South,primary,57.00666174745159,1,True
+4684,4684,False,428045894,Airport Way South,secondary,48.4818775683152,1,True
+4686,4686,False,428045895,Airport Way South,secondary,907.3635451949311,1,True
+4841,4841,True,428261272,Airport Way South,secondary,37.33673631016574,1,True
+4867,4867,False,428302633,East Marginal Way South,primary,29.132512628275105,1,True
+4868,4868,False,428303876,Olson Place Southwest,primary,61.085149228424925,2,True
+4884,3484,True,432302004,1st Avenue South Bridge,motorway,38.4999999999021,4,True
+4885,4885,False,432302004,1st Avenue South Bridge,motorway,19.064999999873276,4,True
+4920,4920,False,434625697,East Marginal Way South,primary,24.439602900175434,1,True
+4925,4925,False,435396379,10th Avenue South,residential,182.25120254862082,2,True
+4926,4926,False,435396379,10th Avenue South,residential,32.90986388610818,2,True
+4927,4927,False,436175591,South Myrtle Place,tertiary,50.752929448689386,1,True
+4931,4931,False,436175593,South Myrtle Street,tertiary,34.60486866211622,1,True
+4956,4956,False,444606945,Ellis Avenue South,tertiary,166.05673539185224,1,True
+4958,4958,False,444606949,Ellis Avenue South,tertiary,291.8647207960022,1,True
+4987,4987,True,461219149,Beacon Avenue South,secondary,84.8000000000842,1,True
+4988,4988,True,461219149,Beacon Avenue South,secondary,43.930081278279786,1,True
+4989,4989,True,461219149,Beacon Avenue South,secondary,184.18023978699284,1,True
+4990,4990,True,461219149,Beacon Avenue South,secondary,106.38535428236595,1,True
+4991,4991,True,461219149,Beacon Avenue South,secondary,195.01827709245399,1,True
+4992,4992,True,461219149,Beacon Avenue South,secondary,28.965000000418048,1,True
+5041,5041,True,512127153,I 5,motorway,119.28314615919825,1,True
+5042,5041,True,512127154,I 5,motorway,119.00000000036086,1,True
+5043,5043,True,512127154,I 5,motorway,59.429507758431086,1,True
+5083,5083,False,531651967,,motorway_link,118.0601061335451,1,True
+5084,5084,False,531651967,,motorway_link,123.29095228995212,3,True
+5085,5085,False,531652858,,motorway_link,46.83358134896846,1,True
+5086,5086,False,531652999,,motorway_link,79.21451627901037,1,True
+5099,5099,False,532870269,8th Avenue South,unclassified,49.074105329991255,1,True
+5119,5119,False,537620219,South Warsaw Street,residential,197.09589626141582,1,True
+5143,5143,False,537686167,East Marginal Way South,primary,145.90781836297955,1,True
+5158,5158,False,537928614,27th Avenue South,residential,24.622131166808586,1,True
+5159,5159,True,537928615,Beacon Avenue South,secondary,30.40000000019299,0,True
+5160,5160,True,537928615,Beacon Avenue South,secondary,59.29999999957906,0,True
+5161,5161,True,537928615,Beacon Avenue South,secondary,131.3219092592632,0,True
+5162,5162,True,537928615,Beacon Avenue South,secondary,62.4818879217123,0,True
+5163,5163,True,537928615,Beacon Avenue South,secondary,31.699999999816093,0,True
+5164,5164,True,537928615,Beacon Avenue South,secondary,81.69499550652091,0,True
+5200,5200,False,589124151,34th Avenue South,residential,60.6671595466564,2,True
+5224,5224,False,612832430,5th Avenue South,tertiary,77.0688725255826,1,True
+5225,5225,False,612832430,5th Avenue South,tertiary,79.15076499441815,2,True
+5226,5226,False,612832430,5th Avenue South,tertiary,80.99063579264336,1,True
+5227,5227,False,612832434,8th Avenue South,residential,101.85851208608698,2,True
+5289,5289,True,621088614,Beacon Avenue South,secondary,23.300000000079564,1,True
+5290,5290,True,621088614,Beacon Avenue South,secondary,29.599999999620806,1,True
+5291,5291,True,621088614,Beacon Avenue South,secondary,44.601060335751285,1,True
+5292,5292,True,621088614,Beacon Avenue South,secondary,23.399999999799398,0,True
+5293,5293,True,621088614,Beacon Avenue South,secondary,86.14780873241659,0,True
+5294,5294,True,621088615,Beacon Avenue South,secondary,81.89999999999824,1,True
+5295,5295,False,621088615,Beacon Avenue South,secondary,46.26499999971486,1,True
+5300,5300,False,621088616,South Myrtle Place,tertiary,31.520547103493442,1,True
+5302,5302,True,621283327,Myers Way South,primary,128.20589924151938,2,True
+5321,3953,True,621378236,SR 509,motorway,40.989272938945895,2,True
+5345,5345,False,621426680,,motorway_link,72.81752920482873,1,True
+5373,5373,False,626878002,7th Avenue South,residential,94.27858251394365,1,True
+5374,5374,False,626878002,7th Avenue South,residential,94.55386463671903,1,True
+5375,5375,False,626878003,7th Avenue South,tertiary,94.30318417894732,2,True
+5376,5376,False,626878003,7th Avenue South,tertiary,94.62700326620784,1,True
+5406,5406,False,641652171,,motorway_link,33.00663906076939,1,True
+5480,5480,False,656812436,Southwest Cambridge Street,residential,40.624112709151724,1,True
+5562,5562,True,693449130,Beacon Avenue South,secondary,77.17430871015446,1,True
+5563,5289,True,693449131,Beacon Avenue South,secondary,23.099999999734088,0,True
+5564,5564,True,693449131,Beacon Avenue South,secondary,164.70000000054586,0,True
+5565,5565,True,693449131,Beacon Avenue South,secondary,14.886150782643053,0,True
+5566,5566,False,693449132,South Othello Street,residential,24.939551571802554,2,True
+5567,5567,False,693449133,South Othello Street,residential,253.96779219888046,1,True
+5569,5569,False,702660763,5th Avenue South,tertiary,300.966404489113,1,True
+5579,5579,False,707553449,South Southern Street,residential,75.52481433598774,1,True
+5580,5580,False,707553449,South Southern Street,residential,86.55311957600044,2,True
+5623,5623,False,739670291,Highland Park Way Southwest,secondary,10.749999999826255,2,True
+5632,5632,False,751871277,Southwest Cambridge Street,residential,47.202999999950386,2,True
+5685,5685,False,777391390,Beacon Avenue South,secondary,54.27059466091304,1,True
+5686,4992,True,777391390,Beacon Avenue South,secondary,30.47895351852748,1,True
+5687,4991,True,777391390,Beacon Avenue South,secondary,194.99184599738942,0,True
+5692,5294,True,777391391,Beacon Avenue South,secondary,89.1094676065223,0,True
+5711,5711,True,806572223,I 5,motorway,580.4552053876107,1,True
+5712,5712,True,806572224,I 5,motorway,134.35099055672418,1,True
+5756,5756,False,834825305,South Holden Street,tertiary,48.60186827885052,2,True
+5771,5771,True,880068951,SR 509,motorway,176.19999999970952,1,True
+5772,2364,True,880068951,SR 509,motorway,305.7000000003019,1,True
+5773,5773,False,880068951,SR 509,motorway,26.38177392893314,1,True
+5776,5776,False,880081654,I 5,motorway,22.1000000002416,1,True
+5777,3964,True,880081654,I 5,motorway,373.59999999968556,1,True
+5778,5778,True,880081654,I 5,motorway,734.3256182004914,1,True
+5783,5711,True,880237251,I 5,motorway,587.5000000003093,1,True
+5784,5712,True,880237251,I 5,motorway,136.59999999981508,1,True
+5785,5778,True,880237251,I 5,motorway,734.3246074975057,1,True
+5868,5868,False,932634684,South Kenyon Street,residential,87.93500000005454,1,True
+5897,5897,False,939983323,South Rose Street,residential,164.8306972724254,2,True
+5898,5898,False,939983323,South Rose Street,residential,194.89368088706456,1,True
+5902,5902,False,950005236,South Elmgrove Street,residential,157.98521392434697,2,True
+5914,5914,False,960880877,5th Avenue South,tertiary,8.291396397458826,2,True
+5915,5915,False,960880877,5th Avenue South,tertiary,96.16248754548717,2,True
+5916,5916,False,960880878,8th Avenue South,tertiary,85.84823332542837,1,True
+5917,5917,False,960880878,8th Avenue South,tertiary,93.62521622686711,2,True
+5918,5918,False,960880878,8th Avenue South,tertiary,90.59937076134725,2,True
+5919,5919,False,960880878,8th Avenue South,tertiary,225.1839999997565,1,True
+5921,4577,True,960880879,SR 509,motorway,81.03996120496198,1,True
+5922,5771,True,960880880,SR 509,motorway,175.99606194778545,1,True
+5925,5925,False,962077803,Airport Way South,secondary,29.06066896735799,1,True
+5926,5926,False,962077804,Airport Way South,secondary,68.30008689254824,1,True
+5927,4841,True,962077805,Airport Way South,secondary,36.79999999986941,0,True
+5928,5928,True,962077805,Airport Way South,secondary,159.05399999980222,0,True
+5931,5928,True,962077806,Airport Way South,secondary,159.81030369318543,1,True
+5936,4990,True,962084236,Beacon Avenue South,secondary,114.75212481777845,1,True
+5937,4989,True,962084236,Beacon Avenue South,secondary,188.1366570875026,1,True
+5938,4988,True,962084236,Beacon Avenue South,secondary,43.66933774374006,0,True
+5939,4987,True,962084236,Beacon Avenue South,secondary,84.90000000026605,1,True
+5940,5940,False,962084236,Beacon Avenue South,secondary,28.887999999852916,1,True
+5942,5942,False,962084237,South Cloverdale Street,residential,106.10817382744523,2,True
+5943,5943,False,962754245,Military Road South,residential,43.94202818621541,2,True
+5944,5944,False,962754246,South Myrtle Street,residential,91.44593551808755,2,True
+5945,5945,False,962754247,South Myrtle Street,tertiary,28.61633731817945,1,True
+5946,5946,False,962754247,South Myrtle Street,tertiary,88.97236441067915,2,True
+5995,2895,True,970644085,SR 509,motorway,179.13888196057397,3,True
+6002,2435,True,971624446,I 5,motorway,738.2999999996782,1,True
+6003,5043,True,971624446,I 5,motorway,61.91006593785393,1,True
+6134,2810,True,987933720,West Marginal Way South,motorway,68.89999999992703,0,True
+6135,2817,True,987933720,West Marginal Way South,motorway,216.84199999992774,0,True
+6140,2369,True,987992096,SR 509,motorway,419.0999999999819,2,True
+6141,2892,True,987992096,SR 509,motorway,56.447021829012556,2,True
+6142,2891,True,987992097,SR 509,motorway,367.7000000001368,1,True
+6143,3954,True,987992097,SR 509,motorway,113.26873240000398,1,True
+6167,6167,False,996210013,4th Avenue South,residential,170.38267933157468,1,True
+6168,6168,False,996210014,4th Avenue South,residential,25.56732837674177,2,True
+6169,6169,False,996210014,4th Avenue South,residential,89.06466513098569,1,True
+6258,6258,False,996517779,South Donovan Street,residential,195.5833856399115,1,True
+6259,6259,False,996517780,10th Avenue South,residential,69.71324997095766,2,True
+6260,6260,False,996517781,10th Avenue South,residential,89.57085459865483,1,True
+6261,6261,False,996517781,10th Avenue South,residential,89.40168758485389,2,True
+6262,6262,False,996517782,South Thistle Street,residential,193.73803676167046,1,True
+6263,6263,False,996517783,South Sullivan Street,residential,130.10355596433828,2,True
+6264,6264,False,996517783,South Sullivan Street,residential,196.48030558758606,1,True
+6629,6629,False,996771178,28th Avenue South,residential,70.3442063087895,1,True
+6630,6630,False,996771178,28th Avenue South,residential,93.38155845989385,1,True
+6631,6631,False,996771178,28th Avenue South,residential,98.45559367526106,2,True
+6632,6632,False,996771179,South Holly Street,residential,22.93889756226228,1,True
+6633,6633,False,996771179,South Holly Street,residential,170.216845990871,1,True
+6634,6634,False,996771180,,residential,1.3801987404397338,2,True
+6635,6635,False,996771180,,residential,6.853725387860609,1,True
+6636,6636,False,996771180,,residential,8.264548627738113,1,True
+6637,6637,False,996771180,,residential,8.010898537504804,2,True
+6638,6638,False,996771180,,residential,6.907537627940104,2,True
+6654,6654,False,996906725,32nd Avenue South,residential,38.356882790264756,2,True
+6655,6655,False,996906726,South Portland Street,residential,58.33433033159101,2,True
+6656,6656,False,996906726,South Portland Street,residential,198.69533311545052,2,True
+6658,6658,False,996909492,37th Avenue South,residential,97.76700000000345,1,True
+6679,6679,False,996964403,South Thistle Street,residential,19.09013171460105,1,True
+6680,6680,False,996964403,South Thistle Street,residential,9.766999999980737,1,True
+6717,6717,False,997182277,East Marginal Way South,primary,12.440388983884295,1,True
+6718,6718,False,997182278,East Marginal Way South,primary,31.593934004619168,2,True
+6805,6805,False,997952776,South Willow Street,residential,90.61406166922427,2,True
+6806,6806,False,997952777,Carleton Avenue South,residential,151.9136030268138,1,True
+6807,6807,False,997952778,,residential,7.624909388856759,1,True
+6808,6808,False,997952778,,residential,9.310393726241827,2,True
+6809,6809,False,997952778,,residential,8.893540357654608,2,True
+6810,6810,False,997952778,,residential,9.713770698402389,1,True
+6811,6811,False,997952778,,residential,1.313883878419212,1,True
+6812,6812,False,997952779,South Willow Street,residential,73.43307025283812,2,True
+6813,6813,False,997952780,Flora Avenue South,residential,179.73081823192098,1,True
+6814,6814,False,997952781,,residential,0.7179957805918828,1,True
+6815,6815,False,997952781,,residential,8.1096406342796,3,True
+6816,6816,False,997952781,,residential,9.88541754464756,2,True
+6817,6817,False,997952781,,residential,9.25555668222656,2,True
+6818,6818,False,997952781,,residential,8.704237543976644,1,True
+6819,6819,False,998007910,South Rose Street,residential,90.32285598486793,1,True
+6820,6820,False,998007910,South Rose Street,residential,102.56179997608774,1,True
+6821,6821,False,998007911,10th Avenue South,residential,84.17065817648614,1,True
+6822,6822,False,998007912,,residential,0.8340955829597156,2,True
+6823,6823,False,998007912,,residential,7.229470840880135,1,True
+6824,6824,False,998007912,,residential,8.313695566113129,2,True
+6825,6825,False,998007912,,residential,8.309127868606259,1,True
+6826,6826,False,998007912,,residential,7.090839632727839,2,True
+6827,6827,False,998007913,,residential,0.5046988242341491,3,True
+6828,6828,False,998007913,,residential,8.327122627860813,2,True
+6829,6829,False,998007913,,residential,8.899577595132683,1,True
+6830,6830,False,998007913,,residential,9.001764345371544,2,True
+6831,6831,False,998007913,,residential,8.295184179273177,3,True
+6832,6832,False,998007914,12th Avenue South,residential,85.0395640165589,2,True
+6833,6833,False,998007915,Dallas Avenue South,residential,57.97242443510608,1,True
+6834,6834,False,998007915,Dallas Avenue South,residential,104.34981895487084,1,True
+6835,6835,False,998007915,Dallas Avenue South,residential,129.64886371324718,1,True
+6836,6836,False,998008196,13th Place South,residential,36.87359691278048,1,True
+6837,6837,False,998008574,South Sullivan Street,residential,126.75276461135017,1,True
+6838,6838,False,998008574,South Sullivan Street,residential,45.190087980058294,2,True
+6839,6839,False,998008575,12th Avenue South,residential,94.35803519245161,1,True
+6840,6840,False,998008576,,residential,0.5250102489667594,2,True
+6841,6841,False,998008576,,residential,6.752576907930884,1,True
+6842,6842,False,998008576,,residential,7.2129251393765745,2,True
+6843,6843,False,998008576,,residential,7.578358236645514,1,True
+6844,6844,False,998008576,,residential,6.453459647160154,2,True
+6845,6845,False,998008577,10th Avenue South,residential,84.65178658006559,1,True
+6846,6846,False,998008578,,residential,0.9558355870612223,2,True
+6847,6847,False,998008578,,residential,6.639108885037751,3,True
+6848,6848,False,998008578,,residential,6.9186864849233025,2,True
+6849,6849,False,998008578,,residential,7.268700370675488,1,True
+6850,6850,False,998008578,,residential,6.152361382702658,2,True
+6851,6851,False,998010204,,residential,0.8241238593755558,2,True
+6852,6852,False,998010204,,residential,7.772628130259909,1,True
+6853,6853,False,998010204,,residential,8.169175825937707,1,True
+6854,6854,False,998010204,,residential,8.605165546813303,2,True
+6855,6855,False,998010204,,residential,7.62873161589893,2,True
+6856,6856,False,998010205,12th Avenue South,residential,58.43132722210468,2,True
+6857,6857,False,998010206,South Donovan Street,residential,190.006969838478,1,True
+6858,6858,False,998010207,,residential,1.2116388952603863,2,True
+6859,6859,False,998010207,,residential,7.519748659610499,1,True
+6860,6860,False,998010207,,residential,7.817723891260654,1,True
+6861,6861,False,998010207,,residential,8.385666784338179,2,True
+6862,6862,False,998010207,,residential,6.961187673402368,2,True
+6863,6863,False,998010209,17th Avenue South,residential,12.04620200117105,1,True
+6864,6864,False,998013000,South Henderson Street,residential,98.79132764819512,1,True
+6865,6865,False,998013001,5th Avenue South,residential,85.71367609340169,1,True
+6866,6866,False,998013002,,residential,0.3557278608473953,3,True
+6867,6867,False,998013002,,residential,4.792471774579889,2,True
+6868,6868,False,998013002,,residential,5.1957021870416815,1,True
+6869,6869,False,998013002,,residential,4.926435600731886,2,True
+6870,6870,False,998013002,,residential,4.458111338902439,3,True
+6871,6871,False,998013775,South Trenton Street,residential,16.43991474780418,1,True
+6872,6872,False,998013776,South Trenton Street,residential,12.937088538935416,1,True
+7391,7391,False,1007518015,South Corgiat Drive,unclassified,25.009423582388713,2,True
+7392,7392,False,1007518016,Ursula Place South,unclassified,82.4421262524645,2,True
+7396,7396,False,1011142139,Fox Avenue South,unclassified,117.20339394632325,2,True
+7397,7397,False,1011144558,South Orchard Street,unclassified,76.6452965563097,1,True
+7405,7405,False,1020693425,8th Avenue South,residential,94.54357636081353,1,True
+7422,7422,False,1039476783,1st Avenue South Bridge,motorway,7.484802510107751,3,True
+7423,3485,True,1039476784,1st Avenue South Bridge,motorway,82.163383099415,4,True
+7427,7427,False,1044479805,South Fontanelle Street,residential,35.86964366349059,2,True
+7429,7429,True,1049583753,Beacon Avenue South,secondary,14.38713455771757,1,True
+7430,5564,True,1049583754,Beacon Avenue South,secondary,165.05542304076585,1,True
+7431,7429,True,1049583757,Beacon Avenue South,secondary,15.045608971769626,0,True
+7432,5565,True,1049583758,Beacon Avenue South,secondary,18.015977055055394,1,True
+7433,7433,True,1049583759,Beacon Avenue South,secondary,39.21578790380459,1,True
+7434,7433,True,1049583762,Beacon Avenue South,secondary,41.69999999999327,0,True
+7435,5562,True,1049583762,Beacon Avenue South,secondary,85.22582515557869,0,True
+7436,7436,False,1050945810,Southwest Michigan Street,tertiary,146.20244869131605,1,True
+7441,7441,False,1055608297,West Marginal Way South,trunk,21.15472667604007,2,True
+7460,4579,True,1062018471,West Marginal Way South,motorway,9.61089022414157,5,True
+7461,7461,False,1064640245,South Riverside Drive,unclassified,133.2033278790229,2,True
+7462,7462,False,1064640721,South Chicago Street,unclassified,13.797975061760212,1,True
+7463,7463,False,1064640722,South Chicago Street,unclassified,173.03534095157727,1,True
+7464,7464,False,1064640723,South Chicago Street,unclassified,15.785191326405911,1,True
+7465,7465,False,1064640724,South Chicago Street,unclassified,77.28478508331041,1,True
+7466,7466,False,1064640725,South Chicago Street,unclassified,6.158008367213205,2,True
+7467,7467,False,1064640725,South Chicago Street,unclassified,108.0647246283388,1,True
+7468,7468,False,1064640907,South Monroe Street,unclassified,185.61838148470045,1,True
+7469,7469,False,1064640908,5th Avenue South,unclassified,60.57544834002581,1,True
+7470,7470,False,1064640909,5th Avenue South,unclassified,3.3566460118036687,2,True
+7471,7471,False,1064702853,3rd Avenue South,residential,11.683631408900254,2,True
+7472,7472,False,1064702854,South Henderson Street,residential,9.410631967069731,2,True
+7473,7473,False,1064704211,South Trenton Street,residential,3.8546254374801583,1,True
+7474,7474,False,1064704211,South Trenton Street,residential,54.092858826919375,2,True
+7477,7477,False,1066252862,5th Avenue Southwest,residential,11.703044209409313,2,True
+7507,7507,False,1066252899,Southwest Cloverdale Street,residential,84.1811299529129,2,True
+7508,7508,False,1066252899,Southwest Cloverdale Street,residential,115.36595004603892,2,True
+7554,7554,False,1066269203,Southwest Kenyon Street,residential,34.767000000029086,2,True
+7655,7655,False,1068995934,,tertiary_link,40.913335021665006,1,True
+7656,7656,False,1068995935,,tertiary_link,46.359575212463355,1,True
+7684,7684,False,1093703526,16th Avenue South,residential,10.31510269081608,2,True
+7686,7686,False,1093913054,4th Avenue South,residential,127.25575476341328,1,True
+7694,3468,True,1106582172,West Marginal Way South,motorway,56.49999999999254,5,True
+7695,4613,True,1106582172,West Marginal Way South,motorway,49.600000000351294,5,True
+7696,4581,True,1106582172,West Marginal Way South,motorway,10.268218678927353,5,True
+7697,2814,True,1106582173,West Marginal Way South,motorway,228.3999999995906,1,True
+7698,2772,True,1106582173,West Marginal Way South,motorway,230.2031516651101,1,True
+7699,2771,True,1106582173,West Marginal Way South,motorway,131.50000000012926,2,True
+7700,2770,True,1106582173,West Marginal Way South,motorway,212.0210563214695,2,True
+7748,7748,False,1160957992,Olson Place Southwest,primary,44.00006082034178,4,True
+7749,7749,False,1160957993,Olson Place Southwest,primary,23.347544748964758,4,True
+7750,7750,False,1160957994,Olson Place Southwest,primary,135.17814061124832,4,True
+7751,7751,False,1160957994,Olson Place Southwest,primary,19.569792003176662,2,True
+7752,7752,False,1160961535,1st Avenue South,primary,38.40773505249764,2,True
+7753,7753,False,1160961536,,primary_link,176.95147544303336,1,True
+7754,7754,False,1160961537,South Cloverdale Street,secondary,67.91573078253023,3,True
+7755,7755,False,1160961538,,primary_link,33.814258239711805,1,True
+7785,7785,False,1173373921,14th Avenue South,primary,35.57470305819339,4,True
+7945,1066,True,1215208045,Myers Way South,primary,35.92872514893238,1,True
+7946,4029,True,1215208045,Myers Way South,primary,50.40000000013416,2,True
+7947,5302,True,1215208045,Myers Way South,primary,129.07898051799594,2,True
+7948,7948,False,1215208046,Myers Way South,primary,8.213327466435214,3,True
+7949,7949,False,1215208047,Myers Way South,primary,56.07029751743954,4,True
+7950,429,True,1215208051,Olson Place Southwest,primary,10.933662923123947,2,True
+7951,1067,True,1215208052,Myers Way South,primary,29.203501818615933,1,True
+7952,7952,True,1215208053,Myers Way South,primary,15.668866288822167,3,True
+7953,7953,False,1215208054,,primary_link,4.367458576426487,1,True
+7954,7952,True,1215208055,Myers Way South,primary,9.216418047115573,1,True
+7955,428,True,1215208056,Olson Place Southwest,primary,25.888387562599558,2,True
+7956,7956,False,1215208057,Olson Place Southwest,primary,7.802771100865878,2,True
+7957,7957,False,1215208058,,primary_link,12.416299447437375,1,True
+7959,7959,False,1215621794,Olson Place Southwest,primary,27.71624024035264,4,True
+7960,7960,False,1215621795,Olson Place Southwest,primary,46.57184947822539,6,True
+7961,7961,False,1215621796,Olson Place Southwest,primary,31.02047643146565,2,True
+7981,7981,False,1216086944,12th Avenue South,residential,85.67950280313677,2,True
+7982,7982,False,1216086945,South Southern Street,residential,163.94068974834389,2,True
+7983,7983,False,1216086945,South Southern Street,residential,199.64858295145052,1,True
+7984,7984,False,1216086945,South Southern Street,residential,36.24767275448565,1,True
+7985,7985,False,1216086948,10th Avenue South,residential,129.31524515464716,2,True
+7986,7986,False,1216086948,10th Avenue South,residential,27.294000000419366,2,True
+8051,8051,False,1245718791,Southwest Kenyon Street,residential,64.4488707644966,2,True
+8052,8052,False,1245718791,Southwest Kenyon Street,residential,84.79384534626584,2,True
+8153,8153,False,1309114616,South Cloverdale Street,tertiary,18.435885344865277,1,True
+8154,8154,False,1309114616,South Cloverdale Street,tertiary,7.332147307555064,1,True
+8172,8172,False,1323028486,Military Road South,residential,113.97669030015489,1,True
+8173,8173,False,1323028486,Military Road South,residential,132.63161786453713,1,True
+8174,8174,False,1326437882,16th Avenue South,primary,112.62505908115396,1,True
+8215,8215,False,1366723416,East Marginal Way South,primary,34.81849188045527,1,True
+8229,8229,False,1409124572,Des Moines Memorial Drive South,primary,28.95935909747414,1,True
+8230,8230,False,1409124573,14th Avenue South,primary,13.546084221244241,3,True
+8234,8234,False,1414358596,Ellis Avenue South,tertiary,89.73771688782281,1,True
+8238,8238,False,1419506487,7th Avenue South,unclassified,78.79941536559144,1,True
+8239,8239,False,1419506488,South Chicago Street,unclassified,14.580841931820052,1,True
+8241,8241,False,1420113977,14th Avenue South,primary,10.058981434240868,2,True
+8257,8257,True,1428438559,Beacon Avenue South,secondary,35.47154085635694,2,True
+8258,8258,True,1428438559,Beacon Avenue South,secondary,73.69268578207254,3,True
+8259,5164,True,1428438559,Beacon Avenue South,secondary,78.71788143098897,3,True
+8260,5163,True,1428438559,Beacon Avenue South,secondary,31.766605308566362,2,True
+8261,5162,True,1428438559,Beacon Avenue South,secondary,63.168994499150514,1,True
+8262,5161,True,1428438559,Beacon Avenue South,secondary,134.462991457755,2,True
+8263,5160,True,1428438559,Beacon Avenue South,secondary,64.67842675297271,1,True
+8264,5159,True,1428438559,Beacon Avenue South,secondary,32.104843283527586,1,True
+8265,5293,True,1428438559,Beacon Avenue South,secondary,89.03303945930138,2,True
+8266,5292,True,1428438559,Beacon Avenue South,secondary,23.047343435234055,3,True
+8267,5291,True,1428438559,Beacon Avenue South,secondary,45.68938147474293,2,True
+8268,5290,True,1428438559,Beacon Avenue South,secondary,29.597977539022594,0,True
+8269,8269,False,1428438560,South Morgan Street,residential,20.85326758849803,1,True
+8270,8258,True,1428438561,Beacon Avenue South,secondary,71.40000000023814,0,True
+8271,8257,True,1428438561,Beacon Avenue South,secondary,33.83580527813257,0,True
+8275,8275,True,1428438562,Beacon Avenue South,secondary,68.61167597681992,1,True
+8276,8275,True,1428438563,Beacon Avenue South,secondary,68.34200000038994,0,True
+8281,8281,False,1428438564,South Eddy Street,residential,90.4110000001064,1,True
+8291,8291,False,1431608161,South Donovan Street,residential,131.62369336437058,1,True
+8292,8292,False,1431608161,South Donovan Street,residential,78.32121454617871,2,True
+8293,8293,False,1431608162,Corson Avenue South,tertiary,102.6669088885771,1,True
+8294,8294,False,1431608165,South Kenyon Street,tertiary,201.11518518666276,1,True
+8295,8295,False,1431625734,Dallas Avenue South,residential,15.58244881447034,2,True
+8296,8296,False,1431625734,Dallas Avenue South,residential,150.8201022311489,1,True
+8297,8297,False,1431625734,Dallas Avenue South,residential,63.80649358655014,2,True
+8298,8298,False,1431625735,3rd Avenue South,residential,72.9129689076731,2,True
+8309,8309,False,1444139521,South Elmgrove Street,residential,53.00694059953495,1,True
+8310,8310,False,1444139522,12th Avenue South,residential,73.61370447400772,1,True
+8316,8316,False,1446417106,7th Avenue South,residential,90.71065991672343,2,True
+8317,8317,False,1446417109,South Director Street,residential,51.74204990806114,1,True
+8318,8318,False,1446417109,South Director Street,residential,32.06388650135404,1,True
+8319,8319,False,1446417110,South Director Street,residential,173.0263131254024,2,True
+8321,8321,False,1446417135,5th Avenue South,residential,90.20783083347203,1,True
+8322,8322,False,1446417136,Occidental Avenue South,tertiary,209.37463621276657,1,True
+8323,8323,False,1446417137,7th Avenue South,residential,25.462215952506646,2,True
+8324,8324,False,1446417159,South Southern Street,residential,83.93307946347915,1,True
+8372,8372,False,1453744984,South Henderson Street,residential,28.412506857432092,2,True
+8402,8402,False,1468990973,Myers Way South,primary,32.10391281287745,4,True
+8403,8403,False,1468992943,South Kenyon Street,residential,160.45751119210118,1,True
+8404,8404,False,1468993127,South Elmgrove Street,residential,33.14425204793245,1,True
+8405,8405,False,1468995124,South Director Street,residential,60.664643241612396,1,True
+8406,8406,False,1468995165,South Director Street,residential,57.14881147721918,1,True
+8413,8413,False,1470187188,South Director Street,residential,96.57216711056668,2,True
+8458,8458,False,1484845300,,motorway_link,84.74901561632103,1,True
+8470,8470,False,1494074382,East Marginal Way South,primary,24.277339901273148,1,True
+8480,8480,False,1508010273,Highland Park Way Southwest,trunk,18.1686240776646,2,True
+8481,4132,True,1508010274,Highland Park Way Southwest,trunk,17.129055157765446,1,True
+8482,8482,False,1508010275,Highland Park Way Southwest,trunk,8.053330309772841,2,True
+8483,8483,False,1508785982,7th Avenue South,unclassified,33.08497488427514,2,True
+8527,8527,False,1528983759,South Director Street,residential,15.532708429003772,2,True
+8570,8570,False,1550465818,South Cloverdale Street,primary,76.24421885726986,1,True
+8579,8579,False,1553679271,5th Avenue South,residential,47.87348138054073,4,True
+8580,8580,False,1553679272,South Director Street,residential,24.19639681752167,1,True
+8588,8588,False,1575706047,East Marginal Way South,primary,119.27345134082975,2,True

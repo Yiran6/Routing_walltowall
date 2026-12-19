@@ -1,0 +1,28 @@
+status,reason,highway,in_area_km
+eligible,,residential,27.72056872070479
+eligible,,motorway,14.35327908549221
+eligible,,unclassified,11.40119167573917
+eligible,,secondary,9.053406443472984
+eligible,,tertiary,7.805218671886667
+eligible,,primary,7.725987296506462
+eligible,,motorway_link,6.260739946993441
+eligible,,trunk,1.195773339613933
+eligible,,primary_link,0.5788839478565503
+eligible,,trunk_link,0.15433952721275523
+eligible,,tertiary_link,0.13142428151337426
+eligible,,secondary_link,0.03293172048290405
+excluded,"service road, access=private",service,28.722063156538173
+excluded,"service road, access=no",service,9.996595732547366
+excluded,"service road, access=customers",service,1.1285338915327128
+excluded,access=no,motorway_link,0.16665946971655954
+excluded,area=yes (not a road line),pedestrian,0.12717006651238782
+excluded,access=private,residential,0.029713936848347326
+excluded,access=private,unclassified,0.02472517786220468
+excluded,highway=construction (not open),construction,0.011426108401180673
+review,service=parking_aisle,service,21.22854251156839
+review,service=driveway,service,17.63933097562498
+review,service road (unclassified access),service,16.612903210628968
+review,service=alley,service,7.020652311696566
+review,service=access,service,1.5369958689940222
+review,track (unpaved / unclear access),track,0.3530810565869165
+review,service=slipway,service,0.018498158403383563

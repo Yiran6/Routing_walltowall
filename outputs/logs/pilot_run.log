@@ -1,0 +1,85 @@
+  [2026-12-14T12:12:38] pilot: run started (search limit 120s, omissions=True, resume=False)
+[1] network + audit
+  reachability: {'buffer_1500m': {'segments': 1394, 'required': 157, 'unreachable_required': 11, 'unreachable_km': 2.5099138935064045, 'unreachable_ids': [7, 195, 396, 437, 485, 638, 762, 816, 937, 938, 1376]}, 'buffer_3000m': {'segments': 4197, 'required': 157, 'unreachable_required': 0, 'unreachable_km': 0.0, 'unreachable_ids': []}, 'chosen_buffer_m': 3000}
+  [2026-12-14T12:12:45] pilot: stage '1 network build, reachability, audit' done in 7s 
+[2] baseline route (limit 120s, 157 required segments)
+  iter 1: covered 15.718 km, score 235.6 min, est 197.7 min (0s)
+  iter 7: covered 15.718 km, score 233.9 min, est 197.8 min (0s)
+  iter 11: covered 15.718 km, score 231.6 min, est 197.4 min (1s)
+  iter 13: covered 15.718 km, score 230.0 min, est 197.8 min (1s)
+  iter 17: covered 15.718 km, score 229.7 min, est 197.6 min (1s)
+  iter 39: covered 15.718 km, score 226.3 min, est 195.0 min (2s)
+  iter 42: covered 15.718 km, score 225.9 min, est 194.9 min (2s)
+  iter 47: covered 15.718 km, score 225.8 min, est 194.9 min (2s)
+  iter 74: covered 15.718 km, score 224.4 min, est 193.8 min (3s)
+  iter 75: covered 15.718 km, score 224.2 min, est 193.6 min (3s)
+  iter 78: covered 15.718 km, score 223.4 min, est 193.2 min (3s)
+  iter 79: covered 15.718 km, score 222.6 min, est 192.9 min (4s)
+  iter 93: covered 15.718 km, score 222.3 min, est 192.7 min (4s)
+  iter 98: covered 15.718 km, score 222.2 min, est 192.4 min (4s)
+  iter 103: covered 15.718 km, score 222.1 min, est 192.3 min (5s)
+  iter 124: covered 15.718 km, score 222.1 min, est 192.3 min (6s)
+  iter 161: covered 15.718 km, score 222.0 min, est 192.1 min (7s)
+  iter 233: covered 15.718 km, score 221.4 min, est 192.0 min (10s)
+  iter 240: covered 15.718 km, score 221.3 min, est 191.9 min (10s)
+  iter 246: covered 15.718 km, score 221.2 min, est 191.8 min (10s)
+  iter 247: covered 15.718 km, score 221.2 min, est 191.8 min (10s)
+  iter 256: covered 15.718 km, score 220.9 min, est 191.5 min (11s)
+  iter 259: covered 15.718 km, score 220.9 min, est 191.5 min (11s)
+  iter 305: covered 15.718 km, score 220.6 min, est 191.6 min (13s)
+  iter 318: covered 15.718 km, score 220.6 min, est 191.6 min (13s)
+  iter 511: covered 15.718 km, score 220.6 min, est 191.5 min (21s)
+  iter 696: covered 15.718 km, score 220.5 min, est 191.6 min (29s)
+  iter 756: covered 15.718 km, score 220.4 min, est 191.5 min (31s)
+  iter 845: covered 15.718 km, score 220.3 min, est 191.4 min (35s)
+  iter 846: covered 15.718 km, score 220.3 min, est 191.4 min (35s)
+  iter 856: covered 15.718 km, score 220.1 min, est 191.2 min (36s)
+  iter 870: covered 15.718 km, score 220.1 min, est 191.2 min (36s)
+  iter 920: covered 15.718 km, score 219.9 min, est 190.9 min (38s)
+  iter 968: covered 15.718 km, score 219.8 min, est 190.9 min (40s)
+  iter 971: covered 15.718 km, score 219.8 min, est 190.9 min (40s)
+  iter 983: covered 15.718 km, score 219.8 min, est 190.9 min (41s)
+  iter 1077: covered 15.718 km, score 219.7 min, est 190.9 min (45s)
+  iter 1123: covered 15.718 km, score 219.7 min, est 190.9 min (47s)
+  iter 1342: covered 15.718 km, score 219.7 min, est 190.9 min (57s)
+  baseline: {'n_arcs': 449, 'required_km': 15.717973315786681, 'covered_km': 15.717973315786681, 'coverage_pct': 100.0, 'n_required': 157, 'n_covered': 157, 'route_km': 54.33057079243172, 'repeated_km': 21.77966380559826, 'repeated_time_min': 28.8638189537642, 'outside_km': 31.478787364731037, 'outside_time_min': 41.56307579025017, 'uturns': 20, 'base_traversal_min': 80.30083127170808, 'turn_delay_min': 10.583333333333334, 'uturn_allowance_min': 100.0, 'base_driving_time_min': 90.8841646050414, 'estimated_driving_time_min': 190.8841646050414, 'repeat_surcharge_min': 28.8638189537642, 'score_min': 219.7479835588056}  legal=True
+  [2026-12-14T12:14:47] pilot: stage '2 baseline route + validation' done in 121s search limit 120s
+[2b] 1x repeat cost and open-route comparisons
+  [2026-12-14T12:16:47] pilot: stage '2b 1x repeat-cost run' done in 121s search limit 120s
+  [2026-12-14T12:17:48] pilot: stage '2c open-route run' done in 61s search limit 60s
+  [2026-12-14T12:18:48] pilot: stage '2d no-freeway scope run' done in 60s search limit 60s
+  1x run: {'run': 'optimized with 1x repeat cost', 'covered_km': 15.717973315786681, 'coverage_pct': 100.0, 'route_km': 57.88142534031961, 'repeated_km': 23.993040577285825, 'repeated_time_min': 33.272981438690856, 'uturns': 18, 'estimated_driving_time_min': 188.68053468332982, 'score_2x_min': 221.9535161220207, 'score_1x_min': 188.68053468332982, 'runtime_s': 120.01884818077087}
+  no-freeway scope: req 9.64 km, est 161.4 min
+  open route: est 184.6 vs round trip 190.9
+[4] handoff
+  [2026-12-14T12:18:50] pilot: stage '4 driver handoff (GPX, maneuvers, maps)' done in 1s 
+[3/5] exceptions
+[5] omission scenarios
+  scenario 99% floor
+   omit (536,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.93% score 214.6
+   omit (3534, 471) est -5.0 min, loss 13 m, gap 13 m -> cov 99.84% score 209.6
+   omit (1678,) est -9.4 min, loss 44 m, gap 22 m -> cov 99.56% score 202.6
+   omit (904,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.40% score 197.3
+   omit (896,) est -5.1 min, loss 30 m, gap 8 m -> cov 99.21% score 192.0
+   -> {'scenario': '99% floor', 'coverage_floor': 0.99, 'required_km': 15.717973315786681, 'covered_km': 15.593703056216494, 'coverage_pct': 99.20937478978047, 'omitted_km': 0.12427025957018678, 'omitted_pct': 0.7906252102195217, 'route_km': 51.938915487131005, 'repeated_km': 18.24889708081753, 'outside_km': 29.21491070767339, 'uturns': 16, 'estimated_driving_time_min': 167.28973359261389, 'score_min': 191.81456921162285, 'time_saved_min': 23.59443101242752, 'time_saved_pct': 12.360601551860931, 'score_saved_min': 27.933414347182747, 'min_saved_per_km_omitted': 189.86385877066257, 'runtime_s': 120.39623165130615, 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.29815173149108887}
+  [2026-12-14T12:20:51] pilot: stage '5 omission scenario 99% floor' done in 121s greedy 0s + rerun limit 120s
+  scenario 95% floor
+   omit (536,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.93% score 214.6
+   omit (3534, 471) est -5.0 min, loss 13 m, gap 13 m -> cov 99.84% score 209.6
+   omit (1678,) est -9.4 min, loss 44 m, gap 22 m -> cov 99.56% score 202.6
+   omit (904,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.40% score 197.3
+   omit (896,) est -5.1 min, loss 30 m, gap 8 m -> cov 99.21% score 192.0
+   omit (673,) est -8.9 min, loss 68 m, gap 68 m -> cov 98.77% score 183.9
+   omit (103,) est -5.6 min, loss 56 m, gap 54 m -> cov 98.42% score 178.3
+   omit (528,) est -4.6 min, loss 59 m, gap 12 m -> cov 98.04% score 175.9
+   omit (1289,) est -10.0 min, loss 64 m, gap 9 m -> cov 97.64% score 165.9
+   omit (4071, 668) est -5.5 min, loss 73 m, gap 41 m -> cov 97.17% score 160.3
+   omit (3533, 4054, 108) est -5.6 min, loss 86 m, gap 76 m -> cov 96.63% score 154.8
+   omit (349,) est -5.8 min, loss 96 m, gap 70 m -> cov 96.02% score 149.0
+   omit (485,) est -5.6 min, loss 98 m, gap 50 m -> cov 95.39% score 143.3
+   omit (3178,) est -0.1 min, loss 5 m, gap 0 m -> cov 95.36% score 143.2
+   -> {'scenario': '95% floor', 'coverage_floor': 0.95, 'required_km': 15.717973315786681, 'covered_km': 14.9940869569744, 'coverage_pct': 95.3945311887937, 'omitted_km': 0.7238863588122815, 'omitted_pct': 4.605468811206282, 'route_km': 44.44231912529551, 'repeated_km': 12.939300671481828, 'outside_km': 24.067500023327014, 'uturns': 10, 'estimated_driving_time_min': 124.6836331178617, 'score_min': 141.83180609689208, 'time_saved_min': 66.2005314871797, 'time_saved_pct': 34.680997045593216, 'score_saved_min': 77.91617746191352, 'min_saved_per_km_omitted': 91.45155269371067, 'runtime_s': 120.63478469848633, 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.5316939353942871}
+  [2026-12-14T12:22:53] pilot: stage '5 omission scenario 95% floor' done in 121s greedy 1s + rerun limit 120s
+  [2026-12-14T12:22:55] pilot: stage '3 exceptions table + maps' done in 3s 
+  [2026-12-14T12:22:55] pilot: stage 'total' done in 617s whole run
+done in 617s -> D:\Routing_walltowall\outputs\pilot

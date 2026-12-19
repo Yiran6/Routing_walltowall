@@ -1,0 +1,15 @@
+{
+  "downloaded": "2026-12-11",
+  "osm_base_timestamp": "2026-12-12T00:38:47Z",
+  "bbox_s_w_n_e": [
+    47.49024527949829,
+    -122.38652293748278,
+    47.57423347762857,
+    -122.24233526478903
+  ],
+  "buffer_m": 3200,
+  "roads_file": "osm_roads_20261211.json",
+  "water_file": "osm_water_20261211.json",
+  "n_elements_roads": 177548,
+  "n_elements_water": 45
+}

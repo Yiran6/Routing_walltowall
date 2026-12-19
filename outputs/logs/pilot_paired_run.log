@@ -1,0 +1,106 @@
+  [2026-12-14T16:11:24] pilot_paired: run started (search limit 120s, omissions=True, resume=False, divided roads paired=True)
+[1] network + audit
+  reachability: {'buffer_1500m': {'segments': 1411, 'required_units': 154, 'unreachable_required': 11, 'unreachable_km': 1.5109571662545034, 'unreachable_ids': [7, 197, 400, 441, 493, 494, 650, 774, 828, 949, 1393]}, 'buffer_3000m': {'segments': 4214, 'required_units': 154, 'unreachable_required': 0, 'unreachable_km': 0.0, 'unreachable_ids': []}, 'chosen_buffer_m': 3000}
+  divided roads: 20 pairs, 3.78 km both sides -> 1.89 km counted once
+                   name  highway  pairs  both_sides_km  unit_km
+        Myers Way South  primary      4       0.191455 0.095727
+  Olson Place Southwest  primary      2       0.081875 0.040937
+                 SR 509 motorway      7       2.032758 1.016379
+West Marginal Way South motorway      7       1.477467 0.738733
+  [2026-12-14T16:11:31] pilot_paired: stage '1 network build, reachability, audit' done in 7s 
+[2] baseline route (limit 120s, 154 required segments)
+  iter 1: covered 13.826 km, score 241.1 min, est 202.9 min (0s)
+  iter 2: covered 13.826 km, score 230.8 min, est 196.8 min (0s)
+  iter 3: covered 13.826 km, score 230.7 min, est 196.8 min (0s)
+  iter 4: covered 13.826 km, score 229.3 min, est 196.2 min (0s)
+  iter 5: covered 13.826 km, score 229.1 min, est 196.1 min (0s)
+  iter 12: covered 13.826 km, score 228.5 min, est 199.0 min (0s)
+  iter 18: covered 13.826 km, score 228.0 min, est 198.8 min (1s)
+  iter 20: covered 13.826 km, score 225.3 min, est 191.2 min (1s)
+  iter 21: covered 13.826 km, score 224.4 min, est 190.5 min (1s)
+  iter 23: covered 13.826 km, score 221.6 min, est 189.0 min (1s)
+  iter 24: covered 13.826 km, score 218.5 min, est 187.5 min (1s)
+  iter 26: covered 13.826 km, score 216.4 min, est 186.5 min (1s)
+  iter 27: covered 13.826 km, score 208.7 min, est 182.0 min (1s)
+  iter 51: covered 13.826 km, score 207.8 min, est 183.3 min (2s)
+  iter 96: covered 13.826 km, score 206.1 min, est 182.6 min (4s)
+  iter 121: covered 13.826 km, score 205.6 min, est 182.1 min (5s)
+  iter 124: covered 13.826 km, score 204.8 min, est 181.7 min (5s)
+  iter 168: covered 13.826 km, score 204.5 min, est 181.4 min (6s)
+  baseline: {'n_arcs': 410, 'required_km': 13.826196432438993, 'covered_km': 13.826196432438993, 'coverage_pct': 100.0, 'n_required': 154, 'n_covered': 154, 'route_km': 45.12917097236504, 'repeated_km': 15.212854718824744, 'km_driven_3plus_times': 0.8689708210615007, 'repeated_time_min': 23.114067979000033, 'outside_km': 25.2460031108728, 'outside_time_min': 36.46940266919682, 'uturns': 20, 'base_traversal_min': 72.46544721366025, 'turn_delay_min': 8.916666666666666, 'uturn_allowance_min': 100.0, 'base_driving_time_min': 81.38211388032691, 'estimated_driving_time_min': 181.38211388032693, 'repeat_surcharge_min': 23.114067979000033, 'score_min': 204.49618185932695}  legal=True
+  [2026-12-14T16:13:32] pilot_paired: stage '2 baseline route + validation' done in 121s search limit 120s
+[4] handoff
+  [2026-12-14T16:13:33] pilot_paired: stage '4 driver handoff (GPX, maneuvers, maps)' done in 1s 
+[3/5] exceptions
+[5] omission scenarios
+  scenario 99% floor
+   omit (538,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.92% score 199.3 repeat 15.2 km uturns 19
+   omit (1688,) est -12.0 min, loss 44 m, gap 22 m -> cov 99.60% score 190.8 repeat 14.1 km uturns 19
+   omit (908,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.42% score 185.5 repeat 14.1 km uturns 18
+   omit (900,) est -5.1 min, loss 30 m, gap 8 m -> cov 99.20% score 180.3 repeat 14.0 km uturns 17
+   omit (3549, 472) est -1.8 min, loss 13 m, gap 13 m -> cov 99.10% score 175.5 repeat 14.0 km uturns 16
+   -> {'scenario': '99% floor', 'coverage_floor': 0.99, 'required_km': 13.826196432438993, 'covered_km': 13.701926172868808, 'coverage_pct': 99.10119706328906, 'omitted_km': 0.124270259570185, 'omitted_pct': 0.8988029367109409, 'route_km': 42.01067979956367, 'repeated_km': 12.023725232777402, 'km_driven_3plus_times': 0.10446240579813852, 'outside_km': 22.70014934949829, 'uturns': 16, 'uturn_allowance_min': 80.0, 'repeat_surcharge_min': 16.959632813574483, 'estimated_driving_time_min': 154.53910558711874, 'score_min': 171.4987384006932, 'time_saved_min': 26.843008293208186, 'time_saved_pct': 14.799148449068568, 'score_saved_min': 32.99744345863374, 'min_saved_per_km_omitted': 216.0050875088731, 'runtime_s': 120.146644115448, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.04181480407714844}
+  [2026-12-14T16:15:34] pilot_paired: stage '5 omission scenario 99% floor' done in 121s greedy 0s + rerun limit 120s
+  scenario 95% floor
+   omit (538,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.92% score 199.3 repeat 15.2 km uturns 19
+   omit (1688,) est -12.0 min, loss 44 m, gap 22 m -> cov 99.60% score 190.8 repeat 14.1 km uturns 19
+   omit (908,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.42% score 185.5 repeat 14.1 km uturns 18
+   omit (900,) est -5.1 min, loss 30 m, gap 8 m -> cov 99.20% score 180.3 repeat 14.0 km uturns 17
+   omit (677,) est -9.1 min, loss 68 m, gap 68 m -> cov 98.70% score 171.9 repeat 13.6 km uturns 16
+   omit (3549, 472) est -1.8 min, loss 13 m, gap 13 m -> cov 98.61% score 170.1 repeat 14.2 km uturns 15
+   omit (103,) est -5.6 min, loss 56 m, gap 54 m -> cov 98.20% score 164.6 repeat 14.1 km uturns 14
+   omit (4088, 672) est -5.6 min, loss 73 m, gap 38 m -> cov 97.68% score 158.9 repeat 14.0 km uturns 13
+   omit (3548, 4071, 108) est -5.6 min, loss 86 m, gap 76 m -> cov 97.06% score 153.4 repeat 14.0 km uturns 12
+   omit (486,) est -5.6 min, loss 98 m, gap 57 m -> cov 96.35% score 144.0 repeat 13.2 km uturns 11
+   omit (350,) est -5.6 min, loss 96 m, gap 49 m -> cov 95.66% score 138.3 repeat 13.1 km uturns 10
+   omit (4166, 1918) est -0.6 min, loss 81 m, gap 48 m -> cov 95.07% score 137.8 repeat 13.0 km uturns 10
+   -> {'scenario': '95% floor', 'coverage_floor': 0.95, 'required_km': 13.826196432438993, 'covered_km': 13.144716563705188, 'coverage_pct': 95.07109658058295, 'omitted_km': 0.6814798687338044, 'omitted_pct': 4.928903419417055, 'route_km': 39.97230398776066, 'repeated_km': 12.975464720513177, 'km_driven_3plus_times': 0.13002973417488028, 'outside_km': 21.611559053635396, 'uturns': 10, 'uturn_allowance_min': 50.0, 'repeat_surcharge_min': 18.16638182109024, 'estimated_driving_time_min': 119.43205113080307, 'score_min': 137.5984329518933, 'time_saved_min': 61.95006274952385, 'time_saved_pct': 34.154449644576054, 'score_saved_min': 66.89774890743365, 'min_saved_per_km_omitted': 90.90519851250723, 'runtime_s': 120.1903030872345, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.08293533325195312}
+  [2026-12-14T16:17:36] pilot_paired: stage '5 omission scenario 95% floor' done in 121s greedy 0s + rerun limit 120s
+  scenario 90% floor
+   omit (538,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.92% score 199.3 repeat 15.2 km uturns 19
+   omit (1688,) est -12.0 min, loss 44 m, gap 22 m -> cov 99.60% score 190.8 repeat 14.1 km uturns 19
+   omit (908,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.42% score 185.5 repeat 14.1 km uturns 18
+   omit (900,) est -5.1 min, loss 30 m, gap 8 m -> cov 99.20% score 180.3 repeat 14.0 km uturns 17
+   omit (677,) est -9.1 min, loss 68 m, gap 68 m -> cov 98.70% score 171.9 repeat 13.6 km uturns 16
+   omit (3549, 472) est -1.8 min, loss 13 m, gap 13 m -> cov 98.61% score 170.1 repeat 14.2 km uturns 15
+   omit (103,) est -5.6 min, loss 56 m, gap 54 m -> cov 98.20% score 164.6 repeat 14.1 km uturns 14
+   omit (4088, 672) est -5.6 min, loss 73 m, gap 38 m -> cov 97.68% score 158.9 repeat 14.0 km uturns 13
+   omit (3548, 4071, 108) est -5.6 min, loss 86 m, gap 76 m -> cov 97.06% score 153.4 repeat 14.0 km uturns 12
+   omit (486,) est -5.6 min, loss 98 m, gap 57 m -> cov 96.35% score 144.0 repeat 13.2 km uturns 11
+   omit (350,) est -5.6 min, loss 96 m, gap 49 m -> cov 95.66% score 138.3 repeat 13.1 km uturns 10
+   omit (2983,) est -6.1 min, loss 127 m, gap 94 m -> cov 94.74% score 132.2 repeat 12.9 km uturns 9
+   omit (899,) est -6.2 min, loss 136 m, gap 80 m -> cov 93.76% score 126.0 repeat 12.8 km uturns 8
+   omit (2857,) est -6.4 min, loss 153 m, gap 81 m -> cov 92.65% score 119.7 repeat 12.6 km uturns 7
+   omit (2851,) est -6.4 min, loss 160 m, gap 89 m -> cov 91.49% score 113.3 repeat 12.5 km uturns 6
+   omit (1749,) est -6.5 min, loss 184 m, gap 88 m -> cov 90.16% score 106.7 repeat 12.3 km uturns 5
+   -> {'scenario': '90% floor', 'coverage_floor': 0.9, 'required_km': 13.826196432438993, 'covered_km': 12.466157680798156, 'coverage_pct': 90.1633196209341, 'omitted_km': 1.360038751640836, 'omitted_pct': 9.836680379065902, 'route_km': 38.588807287624334, 'repeated_km': 12.283716370445013, 'km_driven_3plus_times': 0.13002973417488028, 'outside_km': 21.585180119313122, 'uturns': 5, 'uturn_allowance_min': 25.0, 'repeat_surcharge_min': 16.430605392818794, 'estimated_driving_time_min': 90.12716494092682, 'score_min': 106.55777033374561, 'time_saved_min': 91.25494893940011, 'time_saved_pct': 50.310886220903065, 'score_saved_min': 97.93841152558134, 'min_saved_per_km_omitted': 67.09731530024744, 'runtime_s': 120.26504278182983, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.14709734916687012}
+  [2026-12-14T16:19:37] pilot_paired: stage '5 omission scenario 90% floor' done in 121s greedy 0s + rerun limit 120s
+  scenario 90% floor (repeat-ranked)
+   omit (1688,) est -12.0 min, loss 44 m, gap 22 m -> cov 99.68% score 196.0 repeat 14.1 km uturns 20
+   omit (677,) est -9.1 min, loss 68 m, gap 68 m -> cov 99.19% score 187.8 repeat 13.7 km uturns 19
+   omit (2857,) est -6.4 min, loss 153 m, gap 81 m -> cov 98.08% score 181.4 repeat 13.5 km uturns 18
+   omit (2851,) est -6.4 min, loss 160 m, gap 89 m -> cov 96.92% score 175.0 repeat 13.4 km uturns 17
+   omit (2983,) est -6.1 min, loss 127 m, gap 94 m -> cov 96.01% score 168.9 repeat 13.3 km uturns 16
+   omit (899,) est -6.1 min, loss 136 m, gap 80 m -> cov 95.03% score 162.8 repeat 13.1 km uturns 15
+   omit (908,) est -5.4 min, loss 26 m, gap 26 m -> cov 94.84% score 157.4 repeat 13.1 km uturns 14
+   omit (103,) est -5.6 min, loss 56 m, gap 54 m -> cov 94.44% score 151.8 repeat 13.0 km uturns 13
+   omit (2946,) est -1.5 min, loss 170 m, gap 85 m -> cov 93.21% score 150.3 repeat 12.8 km uturns 13
+   omit (350,) est -5.6 min, loss 96 m, gap 49 m -> cov 92.51% score 144.7 repeat 12.7 km uturns 12
+   omit (1749,) est -6.5 min, loss 184 m, gap 88 m -> cov 91.18% score 138.1 repeat 12.5 km uturns 11
+   omit (486,) est -5.6 min, loss 98 m, gap 57 m -> cov 90.47% score 132.5 repeat 12.4 km uturns 10
+   omit (538,) est -5.2 min, loss 11 m, gap 11 m -> cov 90.39% score 127.3 repeat 12.4 km uturns 9
+   omit (900,) est -5.4 min, loss 30 m, gap 8 m -> cov 90.17% score 121.9 repeat 12.4 km uturns 8
+   -> {'scenario': '90% floor (repeat-ranked)', 'coverage_floor': 0.9, 'required_km': 13.826196432438993, 'covered_km': 12.467581228088456, 'coverage_pct': 90.17361563616329, 'omitted_km': 1.3586152043505368, 'omitted_pct': 9.826384363836729, 'route_km': 39.42426711365114, 'repeated_km': 10.915223916787085, 'km_driven_3plus_times': 0.3176705290247515, 'outside_km': 22.213016499214753, 'uturns': 8, 'uturn_allowance_min': 40.0, 'repeat_surcharge_min': 14.040428614812617, 'estimated_driving_time_min': 106.98336771210737, 'score_min': 121.02379632691999, 'time_saved_min': 74.39874616821956, 'time_saved_pct': 41.01768613045644, 'score_saved_min': 83.47238553240696, 'min_saved_per_km_omitted': 54.76071954000002, 'runtime_s': 120.39607453346252, 'ranking': 'repeated km removed per km lost', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 0.2859926223754883}
+  [2026-12-14T16:21:38] pilot_paired: stage '5 omission scenario 90% floor (repeat-ranked)' done in 121s greedy 0s + rerun limit 120s
+                 scenario       divided_roads                                           ranking  coverage_floor  required_km  covered_km  coverage_pct  route_km  repeated_km  km_driven_3plus_times  outside_km  uturns  uturn_allowance_min  repeat_surcharge_min  estimated_driving_time_min  score_min floor_met  legality_errors  runtime_s
+       previous: baseline both sides required                                               NaN             NaN        15.72       15.72        100.00     54.33        21.78                    NaN       31.48      20                100.0                 28.86                      190.88     219.75       NaN              NaN     120.03
+      previous: 99% floor both sides required                                               NaN            0.99        15.72       15.59         99.21     51.94        18.25                    NaN       29.21      16                 80.0                 24.52                      167.29     191.81      True              0.0     120.40
+      previous: 95% floor both sides required                                               NaN            0.95        15.72       14.99         95.39     44.44        12.94                    NaN       24.07      10                 50.0                 17.15                      124.68     141.83      True              0.0     120.63
+                 baseline     one side covers                                                               NaN        13.83       13.83        100.00     45.13        15.21                   0.87       25.25      20                100.0                 23.11                      181.38     204.50       NaN              NaN     120.02
+                99% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.99        13.83       13.70         99.10     42.01        12.02                   0.10       22.70      16                 80.0                 16.96                      154.54     171.50      True              0.0     120.15
+                95% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.95        13.83       13.14         95.07     39.97        12.98                   0.13       21.61      10                 50.0                 18.17                      119.43     137.60      True              0.0     120.19
+                90% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.90        13.83       12.47         90.16     38.59        12.28                   0.13       21.59       5                 25.0                 16.43                       90.13     106.56      True              0.0     120.27
+90% floor (repeat-ranked)     one side covers                   repeated km removed per km lost            0.90        13.83       12.47         90.17     39.42        10.92                   0.32       22.21       8                 40.0                 14.04                      106.98     121.02      True              0.0     120.40
+  [2026-12-14T16:21:43] pilot_paired: stage '3 exceptions table + maps' done in 5s 
+  [2026-12-14T16:21:43] pilot_paired: stage 'total' done in 619s whole run
+done in 620s -> D:\Routing_walltowall\outputs\pilot_paired

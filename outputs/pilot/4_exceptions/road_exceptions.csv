@@ -1,0 +1,172 @@
+segment_id,osm_way_id,road_name,highway,in_area_km,lat,lon,scenario,category,reason,est_time_savings_min,est_basis
+way/29315807,29315807,,motorway_link,0.16665946971655954,47.525993654112156,-122.33291397827655,all,scope or access exclusion,excluded: access=no,,
+way/32142761,32142761,,service,0.12147837347028154,47.529505312289245,-122.32908424914596,all,scope or access exclusion,review: service road (unclassified access),,
+way/32142987,32142987,,service,0.07349595266928843,47.53033804499781,-122.33099517885019,all,scope or access exclusion,review: service road (unclassified access),,
+way/50622239,50622239,,service,0.1995485403302093,47.5285988835738,-122.32426849831114,all,scope or access exclusion,review: service=alley,,
+way/256868347,256868347,,service,0.11523221122272348,47.52196156128515,-122.32739686972128,all,scope or access exclusion,review: service=driveway,,
+way/357563212,357563212,,service,0.20041846701318913,47.52689814091184,-122.32692119985985,all,scope or access exclusion,review: service=alley,,
+way/360616751,360616751,,service,0.12091676578522526,47.523517179673426,-122.32644474947693,all,scope or access exclusion,review: service=alley,,
+way/360616752,360616752,,service,0.026221461993262963,47.52350715377638,-122.32807914995752,all,scope or access exclusion,review: service=alley,,
+way/360616753,360616753,,service,0.04337033100589583,47.52264997845394,-122.32537709862784,all,scope or access exclusion,review: service=alley,,
+way/360616754,360616754,,service,0.06813747031902262,47.522652381217156,-122.32347207686603,all,scope or access exclusion,review: service=alley,,
+way/360616755,360616755,,service,0.2838392162237126,47.52521010355596,-122.32634187116918,all,scope or access exclusion,review: service=alley,,
+way/360616756,360616756,,service,0.2934646894558914,47.52604840840172,-122.32663664435248,all,scope or access exclusion,review: service=alley,,
+way/360616759,360616759,,service,0.005907178401245483,47.526887159274246,-122.32300426727552,all,scope or access exclusion,review: service=alley,,
+way/372891110,372891110,,service,0.3000694919260125,47.52957741081399,-122.33048657085868,all,scope or access exclusion,review: service road (unclassified access),,
+way/382589094,382589094,,service,0.05824990816568784,47.5240918144067,-122.32931777020602,all,scope or access exclusion,review: service=driveway,,
+way/382589095,382589095,,service,0.047519389494734936,47.524056250434214,-122.32856089998424,all,scope or access exclusion,review: service=driveway,,
+way/401489303,401489303,,service,0.44145744519758756,47.524835191513034,-122.33097832401748,all,scope or access exclusion,review: service=parking_aisle,,
+way/401489306,401489306,,service,0.15971430712226986,47.52570770490506,-122.3310992497863,all,scope or access exclusion,review: service=parking_aisle,,
+way/401489308,401489308,,service,0.1843740393037723,47.525277956535426,-122.33126964963347,all,scope or access exclusion,review: service=parking_aisle,,
+way/428028578,428028578,,service,0.02197649120324097,47.5267175000625,-122.32471345012934,all,scope or access exclusion,"excluded: service road, access=no",,
+way/443859722,443859722,,service,0.029419035155406142,47.52550657903296,-122.32427124020711,all,scope or access exclusion,review: service=driveway,,
+way/443859723,443859723,,service,0.16800215795931087,47.52434776570966,-122.32529088497029,all,scope or access exclusion,review: service=alley,,
+way/443859724,443859724,,service,0.06131932152990629,47.52487445003177,-122.32954864641597,all,scope or access exclusion,review: service=driveway,,
+way/445281931,445281931,,service,0.018522098560906974,47.52322779158399,-122.32531186160436,all,scope or access exclusion,review: service=driveway,,
+way/468015019,468015019,,service,0.23261820824440513,47.52559828077385,-122.32913005444284,all,scope or access exclusion,"excluded: service road, access=private",,
+way/477931600,477931600,,service,0.1580873218837433,47.52988727172151,-122.3354117469405,all,scope or access exclusion,review: service=driveway,,
+way/477931601,477931601,,service,0.10468876967801785,47.528272761965546,-122.33553694108403,all,scope or access exclusion,review: service=driveway,,
+way/477931603,477931603,,service,0.05223056978755558,47.52820904929074,-122.33588617870885,all,scope or access exclusion,review: service=driveway,,
+way/477931604,477931604,,service,0.04757924238099385,47.52805785006188,-122.33524601781617,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931605,477931605,,service,0.025507082358572426,47.52798060011916,-122.33508024992202,all,scope or access exclusion,review: service=driveway,,
+way/477931606,477931606,,service,0.10005950957795352,47.527070672333224,-122.33573308868246,all,scope or access exclusion,review: service=driveway,,
+way/477931607,477931607,,service,0.06960634695626243,47.52742077013683,-122.33559128211814,all,scope or access exclusion,review: service=driveway,,
+way/477931608,477931608,,service,0.015649469604496632,47.529182650047105,-122.33495394999962,all,scope or access exclusion,review: service road (unclassified access),,
+way/477931609,477931609,,service,0.07665002020152058,47.52852969977077,-122.33600930000188,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931610,477931610,,service,0.12405011409276971,47.52894191364289,-122.33539979638782,all,scope or access exclusion,review: service=driveway,,
+way/477931611,477931611,,service,0.031653619914375875,47.52932500000175,-122.33505949999773,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931612,477931612,,service,0.05404088292645099,47.52995605410867,-122.33519329193298,all,scope or access exclusion,review: service=driveway,,
+way/477931613,477931613,,service,0.016290166296355005,47.52990475005104,-122.33530339999773,all,scope or access exclusion,review: service=driveway,,
+way/477931614,477931614,,service,0.09503093148644119,47.53035955440976,-122.33557474398447,all,scope or access exclusion,review: service=driveway,,
+way/477931615,477931615,,service,0.03785733622526555,47.53052282655614,-122.33517733559545,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931616,477931616,,service,0.037527190046654564,47.53052552682798,-122.33540872850209,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931617,477931617,,service,0.03720137626211209,47.530528461185206,-122.33566422436172,all,scope or access exclusion,review: service=parking_aisle,,
+way/477931618,477931618,,service,0.0368687590151922,47.53053146430683,-122.33592445910263,all,scope or access exclusion,review: service=parking_aisle,,
+way/477956879,477956879,,service,0.016278404953914992,47.52484572837357,-122.32367670420089,all,scope or access exclusion,review: service=driveway,,
+way/544644719,544644719,,service,0.01852172238509585,47.52474762441553,-122.3300897662015,all,scope or access exclusion,review: service road (unclassified access),,
+way/562967584,562967584,,service,0.10426538841884146,47.52368226914117,-122.32526149946814,all,scope or access exclusion,review: service=parking_aisle,,
+way/562967585,562967585,,service,0.020289957218388097,47.52368427495629,-122.32550355044773,all,scope or access exclusion,review: service road (unclassified access),,
+way/562996043,562996043,,service,0.008531435109714465,47.530639479138706,-122.33256998169472,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996045,562996045,,service,0.04723569082079646,47.53059830668993,-122.33288433959979,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996051,562996051,,service,0.06638528368552674,47.5291808508478,-122.33549885000566,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996052,562996052,,service,0.022703192810385197,47.528531800099145,-122.33497370000039,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996053,562996053,,service,0.021920129682004467,47.52842885009242,-122.33497889999862,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996054,562996054,,service,0.06683771074859589,47.52771895475338,-122.3354578157233,all,scope or access exclusion,review: service=driveway,,
+way/562996055,562996055,,service,0.023606102031143487,47.52796215000104,-122.33573209999146,all,scope or access exclusion,review: service=parking_aisle,,
+way/562996057,562996057,,service,0.023772529164030717,47.52835040004871,-122.33554074984039,all,scope or access exclusion,review: service=driveway,,
+way/563006800,563006800,,service,0.04185256521237285,47.52604669578939,-122.32325381790552,all,scope or access exclusion,review: service=alley,,
+way/563006803,563006803,,service,0.03438986997063249,47.526889600227406,-122.32327189998844,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006804,563006804,,service,0.037199605364217125,47.52672435000248,-122.32350210000862,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006805,563006805,,service,0.009626458968465933,47.52651370269295,-122.32350382416531,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006821,563006821,,service,0.016618634599402764,47.52971235001475,-122.32885794993001,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006822,563006822,,service,0.03134993424075033,47.52998390013747,-122.32886135025034,all,scope or access exclusion,"excluded: service road, access=private",,
+way/563006823,563006823,,service,0.01681531108040759,47.5295738500016,-122.32881495002214,all,scope or access exclusion,"excluded: service road, access=private",,
+way/563006824,563006824,,service,0.017712086806353458,47.52913825006034,-122.32811184999879,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006825,563006825,,service,0.10448554378812164,47.5291110776093,-122.32763875254903,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006826,563006826,,service,0.027302205301873505,47.52834239038868,-122.32806235461771,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006827,563006827,,service,0.010568871302090308,47.52826830002149,-122.32792040000017,all,scope or access exclusion,review: service=driveway,,
+way/563006828,563006828,,service,0.0893478388993819,47.52809225782275,-122.32784844825551,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006829,563006829,,service,0.046768859701195015,47.52845480807331,-122.32877462746927,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006830,563006830,,service,0.34736778393345524,47.52864286427762,-122.33109569978633,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006831,563006831,,service,0.039174856908371365,47.52788240091858,-122.33024893717796,all,scope or access exclusion,review: service=driveway,,
+way/563006832,563006832,,service,0.038843520624152444,47.52824830872835,-122.32850324868105,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006833,563006833,,service,0.196498914197673,47.52822562613608,-122.33006609940155,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006834,563006834,,service,0.16069827042122103,47.52789064945965,-122.32981755167275,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006835,563006835,,service,0.170281673525165,47.52772257474363,-122.3291126116644,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006836,563006836,,service,0.04557116497160639,47.52586725018603,-122.33195615058759,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006837,563006837,,service,0.022369492721007907,47.526093200044805,-122.33165225014159,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006838,563006838,,service,0.11452992026044649,47.52617635252294,-122.33079160009954,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006839,563006839,,service,0.025104455088408823,47.52619055012102,-122.32986445001596,all,scope or access exclusion,review: service=parking_aisle,,
+way/563006840,563006840,,service,0.03320938181938946,47.52634540000192,-122.32969934999814,all,scope or access exclusion,review: service road (unclassified access),,
+way/563006841,563006841,,service,0.05035975826189772,47.526714758351545,-122.32957957326676,all,scope or access exclusion,"excluded: service road, access=private",,
+way/563006842,563006842,,service,0.03047930550748088,47.52678335016231,-122.33008359984872,all,scope or access exclusion,"excluded: service road, access=private",,
+way/563006843,563006843,,service,0.1191935803910375,47.52721803343548,-122.3299514012109,all,scope or access exclusion,"excluded: service road, access=private",,
+way/563006844,563006844,,service,0.012353589535622718,47.52738080000159,-122.33073514998158,all,scope or access exclusion,"excluded: service road, access=private",,
+way/689745884,689745884,,service,0.06655930098478142,47.5222048717221,-122.32920737916749,all,scope or access exclusion,review: service=driveway,,
+way/689745887,689745887,,service,0.04400654741324541,47.52407955387998,-122.33210030014335,all,scope or access exclusion,review: service=driveway,,
+way/689745888,689745888,,service,0.0415445873591434,47.524287200331884,-122.33209435002006,all,scope or access exclusion,review: service road (unclassified access),,
+way/702660758,702660758,,service,0.03835779150783989,47.53006130006289,-122.32915759965486,all,scope or access exclusion,"excluded: service road, access=private",,
+way/702660759,702660759,,service,0.20409734768280086,47.530350382875795,-122.32993842396975,all,scope or access exclusion,"excluded: service road, access=private",,
+way/702660760,702660760,,service,0.048699953218758224,47.52965061036621,-122.3295535524202,all,scope or access exclusion,"excluded: service road, access=private",,
+way/736262474,736262474,,service,0.03398832454945489,47.52622440022222,-122.32913464999977,all,scope or access exclusion,"excluded: service road, access=private",,
+way/736262475,736262475,,service,0.2091709988227196,47.524968937881106,-122.32841934157678,all,scope or access exclusion,"excluded: service road, access=private",,
+way/736262476,736262476,,service,0.04192341153156526,47.52510120000309,-122.32888774999556,all,scope or access exclusion,"excluded: service road, access=private",,
+way/770230104,770230104,,service,0.07005070224105034,47.52904822041278,-122.32601375909543,all,scope or access exclusion,"excluded: service road, access=private",,
+way/778481523,778481523,,service,0.2531090286364655,47.527670100498504,-122.3265756291673,all,scope or access exclusion,review: service road (unclassified access),,
+way/784375539,784375539,,service,0.25537976483987446,47.52929023409481,-122.32994011050346,all,scope or access exclusion,"excluded: service road, access=private",,
+way/784375540,784375540,,service,0.11798131555559024,47.529764228753535,-122.33190754394862,all,scope or access exclusion,"excluded: service road, access=private",,
+way/784375541,784375541,,service,0.13005505814190987,47.5287943645484,-122.33213356896864,all,scope or access exclusion,"excluded: service road, access=private",,
+way/841063896,841063896,,service,0.020337546432929298,47.521844199846235,-122.33080026909295,all,scope or access exclusion,review: service=driveway,,
+way/841063900,841063900,,service,0.04931318805870828,47.52372170526486,-122.3321210003077,all,scope or access exclusion,review: service=driveway,,
+way/841063901,841063901,,service,0.033478030622912484,47.52342793175786,-122.33200575001852,all,scope or access exclusion,review: service=driveway,,
+way/875000068,875000068,,service,0.07469968229476943,47.52950914394204,-122.3336175295823,all,scope or access exclusion,"excluded: service road, access=private",,
+way/877362915,877362915,,service,0.09384983139462443,47.52673637978719,-122.32895061999112,all,scope or access exclusion,"excluded: service road, access=private",,
+way/877362916,877362916,,service,0.04759747115246128,47.527211119060446,-122.3285663334829,all,scope or access exclusion,"excluded: service road, access=private",,
+way/900602664,900602664,,service,0.050642457124712444,47.530332610365164,-122.32532624617205,all,scope or access exclusion,review: service road (unclassified access),,
+way/915892694,915892694,,service,0.039179536318831275,47.530126277140425,-122.32578244974827,all,scope or access exclusion,"excluded: service road, access=private",,
+way/919068295,919068295,,service,0.0838789988246178,47.52855267402913,-122.3330314234606,all,scope or access exclusion,"excluded: service road, access=private",,
+way/966568974,966568974,,service,0.013170430955163688,47.522316748524,-122.3259851264871,all,scope or access exclusion,review: service=driveway,,
+way/966569092,966569092,,service,0.011603667796817154,47.5230021000259,-122.33079575000131,all,scope or access exclusion,review: service=driveway,,
+way/966569108,966569108,,service,0.012860860956078721,47.52414135071135,-122.33189650005758,all,scope or access exclusion,review: service=driveway,,
+way/996796754,996796754,,service,0.010080482433703158,47.52461894985812,-122.3300890122193,all,scope or access exclusion,"excluded: service road, access=no",,
+way/998014044,998014044,,service,0.03379528090261743,47.52178715536842,-122.33162592140131,all,scope or access exclusion,review: service=driveway,,
+way/1068994021,1068994021,,service,0.11436212093878823,47.530041849899646,-122.33151146414457,all,scope or access exclusion,"excluded: service road, access=no",,
+way/1074036734,1074036734,,service,0.01642026935638625,47.52247063534505,-122.32975909884219,all,scope or access exclusion,review: service=driveway,,
+way/1074036735,1074036735,,service,0.05089680663026919,47.52245506652019,-122.32932292476647,all,scope or access exclusion,review: service=driveway,,
+way/1093703152,1093703152,,service,0.04448634446893409,47.52837860038001,-122.32523799995549,all,scope or access exclusion,review: service=parking_aisle,,
+way/1093703158,1093703158,,construction,0.011426108401180673,47.52854760000023,-122.32431884999934,all,scope or access exclusion,excluded: highway=construction (not open),,
+way/1095789954,1095789954,,service,0.014785336624166843,47.52275749953182,-122.33011583095166,all,scope or access exclusion,review: service=driveway,,
+way/1201502613,1201502613,,service,0.017399563091489968,47.529842450016154,-122.32897694992329,all,scope or access exclusion,"excluded: service road, access=private",,
+way/1253870523,1253870523,,service,0.01937236910860182,47.52796225000066,-122.33088574999903,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870524,1253870524,,service,0.16043409642320644,47.52806487481609,-122.32982140089526,all,scope or access exclusion,review: service=parking_aisle,,
+way/1253870525,1253870525,,service,0.04523703126651942,47.52805548865406,-122.33118714135745,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870526,1253870526,,service,0.05590543278944897,47.52770080060111,-122.3306146500317,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870527,1253870527,,service,0.027858538116233213,47.5278207012957,-122.33098990795054,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870528,1253870528,,service,0.018260826451085083,47.528134450000586,-122.33068559999928,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870529,1253870529,,service,0.1963971684767753,47.52836689956932,-122.33007430015186,all,scope or access exclusion,review: service=parking_aisle,,
+way/1253870530,1253870530,,service,0.015670759082012067,47.52828710000043,-122.33068650000051,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870531,1253870531,,service,0.015614283784091928,47.52827690000046,-122.33137474999549,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870532,1253870532,,service,0.2572622136997833,47.52901802324101,-122.33051089566823,all,scope or access exclusion,review: service=parking_aisle,,
+way/1253870533,1253870533,,service,0.04009002529281678,47.52884530000291,-122.32879534998018,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870534,1253870534,,service,0.023787571992890087,47.52884449495528,-122.33190485594629,all,scope or access exclusion,review: service road (unclassified access),,
+way/1253870535,1253870535,,service,0.06252511581774946,47.52803005042867,-122.33173904890053,all,scope or access exclusion,review: service road (unclassified access),,
+way/1434483814,1434483814,,service,0.010720088416918,47.52359528908348,-122.33084748072766,all,scope or access exclusion,review: service=driveway,,
+seg/1289,31068301,unnamed ramp,motorway_link,0.0641720090373476,47.52599887667006,-122.33435574673565,baseline,costly covered road,detour to reach / leave; up to 1 passes,10.03,"proxy removal delta (score min), not rerouted"
+seg/1678,231283174,unnamed ramp,primary_link,0.04399524665451795,47.52192258783597,-122.33514297671475,baseline,costly covered road,detour to reach / leave; up to 1 passes,9.43,"proxy removal delta (score min), not rerouted"
+seg/673,6452387,7th Avenue South,residential,0.06836899999982006,47.52194301972633,-122.324977452925,baseline,costly covered road,detour to reach / leave; up to 2 passes,8.9,"proxy removal delta (score min), not rerouted"
+seg/1957,305216103,SR 509,motorway,0.39606796550851553,47.528759862374805,-122.33434540804829,baseline,costly covered road,detour to reach / leave; up to 1 passes,8.7,"proxy removal delta (score min), not rerouted"
+seg/1930,295135974,2nd Avenue South,residential,0.01284971389389554,47.53061405171134,-122.33152528554936,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.75,"proxy removal delta (score min), not rerouted"
+seg/1739,248724409,South Sullivan Street,residential,0.18405934584824898,47.527336123419126,-122.32703590039529,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.54,"proxy removal delta (score min), not rerouted"
+seg/2839,939983323,South Rose Street,residential,0.1602309999999588,47.52902693565166,-122.3240018507829,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.41,"proxy removal delta (score min), not rerouted"
+seg/3851,1216086945,South Southern Street,residential,0.1585880000000323,47.52982258754173,-122.32398070441481,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.4,"proxy removal delta (score min), not rerouted"
+seg/2845,950005236,South Elmgrove Street,residential,0.1527710000000542,47.53054849235234,-122.32393273451972,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.36,"proxy removal delta (score min), not rerouted"
+seg/2968,996517783,South Sullivan Street,residential,0.12672799999996223,47.52731712819822,-122.32380127014045,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.15,"proxy removal delta (score min), not rerouted"
+seg/895,6482047,South Southern Street,residential,0.13567653884785028,47.529845053539916,-122.326427649824,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,6.09,"proxy removal delta (score min), not rerouted"
+seg/485,6416385,South Donovan Street,residential,0.09778771858123643,47.525623956291106,-122.32494469995792,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.65,"proxy removal delta (score min), not rerouted"
+seg/349,6397174,2nd Avenue South,residential,0.096245674612204,47.52236209844071,-122.3317394546758,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.63,"proxy removal delta (score min), not rerouted"
+seg/103,6347537,3rd Avenue South,residential,0.055570047266557746,47.52431220000544,-122.33074830000494,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.58,"proxy removal delta (score min), not rerouted"
+seg/3533+4054+108,1064702853,3rd Avenue South,residential,0.08572216510183989,47.52352570000037,-122.33077729999421,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.56,"proxy removal delta (score min), not rerouted"
+seg/4149+1908,1508785982,7th Avenue South,unclassified,0.08090700178904388,47.52845875660823,-122.32559405553201,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.47,"proxy removal delta (score min), not rerouted"
+seg/4071+668,1446417137,7th Avenue South,residential,0.07260800181291711,47.527011750001144,-122.32559010000114,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.46,"proxy removal delta (score min), not rerouted"
+seg/904,6484350,South Rose Street,residential,0.02550308121315476,47.52903720012512,-122.32537939999993,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.36,"proxy removal delta (score min), not rerouted"
+seg/536,6429210,South Elmgrove Street,unclassified,0.011125889203699094,47.53055535002381,-122.32545300000052,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.17,"proxy removal delta (score min), not rerouted"
+seg/896,6482047,South Southern Street,residential,0.030169982791696866,47.529826001513044,-122.32532875798658,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.14,"proxy removal delta (score min), not rerouted"
+seg/3534+471,1064702854,South Henderson Street,residential,0.01347605970711731,47.52279540001703,-122.33187939999945,baseline,costly covered road,dead end: requires a U-turn (5 min) and a repeated return,5.02,"proxy removal delta (score min), not rerouted"
+seg/536,6429210,South Elmgrove Street,unclassified,0.011125889203699094,47.53055535002381,-122.32545300000052,99% floor,deliberate scenario omission,single segment; max distance to retained coverage 11 m,5.17,proxy delta when removed; scenario total from full rerun
+seg/3534+471,1064702854,South Henderson Street,residential,0.01347605970711731,47.52279540001703,-122.33187939999945,99% floor,deliberate scenario omission,dead-end branch; max distance to retained coverage 13 m,5.02,proxy delta when removed; scenario total from full rerun
+seg/1678,231283174,unnamed ramp,primary_link,0.04399524665451795,47.52192258783597,-122.33514297671475,99% floor,deliberate scenario omission,single segment; max distance to retained coverage 22 m,9.43,proxy delta when removed; scenario total from full rerun
+seg/904,6484350,South Rose Street,residential,0.02550308121315476,47.52903720012512,-122.32537939999993,99% floor,deliberate scenario omission,single segment; max distance to retained coverage 11 m,5.36,proxy delta when removed; scenario total from full rerun
+seg/896,6482047,South Southern Street,residential,0.030169982791696866,47.529826001513044,-122.32532875798658,99% floor,deliberate scenario omission,single segment; max distance to retained coverage 8 m,5.14,proxy delta when removed; scenario total from full rerun
+seg/536,6429210,South Elmgrove Street,unclassified,0.011125889203699094,47.53055535002381,-122.32545300000052,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 11 m,5.17,proxy delta when removed; scenario total from full rerun
+seg/3534+471,1064702854,South Henderson Street,residential,0.01347605970711731,47.52279540001703,-122.33187939999945,95% floor,deliberate scenario omission,dead-end branch; max distance to retained coverage 13 m,5.02,proxy delta when removed; scenario total from full rerun
+seg/1678,231283174,unnamed ramp,primary_link,0.04399524665451795,47.52192258783597,-122.33514297671475,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 22 m,9.43,proxy delta when removed; scenario total from full rerun
+seg/904,6484350,South Rose Street,residential,0.02550308121315476,47.52903720012512,-122.32537939999993,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 11 m,5.36,proxy delta when removed; scenario total from full rerun
+seg/896,6482047,South Southern Street,residential,0.030169982791696866,47.529826001513044,-122.32532875798658,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 8 m,5.14,proxy delta when removed; scenario total from full rerun
+seg/673,6452387,7th Avenue South,residential,0.06836899999982006,47.52194301972633,-122.324977452925,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 68 m,8.9,proxy delta when removed; scenario total from full rerun
+seg/103,6347537,3rd Avenue South,residential,0.055570047266557746,47.52431220000544,-122.33074830000494,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 54 m,5.58,proxy delta when removed; scenario total from full rerun
+seg/528,6427324,Myers Way South,primary,0.05914148283017358,47.522186565383095,-122.33476630057416,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 12 m,4.59,proxy delta when removed; scenario total from full rerun
+seg/1289,31068301,unnamed ramp,motorway_link,0.0641720090373476,47.52599887667006,-122.33435574673565,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 9 m,10.03,proxy delta when removed; scenario total from full rerun
+seg/4071+668,1446417137,7th Avenue South,residential,0.07260800181291711,47.527011750001144,-122.32559010000114,95% floor,deliberate scenario omission,dead-end branch; max distance to retained coverage 41 m,5.46,proxy delta when removed; scenario total from full rerun
+seg/3533+4054+108,1064702853,3rd Avenue South,residential,0.08572216510183989,47.52352570000037,-122.33077729999421,95% floor,deliberate scenario omission,dead-end branch; max distance to retained coverage 76 m,5.56,proxy delta when removed; scenario total from full rerun
+seg/349,6397174,2nd Avenue South,residential,0.096245674612204,47.52236209844071,-122.3317394546758,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 70 m,5.8,proxy delta when removed; scenario total from full rerun
+seg/485,6416385,South Donovan Street,residential,0.09778771858123643,47.525623956291106,-122.32494469995792,95% floor,deliberate scenario omission,single segment; max distance to retained coverage 50 m,5.65,proxy delta when removed; scenario total from full rerun

@@ -1,0 +1,257 @@
+{
+  "length_total_utm_km": 86.41374012405367,
+  "length_total_geodesic_km": 86.44551936429961,
+  "length_utm_vs_geodesic_rel_diff": 0.00036762160120781964,
+  "inventory_clip_eligible_km": 86.41374465747523,
+  "segment_vs_inventory_clip_rel_diff": 5.2461811230335336e-08,
+  "length_sample": [
+    {
+      "seg_id": 7378,
+      "name": "Beacon Avenue South",
+      "highway": "secondary",
+      "utm_m": 14.4,
+      "geodesic_m": 14.4
+    },
+    {
+      "seg_id": 80,
+      "name": "2nd Avenue Southwest",
+      "highway": "residential",
+      "utm_m": 127.3,
+      "geodesic_m": 127.3
+    },
+    {
+      "seg_id": 4142,
+      "name": "West Marginal Way South",
+      "highway": "trunk",
+      "utm_m": 65.2,
+      "geodesic_m": 65.2
+    },
+    {
+      "seg_id": 5192,
+      "name": "5th Avenue South",
+      "highway": "tertiary",
+      "utm_m": 79.2,
+      "geodesic_m": 79.2
+    },
+    {
+      "seg_id": 2762,
+      "name": "West Marginal Way South",
+      "highway": "motorway",
+      "utm_m": 223.9,
+      "geodesic_m": 224.0
+    },
+    {
+      "seg_id": 1484,
+      "name": "23rd Avenue South",
+      "highway": "residential",
+      "utm_m": 85.7,
+      "geodesic_m": 85.8
+    },
+    {
+      "seg_id": 2400,
+      "name": "16th Avenue South",
+      "highway": "primary",
+      "utm_m": 92.4,
+      "geodesic_m": 92.4
+    },
+    {
+      "seg_id": 372,
+      "name": "South Fontanelle Street",
+      "highway": "residential",
+      "utm_m": 129.1,
+      "geodesic_m": 129.2
+    },
+    {
+      "seg_id": 5525,
+      "name": "Beacon Avenue South",
+      "highway": "secondary",
+      "utm_m": 77.2,
+      "geodesic_m": 77.2
+    },
+    {
+      "seg_id": 6808,
+      "name": "",
+      "highway": "residential",
+      "utm_m": 7.5,
+      "geodesic_m": 7.5
+    },
+    {
+      "seg_id": 7926,
+      "name": "South Southern Street",
+      "highway": "residential",
+      "utm_m": 199.6,
+      "geodesic_m": 199.7
+    },
+    {
+      "seg_id": 661,
+      "name": "South Austin Street",
+      "highway": "unclassified",
+      "utm_m": 242.3,
+      "geodesic_m": 242.4
+    }
+  ],
+  "boundary_virtual_nodes": 81,
+  "boundary_split_pieces": 160,
+  "directionality_mismatches": [],
+  "required_oneway_segments": 234,
+  "required_oneway_km": 27.535963368455757,
+  "oneway_sample": [
+    {
+      "seg_id": 8206,
+      "name": "Beacon Avenue South",
+      "highway": "secondary",
+      "osm_way_id": 1428438559,
+      "oneway": 1
+    },
+    {
+      "seg_id": 5054,
+      "name": "",
+      "highway": "motorway_link",
+      "osm_way_id": 531651967,
+      "oneway": 1
+    },
+    {
+      "seg_id": 7899,
+      "name": "Olson Place Southwest",
+      "highway": "primary",
+      "osm_way_id": 1215208057,
+      "oneway": 1
+    },
+    {
+      "seg_id": 7372,
+      "name": "1st Avenue South Bridge",
+      "highway": "motorway",
+      "osm_way_id": 1039476784,
+      "oneway": 1
+    },
+    {
+      "seg_id": 6091,
+      "name": "SR 509",
+      "highway": "motorway",
+      "osm_way_id": 987992096,
+      "oneway": 1
+    },
+    {
+      "seg_id": 7381,
+      "name": "Beacon Avenue South",
+      "highway": "secondary",
+      "osm_way_id": 1049583758,
+      "oneway": 1
+    },
+    {
+      "seg_id": 6763,
+      "name": "",
+      "highway": "residential",
+      "osm_way_id": 997952781,
+      "oneway": 1
+    },
+    {
+      "seg_id": 5131,
+      "name": "Beacon Avenue South",
+      "highway": "secondary",
+      "osm_way_id": 537928615,
+      "oneway": 1
+    }
+  ],
+  "separated_carriageway_pairs": 62,
+  "separated_carriageway_roads": [
+    "1st Avenue South Bridge",
+    "Airport Way South",
+    "Beacon Avenue South",
+    "Highland Park Way Southwest",
+    "Myers Way South",
+    "Olson Place Southwest",
+    "SR 509",
+    "West Marginal Way South"
+  ],
+  "grade_separated_crossings": 20,
+  "same_level_crossings_without_node": 0,
+  "crossings_wrongly_connected": 0,
+  "seattle_crosscheck": {
+    "seattle_segments_in_area": 534,
+    "seattle_km_in_area": 82.69752281171392,
+    "seattle_not_matched_to_eligible_osm": 14,
+    "seattle_unmatched_km": 1.3781020334427063,
+    "unmatched_by_type": {
+      "in OSM but not eligible": 1.131,
+      "missing from OSM": 0.247
+    },
+    "oneway_agree": 510,
+    "oneway_disagree": 10,
+    "oneway_disagreements": [
+      {
+        "street": "HIGHLAND PARK WAY SW BETWEEN 1ST AVE S AND 2ND AV SW TURN RD",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 4524,
+        "osm_way_id": 428020226
+      },
+      {
+        "street": "HIGHLAND PARK WAY SW BETWEEN 2ND AV SW TURN RD AND 2ND AVE SW",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 4129,
+        "osm_way_id": 347402558
+      },
+      {
+        "street": "MYERS WAY S BETWEEN OLSON PL SW AND CITY LIMITS",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 5265,
+        "osm_way_id": 621283327
+      },
+      {
+        "street": "S HOLDEN ST BETWEEN HOLDEN ST OFF RP AND WEST MARGINAL WAY S",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 4111,
+        "osm_way_id": 347250346
+      },
+      {
+        "street": "WEST MARGINAL WAY SW BETWEEN SW FRONT ST AND HIGHLAND PARK WAY SW",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 3423,
+        "osm_way_id": 223890160
+      },
+      {
+        "street": "DUWAMISH RIVER TRL BETWEEN 2ND AVE SW AND 1ST AVE S BRIDGE TRL",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 4129,
+        "osm_way_id": 347402558
+      },
+      {
+        "street": "DUWAMISH RIVER TRL BETWEEN 1ST AVE S BRIDGE TRL AND 1ST AVE S",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 3901,
+        "osm_way_id": 297224938
+      },
+      {
+        "street": "1ST AVE S BETWEEN DUWAMISH RIVER TRL AND WEST MARGINAL WAY S",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 3419,
+        "osm_way_id": 206974055
+      },
+      {
+        "street": "SW CAMBRIDGE ST BETWEEN 4TH AVE SW AND 5TH AVE SW",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 5443,
+        "osm_way_id": 656812436
+      },
+      {
+        "street": "DUWAMISH RIVER TRL BETWEEN S TRENTON ST AND S HENDERSON ST",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 2799,
+        "osm_way_id": 68522648
+      }
+    ],
+    "speed_limit_exact_match_share": 0.9226305609284333,
+    "speed_limit_mean_abs_diff_mph": 0.7833655705996133,
+    "note": "Seattle Streets covers City of Seattle right-of-way only; tolerance 20 m"
+  }
+}

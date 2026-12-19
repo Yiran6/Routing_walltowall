@@ -1,0 +1,32 @@
+{
+  "open_route": {
+    "n_arcs": 434,
+    "required_km": 15.717973315786681,
+    "covered_km": 15.717973315786681,
+    "coverage_pct": 100.0,
+    "n_required": 157,
+    "n_covered": 157,
+    "route_km": 48.47470225932678,
+    "repeated_km": 15.923795272493344,
+    "repeated_time_min": 23.23792115245356,
+    "outside_km": 26.98940351207985,
+    "outside_time_min": 37.74083508872654,
+    "uturns": 20,
+    "base_traversal_min": 74.6749334703974,
+    "turn_delay_min": 9.916666666666666,
+    "uturn_allowance_min": 100.0,
+    "base_driving_time_min": 84.59160013706406,
+    "estimated_driving_time_min": 184.59160013706406,
+    "repeat_surcharge_min": 23.23792115245356,
+    "score_min": 207.82952128951763
+  },
+  "finish_node": 60890648,
+  "finish_latlon": [
+    47.525895600000005,
+    -122.3339934
+  ],
+  "legality_errors": [],
+  "saving_vs_round_trip_min": 6.292564467977343,
+  "score_saving_vs_round_trip_min": 11.918462269287971,
+  "runtime_s": 60.02649474143982
+}

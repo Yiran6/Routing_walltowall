@@ -1,0 +1,10 @@
+area,stage,start,end,wall_s,note
+full_paired,"1 network build, reachability, audit",2026-12-14T16:21:46,2026-12-14T16:22:15,28.6,
+full_paired,2 baseline route + validation,2026-12-14T16:22:15,2026-12-14T16:32:18,603.0,search limit 600s
+full_paired,"4 driver handoff (GPX, maneuvers, maps)",2026-12-14T16:32:18,2026-12-14T16:32:20,2.4,
+full_paired,5 omission scenario 99% floor,2026-12-14T16:32:20,2026-12-14T16:42:24,604.2,greedy 2s + rerun limit 600s
+full_paired,5 omission scenario 95% floor,2026-12-14T16:42:24,2026-12-14T16:52:29,604.5,greedy 3s + rerun limit 600s
+full_paired,5 omission scenario 90% floor,2026-12-14T16:52:29,2026-12-14T17:02:35,606.0,greedy 4s + rerun limit 600s
+full_paired,5 omission scenario 90% floor (repeat-ranked),2026-12-14T17:02:35,2026-12-14T17:13:07,631.7,greedy 30s + rerun limit 600s
+full_paired,3 exceptions table + maps,2026-12-14T17:13:07,2026-12-14T17:13:13,6.4,
+full_paired,total,2026-12-14T16:21:46,2026-12-14T17:13:13,3086.7,whole run

@@ -1,0 +1,187 @@
+{
+  "length_total_utm_km": 15.717973315786683,
+  "length_total_geodesic_km": 15.723770947605546,
+  "length_utm_vs_geodesic_rel_diff": 0.0003687176465608517,
+  "inventory_clip_eligible_km": 15.717974552051732,
+  "segment_vs_inventory_clip_rel_diff": 7.865294891198523e-08,
+  "length_sample": [
+    {
+      "seg_id": 3647,
+      "name": "West Marginal Way South",
+      "highway": "motorway",
+      "utm_m": 205.1,
+      "geodesic_m": 205.2
+    },
+    {
+      "seg_id": 26,
+      "name": "",
+      "highway": "motorway_link",
+      "utm_m": 192.2,
+      "geodesic_m": 192.3
+    },
+    {
+      "seg_id": 2031,
+      "name": "1st Avenue South",
+      "highway": "tertiary",
+      "utm_m": 474.6,
+      "geodesic_m": 474.8
+    },
+    {
+      "seg_id": 2628,
+      "name": "7th Avenue South",
+      "highway": "residential",
+      "utm_m": 94.6,
+      "geodesic_m": 94.6
+    },
+    {
+      "seg_id": 1295,
+      "name": "",
+      "highway": "motorway_link",
+      "utm_m": 433.8,
+      "geodesic_m": 433.9
+    },
+    {
+      "seg_id": 579,
+      "name": "Occidental Avenue South",
+      "highway": "tertiary",
+      "utm_m": 375.0,
+      "geodesic_m": 375.1
+    },
+    {
+      "seg_id": 1288,
+      "name": "South Cloverdale Street",
+      "highway": "primary",
+      "utm_m": 34.3,
+      "geodesic_m": 34.3
+    },
+    {
+      "seg_id": 156,
+      "name": "South Director Street",
+      "highway": "residential",
+      "utm_m": 168.6,
+      "geodesic_m": 168.6
+    },
+    {
+      "seg_id": 2851,
+      "name": "8th Avenue South",
+      "highway": "tertiary",
+      "utm_m": 22.0,
+      "geodesic_m": 22.0
+    },
+    {
+      "seg_id": 3676,
+      "name": "1st Avenue South",
+      "highway": "primary",
+      "utm_m": 38.4,
+      "geodesic_m": 38.4
+    },
+    {
+      "seg_id": 4054,
+      "name": "3rd Avenue South",
+      "highway": "residential",
+      "utm_m": 72.9,
+      "geodesic_m": 72.9
+    },
+    {
+      "seg_id": 330,
+      "name": "South Trenton Street",
+      "highway": "residential",
+      "utm_m": 111.0,
+      "geodesic_m": 111.1
+    }
+  ],
+  "boundary_virtual_nodes": 32,
+  "boundary_split_pieces": 63,
+  "directionality_mismatches": [],
+  "required_oneway_segments": 53,
+  "required_oneway_km": 6.6856123724942265,
+  "oneway_sample": [
+    {
+      "seg_id": 3818,
+      "name": "Myers Way South",
+      "highway": "primary",
+      "osm_way_id": 1215208046,
+      "oneway": 1
+    },
+    {
+      "seg_id": 3176,
+      "name": "",
+      "highway": "residential",
+      "osm_way_id": 998013002,
+      "oneway": 1
+    },
+    {
+      "seg_id": 3648,
+      "name": "West Marginal Way South",
+      "highway": "motorway",
+      "osm_way_id": 1106582173,
+      "oneway": 1
+    },
+    {
+      "seg_id": 3177,
+      "name": "",
+      "highway": "residential",
+      "osm_way_id": 998013002,
+      "oneway": 1
+    },
+    {
+      "seg_id": 1294,
+      "name": "",
+      "highway": "motorway_link",
+      "osm_way_id": 31137260,
+      "oneway": 1
+    },
+    {
+      "seg_id": 26,
+      "name": "",
+      "highway": "motorway_link",
+      "osm_way_id": 6320004,
+      "oneway": 1
+    },
+    {
+      "seg_id": 2928,
+      "name": "SR 509",
+      "highway": "motorway",
+      "osm_way_id": 987992097,
+      "oneway": 1
+    },
+    {
+      "seg_id": 3815,
+      "name": "Myers Way South",
+      "highway": "primary",
+      "osm_way_id": 1215208045,
+      "oneway": 1
+    }
+  ],
+  "separated_carriageway_pairs": 21,
+  "separated_carriageway_roads": [
+    "Myers Way South",
+    "Olson Place Southwest",
+    "SR 509",
+    "West Marginal Way South"
+  ],
+  "grade_separated_crossings": 9,
+  "same_level_crossings_without_node": 0,
+  "crossings_wrongly_connected": 0,
+  "seattle_crosscheck": {
+    "seattle_segments_in_area": 90,
+    "seattle_km_in_area": 14.872838252366204,
+    "seattle_not_matched_to_eligible_osm": 0,
+    "seattle_unmatched_km": 0.0,
+    "unmatched_by_type": {},
+    "oneway_agree": 89,
+    "oneway_disagree": 1,
+    "oneway_disagreements": [
+      {
+        "street": "MYERS WAY S BETWEEN OLSON PL SW AND CITY LIMITS",
+        "seattle_oneway": "N",
+        "osm_oneway": 1,
+        "seg_id": 528,
+        "osm_way_id": 6427324
+      }
+    ],
+    "speed_limit_exact_match_share": 0.8977272727272727,
+    "speed_limit_mean_abs_diff_mph": 1.1363636363636365,
+    "note": "Seattle Streets covers City of Seattle right-of-way only; tolerance 20 m"
+  }
+}

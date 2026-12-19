@@ -1,0 +1,6 @@
+{
+  "downloaded": "2026-12-11",
+  "file": "seattle_streets_20261211.geojson",
+  "n_features": 1204,
+  "source": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Streets_1/FeatureServer/0/query"
+}

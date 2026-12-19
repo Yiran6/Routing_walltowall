@@ -1,0 +1,38 @@
+{
+  "buffer_1500m": {
+    "segments": 4319,
+    "required_units": 785,
+    "unreachable_required": 20,
+    "unreachable_km": 4.905246187984579,
+    "unreachable_ids": [
+      26,
+      32,
+      510,
+      1123,
+      1142,
+      1204,
+      1359,
+      1360,
+      1911,
+      1917,
+      1919,
+      2269,
+      2498,
+      2500,
+      2522,
+      2824,
+      2825,
+      2843,
+      2845,
+      4274
+    ]
+  },
+  "buffer_3000m": {
+    "segments": 8619,
+    "required_units": 785,
+    "unreachable_required": 0,
+    "unreachable_km": 0.0,
+    "unreachable_ids": []
+  },
+  "chosen_buffer_m": 3000
+}

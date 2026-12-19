@@ -1,0 +1,323 @@
+  [2026-12-14T16:21:46] full_paired: run started (search limit 600s, omissions=True, resume=False, divided roads paired=True)
+[1] network + audit
+  reachability: {'buffer_1500m': {'segments': 4319, 'required_units': 785, 'unreachable_required': 20, 'unreachable_km': 4.905246187984579, 'unreachable_ids': [26, 32, 510, 1123, 1142, 1204, 1359, 1360, 1911, 1917, 1919, 2269, 2498, 2500, 2522, 2824, 2825, 2843, 2845, 4274]}, 'buffer_3000m': {'segments': 8619, 'required_units': 785, 'unreachable_required': 0, 'unreachable_km': 0.0, 'unreachable_ids': []}, 'chosen_buffer_m': 3000}
+  divided roads: 81 pairs, 19.32 km both sides -> 9.66 km counted once
+                       name   highway  pairs  both_sides_km  unit_km
+    1st Avenue South Bridge  motorway      5       0.906773 0.453387
+          Airport Way South secondary      2       0.393001 0.196501
+        Beacon Avenue South secondary     26       3.677292 1.838646
+Highland Park Way Southwest     trunk      5       0.394492 0.197246
+                        I 5  motorway      8       5.578957 2.789479
+            Myers Way South   primary      5       0.514395 0.257197
+      Olson Place Southwest   primary      2       0.081875 0.040937
+                     SR 509  motorway     10       3.967751 1.983876
+    West Marginal Way South  motorway     16       3.675261 1.837630
+    West Marginal Way South     trunk      2       0.128034 0.064017
+  [2026-12-14T16:22:15] full_paired: stage '1 network build, reachability, audit' done in 29s 
+[2] baseline route (limit 600s, 785 required segments)
+  iter 1: covered 76.755 km, score 1061.5 min, est 905.8 min (1s)
+  iter 2: covered 76.755 km, score 1050.2 min, est 901.0 min (2s)
+  iter 3: covered 76.755 km, score 1041.7 min, est 896.1 min (3s)
+  iter 6: covered 76.755 km, score 1037.5 min, est 894.1 min (4s)
+  iter 7: covered 76.755 km, score 1027.3 min, est 885.5 min (5s)
+  iter 8: covered 76.755 km, score 1026.1 min, est 885.6 min (5s)
+  iter 15: covered 76.755 km, score 1025.5 min, est 885.8 min (9s)
+  iter 16: covered 76.755 km, score 1025.3 min, est 886.8 min (10s)
+  iter 19: covered 76.755 km, score 1022.7 min, est 884.6 min (12s)
+  iter 21: covered 76.755 km, score 1021.5 min, est 884.9 min (12s)
+  iter 24: covered 76.755 km, score 1016.6 min, est 881.4 min (14s)
+  iter 38: covered 76.755 km, score 1011.3 min, est 878.3 min (21s)
+  iter 41: covered 76.755 km, score 1010.1 min, est 877.7 min (23s)
+  iter 47: covered 76.755 km, score 1008.7 min, est 877.4 min (25s)
+  iter 70: covered 76.755 km, score 1008.1 min, est 876.4 min (38s)
+  iter 119: covered 76.755 km, score 1007.8 min, est 876.1 min (65s)
+  iter 120: covered 76.755 km, score 1000.0 min, est 872.3 min (65s)
+  iter 158: covered 76.755 km, score 999.8 min, est 871.8 min (87s)
+  iter 160: covered 76.755 km, score 999.1 min, est 871.5 min (88s)
+  iter 180: covered 76.755 km, score 993.4 min, est 868.1 min (98s)
+  iter 303: covered 76.755 km, score 993.0 min, est 868.0 min (159s)
+  iter 313: covered 76.755 km, score 992.4 min, est 867.7 min (164s)
+  iter 350: covered 76.755 km, score 991.3 min, est 866.4 min (185s)
+  iter 373: covered 76.755 km, score 990.4 min, est 865.6 min (198s)
+  iter 449: covered 76.755 km, score 990.2 min, est 865.2 min (236s)
+  iter 656: covered 76.755 km, score 989.6 min, est 864.9 min (351s)
+  iter 668: covered 76.755 km, score 989.6 min, est 865.6 min (359s)
+  iter 709: covered 76.755 km, score 989.3 min, est 865.7 min (376s)
+  iter 711: covered 76.755 km, score 989.0 min, est 865.5 min (377s)
+  iter 722: covered 76.755 km, score 988.6 min, est 865.6 min (381s)
+  iter 758: covered 76.755 km, score 988.6 min, est 866.0 min (398s)
+  iter 775: covered 76.755 km, score 986.2 min, est 864.2 min (408s)
+  baseline: {'n_arcs': 1881, 'required_km': 76.75482466798168, 'covered_km': 76.75482466798168, 'coverage_pct': 100.0, 'n_required': 785, 'n_covered': 785, 'route_km': 191.76410939543948, 'repeated_km': 69.92714097829982, 'km_driven_3plus_times': 11.266266431735977, 'repeated_time_min': 122.0146991553309, 'outside_km': 61.00521634585216, 'outside_time_min': 99.88250977288504, 'uturns': 94, 'base_traversal_min': 344.43628422156297, 'turn_delay_min': 49.75, 'uturn_allowance_min': 470.0, 'base_driving_time_min': 394.18628422156297, 'estimated_driving_time_min': 864.186284221563, 'repeat_surcharge_min': 122.0146991553309, 'score_min': 986.2009833768939}  legal=True
+  [2026-12-14T16:32:18] full_paired: stage '2 baseline route + validation' done in 603s search limit 600s
+[4] handoff
+  [2026-12-14T16:32:20] full_paired: stage '4 driver handoff (GPX, maneuvers, maps)' done in 2s 
+[3/5] exceptions
+[5] omission scenarios
+  scenario 99% floor
+   omit (2004,) est -5.4 min, loss 4 m, gap 4 m -> cov 99.99% score 981.6 repeat 69.2 km uturns 94
+   omit (1552,) est -5.0 min, loss 6 m, gap 6 m -> cov 99.99% score 976.7 repeat 69.2 km uturns 93
+   omit (3593,) est -5.0 min, loss 9 m, gap 9 m -> cov 99.97% score 971.7 repeat 69.2 km uturns 92
+   omit (1083,) est -5.0 min, loss 11 m, gap 11 m -> cov 99.96% score 966.7 repeat 69.2 km uturns 91
+   omit (7477,) est -5.2 min, loss 12 m, gap 12 m -> cov 99.94% score 961.4 repeat 69.2 km uturns 90
+   omit (4162,) est -14.1 min, loss 36 m, gap 0 m -> cov 99.90% score 947.3 repeat 65.0 km uturns 90
+   omit (7472, 908) est -5.0 min, loss 13 m, gap 13 m -> cov 99.88% score 942.3 repeat 65.0 km uturns 89
+   omit (1550,) est -5.2 min, loss 17 m, gap 0 m -> cov 99.88% score 937.1 repeat 64.9 km uturns 88
+   omit (3603, 7684) est -5.3 min, loss 24 m, gap 24 m -> cov 99.85% score 931.7 repeat 64.9 km uturns 87
+   omit (1781,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.82% score 926.3 repeat 64.9 km uturns 86
+   omit (2126,) est -5.1 min, loss 26 m, gap 26 m -> cov 99.78% score 921.2 repeat 64.9 km uturns 85
+   omit (1755,) est -5.3 min, loss 30 m, gap 8 m -> cov 99.74% score 915.9 repeat 64.8 km uturns 84
+   omit (4926,) est -5.2 min, loss 33 m, gap 33 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (2574,) est -10.0 min, loss 64 m, gap 9 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (3625,) est -5.2 min, loss 39 m, gap 39 m -> cov 99.57% score 898.1 repeat 62.3 km uturns 82
+   omit (6838,) est -5.3 min, loss 45 m, gap 23 m -> cov 99.51% score 892.8 repeat 62.3 km uturns 81
+   omit (1227,) est -5.3 min, loss 46 m, gap 46 m -> cov 99.45% score 887.6 repeat 62.2 km uturns 80
+   omit (872,) est -5.5 min, loss 49 m, gap 49 m -> cov 99.38% score 882.1 repeat 62.2 km uturns 79
+   omit (1553,) est -5.6 min, loss 52 m, gap 52 m -> cov 99.32% score 876.6 repeat 62.1 km uturns 78
+   omit (869,) est -5.3 min, loss 53 m, gap 53 m -> cov 99.25% score 871.1 repeat 62.1 km uturns 77
+   omit (189,) est -5.6 min, loss 56 m, gap 54 m -> cov 99.17% score 865.5 repeat 62.0 km uturns 76
+   omit (6856,) est -5.6 min, loss 58 m, gap 58 m -> cov 99.10% score 859.9 repeat 62.0 km uturns 75
+   omit (1746,) est -5.5 min, loss 59 m, gap 59 m -> cov 99.02% score 854.4 repeat 61.9 km uturns 74
+   omit (6849,) est -0.1 min, loss 7 m, gap 0 m -> cov 99.01% score 854.3 repeat 61.9 km uturns 74
+   omit (6868,) est -0.1 min, loss 5 m, gap 0 m -> cov 99.00% score 854.2 repeat 61.9 km uturns 74
+   -> {'scenario': '99% floor', 'coverage_floor': 0.99, 'required_km': 76.75482466798168, 'covered_km': 75.99092250743166, 'coverage_pct': 99.0047503022065, 'omitted_km': 0.7639021605500176, 'omitted_pct': 0.9952496977934988, 'route_km': 180.99063096791102, 'repeated_km': 58.76056697461924, 'km_driven_3plus_times': 8.474134531656905, 'outside_km': 54.20539060912844, 'uturns': 75, 'uturn_allowance_min': 375.0, 'repeat_surcharge_min': 103.22200136342252, 'estimated_driving_time_min': 747.3708876388555, 'score_min': 850.5928890022781, 'time_saved_min': 116.81539658270754, 'time_saved_pct': 13.517386090885703, 'score_saved_min': 135.6080943746158, 'min_saved_per_km_omitted': 152.9193169169717, 'runtime_s': 602.0807785987854, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 1.9086740016937256}
+  [2026-12-14T16:42:24] full_paired: stage '5 omission scenario 99% floor' done in 604s greedy 2s + rerun limit 600s
+  scenario 95% floor
+   omit (2004,) est -5.4 min, loss 4 m, gap 4 m -> cov 99.99% score 981.6 repeat 69.2 km uturns 94
+   omit (1552,) est -5.0 min, loss 6 m, gap 6 m -> cov 99.99% score 976.7 repeat 69.2 km uturns 93
+   omit (3593,) est -5.0 min, loss 9 m, gap 9 m -> cov 99.97% score 971.7 repeat 69.2 km uturns 92
+   omit (1083,) est -5.0 min, loss 11 m, gap 11 m -> cov 99.96% score 966.7 repeat 69.2 km uturns 91
+   omit (7477,) est -5.2 min, loss 12 m, gap 12 m -> cov 99.94% score 961.4 repeat 69.2 km uturns 90
+   omit (4162,) est -14.1 min, loss 36 m, gap 0 m -> cov 99.90% score 947.3 repeat 65.0 km uturns 90
+   omit (7472, 908) est -5.0 min, loss 13 m, gap 13 m -> cov 99.88% score 942.3 repeat 65.0 km uturns 89
+   omit (1550,) est -5.2 min, loss 17 m, gap 0 m -> cov 99.88% score 937.1 repeat 64.9 km uturns 88
+   omit (3603, 7684) est -5.3 min, loss 24 m, gap 24 m -> cov 99.85% score 931.7 repeat 64.9 km uturns 87
+   omit (1781,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.82% score 926.3 repeat 64.9 km uturns 86
+   omit (2126,) est -5.1 min, loss 26 m, gap 26 m -> cov 99.78% score 921.2 repeat 64.9 km uturns 85
+   omit (1755,) est -5.3 min, loss 30 m, gap 8 m -> cov 99.74% score 915.9 repeat 64.8 km uturns 84
+   omit (4926,) est -5.2 min, loss 33 m, gap 33 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (2574,) est -10.0 min, loss 64 m, gap 9 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (3625,) est -5.2 min, loss 39 m, gap 39 m -> cov 99.57% score 898.1 repeat 62.3 km uturns 82
+   omit (6838,) est -5.3 min, loss 45 m, gap 23 m -> cov 99.51% score 892.8 repeat 62.3 km uturns 81
+   omit (1227,) est -5.3 min, loss 46 m, gap 46 m -> cov 99.45% score 887.6 repeat 62.2 km uturns 80
+   omit (872,) est -5.5 min, loss 49 m, gap 49 m -> cov 99.38% score 882.1 repeat 62.2 km uturns 79
+   omit (1553,) est -5.6 min, loss 52 m, gap 52 m -> cov 99.32% score 876.6 repeat 62.1 km uturns 78
+   omit (869,) est -5.3 min, loss 53 m, gap 53 m -> cov 99.25% score 871.1 repeat 62.1 km uturns 77
+   omit (189,) est -5.6 min, loss 56 m, gap 54 m -> cov 99.17% score 865.5 repeat 62.0 km uturns 76
+   omit (6856,) est -5.6 min, loss 58 m, gap 58 m -> cov 99.10% score 859.9 repeat 62.0 km uturns 75
+   omit (1746,) est -5.5 min, loss 59 m, gap 59 m -> cov 99.02% score 854.4 repeat 61.9 km uturns 74
+   omit (3345,) est -4.1 min, loss 45 m, gap 44 m -> cov 98.96% score 850.2 repeat 62.1 km uturns 73
+   omit (911,) est -5.7 min, loss 62 m, gap 71 m -> cov 98.88% score 842.2 repeat 61.5 km uturns 72
+   omit (6655,) est -5.4 min, loss 58 m, gap 29 m -> cov 98.81% score 836.9 repeat 61.5 km uturns 71
+   omit (3344,) est -1.7 min, loss 19 m, gap 0 m -> cov 98.78% score 835.2 repeat 61.2 km uturns 71
+   omit (1654,) est -5.6 min, loss 65 m, gap 44 m -> cov 98.70% score 829.5 repeat 61.2 km uturns 70
+   omit (1824,) est -5.7 min, loss 67 m, gap 38 m -> cov 98.61% score 823.9 repeat 61.1 km uturns 69
+   omit (8051,) est -5.4 min, loss 64 m, gap 64 m -> cov 98.52% score 818.5 repeat 61.0 km uturns 68
+   omit (6259,) est -5.7 min, loss 70 m, gap 46 m -> cov 98.43% score 812.8 repeat 61.0 km uturns 67
+   omit (6654,) est -3.1 min, loss 38 m, gap 38 m -> cov 98.38% score 809.7 repeat 61.3 km uturns 66
+   omit (1367,) est -2.4 min, loss 2 m, gap 0 m -> cov 98.38% score 807.3 repeat 60.9 km uturns 66
+   omit (8483, 3875) est -6.4 min, loss 81 m, gap 48 m -> cov 98.28% score 806.8 repeat 60.8 km uturns 66
+   omit (1876,) est -5.8 min, loss 76 m, gap 50 m -> cov 98.18% score 800.9 repeat 60.8 km uturns 65
+   omit (8323, 1346) est -5.5 min, loss 73 m, gap 38 m -> cov 98.09% score 795.5 repeat 60.7 km uturns 64
+   omit (3631,) est -5.5 min, loss 77 m, gap 69 m -> cov 97.98% score 790.0 repeat 60.6 km uturns 63
+   omit (1745,) est -5.8 min, loss 82 m, gap 59 m -> cov 97.88% score 784.2 repeat 60.5 km uturns 62
+   omit (645,) est -5.7 min, loss 85 m, gap 85 m -> cov 97.77% score 778.5 repeat 60.4 km uturns 61
+   omit (7392,) est -5.5 min, loss 82 m, gap 42 m -> cov 97.66% score 773.0 repeat 60.4 km uturns 60
+   omit (3418,) est -6.5 min, loss 98 m, gap 67 m -> cov 97.53% score 766.7 repeat 60.2 km uturns 59
+   omit (3776,) est -5.7 min, loss 88 m, gap 88 m -> cov 97.42% score 761.0 repeat 60.1 km uturns 58
+   omit (7471, 8298, 194) est -5.6 min, loss 86 m, gap 76 m -> cov 97.31% score 755.4 repeat 60.0 km uturns 57
+   omit (5580,) est -5.4 min, loss 87 m, gap 76 m -> cov 97.19% score 750.0 repeat 59.9 km uturns 56
+   omit (3874,) est -5.6 min, loss 89 m, gap 44 m -> cov 97.08% score 744.2 repeat 59.8 km uturns 55
+   omit (5944,) est -5.6 min, loss 91 m, gap 89 m -> cov 96.96% score 738.6 repeat 59.7 km uturns 54
+   omit (3598,) est -5.6 min, loss 96 m, gap 48 m -> cov 96.83% score 733.0 repeat 59.6 km uturns 53
+   omit (705,) est -5.6 min, loss 96 m, gap 56 m -> cov 96.71% score 727.4 repeat 59.5 km uturns 52
+   omit (554,) est -5.6 min, loss 97 m, gap 97 m -> cov 96.58% score 721.7 repeat 59.5 km uturns 51
+   omit (933,) est -5.6 min, loss 98 m, gap 57 m -> cov 96.45% score 715.9 repeat 59.4 km uturns 50
+   omit (2121,) est -5.7 min, loss 100 m, gap 60 m -> cov 96.32% score 710.2 repeat 59.3 km uturns 49
+   omit (3626,) est -6.0 min, loss 107 m, gap 107 m -> cov 96.18% score 704.3 repeat 59.1 km uturns 48
+   omit (838,) est -5.8 min, loss 106 m, gap 82 m -> cov 96.05% score 698.5 repeat 59.0 km uturns 47
+   omit (8372, 903) est -5.9 min, loss 108 m, gap 53 m -> cov 95.91% score 692.6 repeat 58.9 km uturns 46
+   omit (1186,) est -5.7 min, loss 105 m, gap 77 m -> cov 95.77% score 686.9 repeat 58.8 km uturns 45
+   omit (7508,) est -5.8 min, loss 115 m, gap 115 m -> cov 95.62% score 681.1 repeat 58.7 km uturns 44
+   omit (2935,) est -4.1 min, loss 82 m, gap 22 m -> cov 95.51% score 677.8 repeat 58.2 km uturns 44
+   omit (8413, 8527) est -5.9 min, loss 112 m, gap 112 m -> cov 95.36% score 671.8 repeat 58.0 km uturns 43
+   omit (1131,) est -5.8 min, loss 124 m, gap 72 m -> cov 95.20% score 666.0 repeat 57.9 km uturns 42
+   omit (7396, 278) est -5.8 min, loss 125 m, gap 125 m -> cov 95.04% score 660.2 repeat 57.8 km uturns 41
+   omit (6849,) est -0.1 min, loss 7 m, gap 0 m -> cov 95.03% score 660.0 repeat 57.8 km uturns 41
+   omit (6868,) est -0.1 min, loss 5 m, gap 0 m -> cov 95.02% score 660.0 repeat 57.8 km uturns 41
+   -> {'scenario': '95% floor', 'coverage_floor': 0.95, 'required_km': 76.75482466798168, 'covered_km': 72.94061060324258, 'coverage_pct': 95.03065236454093, 'omitted_km': 3.8142140647391045, 'omitted_pct': 4.969347635459073, 'route_km': 176.05951526380525, 'repeated_km': 58.012654222946644, 'km_driven_3plus_times': 7.520559733240962, 'outside_km': 55.13996079435749, 'uturns': 41, 'uturn_allowance_min': 205.0, 'repeat_surcharge_min': 97.20754527639042, 'estimated_driving_time_min': 559.5177594670641, 'score_min': 656.7253047434546, 'time_saved_min': 304.6685247544989, 'time_saved_pct': 35.25495952865493, 'score_saved_min': 329.4756786334393, 'min_saved_per_km_omitted': 79.87714364829141, 'runtime_s': 603.2996935844421, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 3.0746779441833496}
+  [2026-12-14T16:52:29] full_paired: stage '5 omission scenario 95% floor' done in 604s greedy 3s + rerun limit 600s
+  scenario 90% floor
+   omit (2004,) est -5.4 min, loss 4 m, gap 4 m -> cov 99.99% score 981.6 repeat 69.2 km uturns 94
+   omit (1552,) est -5.0 min, loss 6 m, gap 6 m -> cov 99.99% score 976.7 repeat 69.2 km uturns 93
+   omit (3593,) est -5.0 min, loss 9 m, gap 9 m -> cov 99.97% score 971.7 repeat 69.2 km uturns 92
+   omit (1083,) est -5.0 min, loss 11 m, gap 11 m -> cov 99.96% score 966.7 repeat 69.2 km uturns 91
+   omit (7477,) est -5.2 min, loss 12 m, gap 12 m -> cov 99.94% score 961.4 repeat 69.2 km uturns 90
+   omit (4162,) est -14.1 min, loss 36 m, gap 0 m -> cov 99.90% score 947.3 repeat 65.0 km uturns 90
+   omit (7472, 908) est -5.0 min, loss 13 m, gap 13 m -> cov 99.88% score 942.3 repeat 65.0 km uturns 89
+   omit (1550,) est -5.2 min, loss 17 m, gap 0 m -> cov 99.88% score 937.1 repeat 64.9 km uturns 88
+   omit (3603, 7684) est -5.3 min, loss 24 m, gap 24 m -> cov 99.85% score 931.7 repeat 64.9 km uturns 87
+   omit (1781,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.82% score 926.3 repeat 64.9 km uturns 86
+   omit (2126,) est -5.1 min, loss 26 m, gap 26 m -> cov 99.78% score 921.2 repeat 64.9 km uturns 85
+   omit (1755,) est -5.3 min, loss 30 m, gap 8 m -> cov 99.74% score 915.9 repeat 64.8 km uturns 84
+   omit (4926,) est -5.2 min, loss 33 m, gap 33 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (2574,) est -10.0 min, loss 64 m, gap 9 m -> cov 99.70% score 910.7 repeat 64.8 km uturns 83
+   omit (3625,) est -5.2 min, loss 39 m, gap 39 m -> cov 99.57% score 898.1 repeat 62.3 km uturns 82
+   omit (6838,) est -5.3 min, loss 45 m, gap 23 m -> cov 99.51% score 892.8 repeat 62.3 km uturns 81
+   omit (1227,) est -5.3 min, loss 46 m, gap 46 m -> cov 99.45% score 887.6 repeat 62.2 km uturns 80
+   omit (872,) est -5.5 min, loss 49 m, gap 49 m -> cov 99.38% score 882.1 repeat 62.2 km uturns 79
+   omit (1553,) est -5.6 min, loss 52 m, gap 52 m -> cov 99.32% score 876.6 repeat 62.1 km uturns 78
+   omit (869,) est -5.3 min, loss 53 m, gap 53 m -> cov 99.25% score 871.1 repeat 62.1 km uturns 77
+   omit (189,) est -5.6 min, loss 56 m, gap 54 m -> cov 99.17% score 865.5 repeat 62.0 km uturns 76
+   omit (6856,) est -5.6 min, loss 58 m, gap 58 m -> cov 99.10% score 859.9 repeat 62.0 km uturns 75
+   omit (1746,) est -5.5 min, loss 59 m, gap 59 m -> cov 99.02% score 854.4 repeat 61.9 km uturns 74
+   omit (3345,) est -4.1 min, loss 45 m, gap 44 m -> cov 98.96% score 850.2 repeat 62.1 km uturns 73
+   omit (911,) est -5.7 min, loss 62 m, gap 71 m -> cov 98.88% score 842.2 repeat 61.5 km uturns 72
+   omit (6655,) est -5.4 min, loss 58 m, gap 29 m -> cov 98.81% score 836.9 repeat 61.5 km uturns 71
+   omit (3344,) est -1.7 min, loss 19 m, gap 0 m -> cov 98.78% score 835.2 repeat 61.2 km uturns 71
+   omit (1654,) est -5.6 min, loss 65 m, gap 44 m -> cov 98.70% score 829.5 repeat 61.2 km uturns 70
+   omit (1824,) est -5.7 min, loss 67 m, gap 38 m -> cov 98.61% score 823.9 repeat 61.1 km uturns 69
+   omit (8051,) est -5.4 min, loss 64 m, gap 64 m -> cov 98.52% score 818.5 repeat 61.0 km uturns 68
+   omit (6259,) est -5.7 min, loss 70 m, gap 46 m -> cov 98.43% score 812.8 repeat 61.0 km uturns 67
+   omit (6654,) est -3.1 min, loss 38 m, gap 38 m -> cov 98.38% score 809.7 repeat 61.3 km uturns 66
+   omit (1367,) est -2.4 min, loss 2 m, gap 0 m -> cov 98.38% score 807.3 repeat 60.9 km uturns 66
+   omit (8483, 3875) est -6.4 min, loss 81 m, gap 48 m -> cov 98.28% score 806.8 repeat 60.8 km uturns 66
+   omit (1876,) est -5.8 min, loss 76 m, gap 50 m -> cov 98.18% score 800.9 repeat 60.8 km uturns 65
+   omit (8323, 1346) est -5.5 min, loss 73 m, gap 38 m -> cov 98.09% score 795.5 repeat 60.7 km uturns 64
+   omit (3631,) est -5.5 min, loss 77 m, gap 69 m -> cov 97.98% score 790.0 repeat 60.6 km uturns 63
+   omit (1745,) est -5.8 min, loss 82 m, gap 59 m -> cov 97.88% score 784.2 repeat 60.5 km uturns 62
+   omit (645,) est -5.7 min, loss 85 m, gap 85 m -> cov 97.77% score 778.5 repeat 60.4 km uturns 61
+   omit (7392,) est -5.5 min, loss 82 m, gap 42 m -> cov 97.66% score 773.0 repeat 60.4 km uturns 60
+   omit (3418,) est -6.5 min, loss 98 m, gap 67 m -> cov 97.53% score 766.7 repeat 60.2 km uturns 59
+   omit (3776,) est -5.7 min, loss 88 m, gap 88 m -> cov 97.42% score 761.0 repeat 60.1 km uturns 58
+   omit (7471, 8298, 194) est -5.6 min, loss 86 m, gap 76 m -> cov 97.31% score 755.4 repeat 60.0 km uturns 57
+   omit (5580,) est -5.4 min, loss 87 m, gap 76 m -> cov 97.19% score 750.0 repeat 59.9 km uturns 56
+   omit (3874,) est -5.6 min, loss 89 m, gap 44 m -> cov 97.08% score 744.2 repeat 59.8 km uturns 55
+   omit (5944,) est -5.6 min, loss 91 m, gap 89 m -> cov 96.96% score 738.6 repeat 59.7 km uturns 54
+   omit (3598,) est -5.6 min, loss 96 m, gap 48 m -> cov 96.83% score 733.0 repeat 59.6 km uturns 53
+   omit (705,) est -5.6 min, loss 96 m, gap 56 m -> cov 96.71% score 727.4 repeat 59.5 km uturns 52
+   omit (554,) est -5.6 min, loss 97 m, gap 97 m -> cov 96.58% score 721.7 repeat 59.5 km uturns 51
+   omit (933,) est -5.6 min, loss 98 m, gap 57 m -> cov 96.45% score 715.9 repeat 59.4 km uturns 50
+   omit (2121,) est -5.7 min, loss 100 m, gap 60 m -> cov 96.32% score 710.2 repeat 59.3 km uturns 49
+   omit (3626,) est -6.0 min, loss 107 m, gap 107 m -> cov 96.18% score 704.3 repeat 59.1 km uturns 48
+   omit (838,) est -5.8 min, loss 106 m, gap 82 m -> cov 96.05% score 698.5 repeat 59.0 km uturns 47
+   omit (8372, 903) est -5.9 min, loss 108 m, gap 53 m -> cov 95.91% score 692.6 repeat 58.9 km uturns 46
+   omit (1186,) est -5.7 min, loss 105 m, gap 77 m -> cov 95.77% score 686.9 repeat 58.8 km uturns 45
+   omit (7508,) est -5.8 min, loss 115 m, gap 115 m -> cov 95.62% score 681.1 repeat 58.7 km uturns 44
+   omit (2935,) est -4.1 min, loss 82 m, gap 22 m -> cov 95.51% score 677.8 repeat 58.2 km uturns 44
+   omit (8413, 8527) est -5.9 min, loss 112 m, gap 112 m -> cov 95.36% score 671.8 repeat 58.0 km uturns 43
+   omit (1131,) est -5.8 min, loss 124 m, gap 72 m -> cov 95.20% score 666.0 repeat 57.9 km uturns 42
+   omit (7396, 278) est -5.8 min, loss 125 m, gap 125 m -> cov 95.04% score 660.2 repeat 57.8 km uturns 41
+   omit (2217,) est -6.2 min, loss 136 m, gap 97 m -> cov 94.86% score 654.0 repeat 57.7 km uturns 40
+   omit (6263,) est -5.9 min, loss 130 m, gap 65 m -> cov 94.69% score 648.1 repeat 57.5 km uturns 39
+   omit (7461,) est -6.0 min, loss 133 m, gap 67 m -> cov 94.52% score 642.1 repeat 57.4 km uturns 38
+   omit (2120, 7466) est -6.0 min, loss 141 m, gap 79 m -> cov 94.34% score 636.1 repeat 57.3 km uturns 37
+   omit (62,) est -4.1 min, loss 99 m, gap 33 m -> cov 94.21% score 632.6 repeat 56.3 km uturns 37
+   omit (4041,) est -6.0 min, loss 148 m, gap 65 m -> cov 94.01% score 626.6 repeat 56.2 km uturns 36
+   omit (5902,) est -6.3 min, loss 158 m, gap 79 m -> cov 93.81% score 620.3 repeat 56.0 km uturns 35
+   omit (3913,) est -6.4 min, loss 163 m, gap 148 m -> cov 93.60% score 613.9 repeat 55.8 km uturns 34
+   omit (2405, 3728) est -5.6 min, loss 143 m, gap 75 m -> cov 93.43% score 608.2 repeat 55.9 km uturns 33
+   omit (1812,) est -2.3 min, loss 20 m, gap 0 m -> cov 93.38% score 606.0 repeat 55.5 km uturns 33
+   omit (7427, 374) est -6.4 min, loss 165 m, gap 65 m -> cov 93.17% score 599.6 repeat 55.3 km uturns 32
+   omit (4207,) est -6.1 min, loss 157 m, gap 105 m -> cov 92.96% score 593.5 repeat 55.2 km uturns 31
+   omit (7982,) est -6.1 min, loss 164 m, gap 88 m -> cov 92.75% score 587.3 repeat 55.0 km uturns 30
+   omit (5897,) est -6.1 min, loss 165 m, gap 117 m -> cov 92.53% score 581.2 repeat 54.9 km uturns 29
+   omit (8319,) est -6.2 min, loss 173 m, gap 87 m -> cov 92.31% score 575.0 repeat 54.7 km uturns 28
+   omit (1351,) est -8.5 min, loss 237 m, gap 142 m -> cov 92.00% score 566.9 repeat 54.3 km uturns 27
+   omit (916,) est -2.2 min, loss 62 m, gap 18 m -> cov 91.92% score 569.0 repeat 54.7 km uturns 27
+   omit (3599,) est -6.5 min, loss 184 m, gap 88 m -> cov 91.68% score 562.5 repeat 54.5 km uturns 26
+   omit (3600,) est -5.4 min, loss 157 m, gap 64 m -> cov 91.48% score 557.1 repeat 54.5 km uturns 25
+   omit (647, 5227) est -6.4 min, loss 194 m, gap 72 m -> cov 91.22% score 547.7 repeat 53.9 km uturns 24
+   omit (1372,) est -6.6 min, loss 207 m, gap 79 m -> cov 90.95% score 541.0 repeat 53.7 km uturns 23
+   omit (341, 3465) est -9.2 min, loss 292 m, gap 97 m -> cov 90.57% score 532.3 repeat 53.2 km uturns 22
+   omit (4133,) est -6.7 min, loss 234 m, gap 72 m -> cov 90.27% score 525.6 repeat 53.0 km uturns 21
+   omit (1932,) est -1.8 min, loss 79 m, gap 26 m -> cov 90.27% score 525.6 repeat 53.0 km uturns 21
+   omit (7981,) est -1.6 min, loss 86 m, gap 34 m -> cov 90.16% score 524.0 repeat 52.7 km uturns 21
+   omit (6852,) est -0.1 min, loss 8 m, gap 0 m -> cov 90.15% score 523.9 repeat 52.7 km uturns 21
+   omit (6860,) est -0.1 min, loss 8 m, gap 0 m -> cov 90.14% score 523.7 repeat 52.7 km uturns 21
+   omit (6849,) est -0.1 min, loss 7 m, gap 0 m -> cov 90.13% score 523.6 repeat 52.7 km uturns 21
+   omit (6868,) est -0.1 min, loss 5 m, gap 0 m -> cov 90.12% score 523.5 repeat 52.7 km uturns 21
+   omit (906,) est -1.0 min, loss 78 m, gap 26 m -> cov 90.02% score 522.5 repeat 52.6 km uturns 21
+   -> {'scenario': '90% floor', 'coverage_floor': 0.9, 'required_km': 76.75482466798168, 'covered_km': 69.10575850041296, 'coverage_pct': 90.03441646742563, 'omitted_km': 7.649066167568719, 'omitted_pct': 9.965583532574378, 'route_km': 163.74987557025912, 'repeated_km': 49.81049592637524, 'km_driven_3plus_times': 8.31860430684778, 'outside_km': 51.50125188156281, 'uturns': 21, 'uturn_allowance_min': 105.0, 'repeat_surcharge_min': 82.89099279115402, 'estimated_driving_time_min': 433.28077058273027, 'score_min': 516.1717633738843, 'time_saved_min': 430.90551363883276, 'time_saved_pct': 49.862572631198546, 'score_saved_min': 470.0292200030095, 'min_saved_per_km_omitted': 56.33439483970335, 'runtime_s': 604.4851188659668, 'ranking': 'score saved per km lost (drive + U-turn + repeat)', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 4.22724723815918}
+  [2026-12-14T17:02:35] full_paired: stage '5 omission scenario 90% floor' done in 606s greedy 4s + rerun limit 600s
+  scenario 90% floor (repeat-ranked)
+   omit (4162,) est -14.1 min, loss 36 m, gap 0 m -> cov 99.95% score 972.1 repeat 65.7 km uturns 94
+   omit (2004,) est -5.4 min, loss 4 m, gap 4 m -> cov 99.95% score 967.6 repeat 65.0 km uturns 94
+   omit (2574,) est -10.0 min, loss 64 m, gap 9 m -> cov 99.95% score 967.6 repeat 65.0 km uturns 94
+   omit (3687,) est -14.7 min, loss 350 m, gap 96 m -> cov 99.41% score 952.4 repeat 62.3 km uturns 93
+   omit (3418,) est -6.5 min, loss 98 m, gap 67 m -> cov 99.28% score 940.9 repeat 62.0 km uturns 91
+   omit (1351,) est -8.5 min, loss 237 m, gap 142 m -> cov 98.97% score 932.8 repeat 61.6 km uturns 90
+   omit (341, 3465) est -9.2 min, loss 292 m, gap 96 m -> cov 98.59% score 924.0 repeat 61.2 km uturns 89
+   omit (911,) est -5.7 min, loss 62 m, gap 71 m -> cov 98.51% score 918.3 repeat 61.1 km uturns 88
+   omit (7477,) est -5.2 min, loss 12 m, gap 12 m -> cov 98.49% score 913.2 repeat 61.1 km uturns 87
+   omit (8319,) est -6.2 min, loss 173 m, gap 87 m -> cov 98.27% score 904.0 repeat 60.4 km uturns 86
+   omit (1745,) est -5.5 min, loss 82 m, gap 59 m -> cov 98.16% score 898.5 repeat 60.4 km uturns 85
+   omit (8051,) est -5.4 min, loss 64 m, gap 64 m -> cov 98.08% score 893.1 repeat 60.3 km uturns 84
+   omit (647, 5227) est -6.4 min, loss 194 m, gap 72 m -> cov 97.83% score 886.8 repeat 60.1 km uturns 83
+   omit (2007,) est -6.4 min, loss 170 m, gap 97 m -> cov 97.60% score 880.3 repeat 59.9 km uturns 82
+   omit (62,) est -4.1 min, loss 99 m, gap 33 m -> cov 97.47% score 876.2 repeat 58.8 km uturns 82
+   omit (2935,) est -4.1 min, loss 82 m, gap 22 m -> cov 97.37% score 872.8 repeat 58.3 km uturns 82
+   omit (4926,) est -5.2 min, loss 33 m, gap 33 m -> cov 97.32% score 867.7 repeat 58.3 km uturns 81
+   omit (1083,) est -5.0 min, loss 11 m, gap 11 m -> cov 97.31% score 862.7 repeat 58.2 km uturns 80
+   omit (2644,) est -1.9 min, loss 144 m, gap 20 m -> cov 97.12% score 860.9 repeat 57.9 km uturns 80
+   omit (1553,) est -5.5 min, loss 52 m, gap 52 m -> cov 97.06% score 855.4 repeat 57.8 km uturns 79
+   omit (1744,) est -5.8 min, loss 80 m, gap 80 m -> cov 96.95% score 849.7 repeat 57.8 km uturns 78
+   omit (3598,) est -5.6 min, loss 96 m, gap 48 m -> cov 96.83% score 844.0 repeat 57.7 km uturns 77
+   omit (872,) est -5.5 min, loss 49 m, gap 49 m -> cov 96.76% score 838.6 repeat 57.6 km uturns 76
+   omit (7982,) est -6.1 min, loss 164 m, gap 81 m -> cov 96.55% score 832.5 repeat 57.4 km uturns 75
+   omit (2781,) est -14.3 min, loss 1203 m, gap 47 m -> cov 94.98% score 818.2 repeat 56.2 km uturns 74
+   omit (2127,) est -5.4 min, loss 64 m, gap 43 m -> cov 94.90% score 812.8 repeat 56.2 km uturns 73
+   omit (3776,) est -5.7 min, loss 88 m, gap 88 m -> cov 94.78% score 807.0 repeat 56.1 km uturns 72
+   omit (3913,) est -6.4 min, loss 163 m, gap 148 m -> cov 94.57% score 800.6 repeat 55.9 km uturns 71
+   omit (869,) est -0.4 min, loss 53 m, gap 53 m -> cov 94.50% score 800.2 repeat 55.9 km uturns 71
+   omit (6259,) est -5.7 min, loss 70 m, gap 46 m -> cov 94.41% score 794.6 repeat 55.8 km uturns 70
+   omit (7985,) est -5.9 min, loss 129 m, gap 56 m -> cov 94.24% score 788.7 repeat 55.7 km uturns 69
+   omit (2120, 7466) est -6.0 min, loss 141 m, gap 79 m -> cov 94.06% score 782.7 repeat 55.5 km uturns 68
+   omit (6852,) est -0.1 min, loss 8 m, gap 0 m -> cov 94.05% score 782.6 repeat 55.5 km uturns 68
+   omit (7508,) est -0.9 min, loss 115 m, gap 115 m -> cov 93.90% score 781.7 repeat 55.4 km uturns 68
+   omit (1754,) est -6.1 min, loss 136 m, gap 68 m -> cov 93.72% score 775.6 repeat 55.3 km uturns 67
+   omit (6860,) est -0.1 min, loss 8 m, gap 0 m -> cov 93.71% score 775.5 repeat 55.2 km uturns 67
+   omit (6849,) est -0.1 min, loss 7 m, gap 0 m -> cov 93.70% score 775.4 repeat 55.2 km uturns 67
+   omit (3603, 7684) est -5.3 min, loss 24 m, gap 24 m -> cov 93.67% score 770.0 repeat 55.2 km uturns 66
+   omit (6868,) est -0.1 min, loss 5 m, gap 0 m -> cov 93.66% score 769.9 repeat 55.2 km uturns 66
+   omit (5580,) est -5.4 min, loss 87 m, gap 76 m -> cov 93.55% score 764.5 repeat 55.1 km uturns 65
+   omit (5902,) est -6.3 min, loss 158 m, gap 79 m -> cov 93.35% score 758.1 repeat 54.9 km uturns 64
+   omit (645,) est -5.7 min, loss 85 m, gap 85 m -> cov 93.24% score 752.4 repeat 54.8 km uturns 63
+   omit (4133,) est -6.7 min, loss 234 m, gap 72 m -> cov 92.93% score 745.8 repeat 54.6 km uturns 62
+   omit (6838,) est -5.3 min, loss 45 m, gap 23 m -> cov 92.87% score 740.5 repeat 54.6 km uturns 61
+   omit (933,) est -5.6 min, loss 98 m, gap 57 m -> cov 92.74% score 734.9 repeat 54.5 km uturns 60
+   omit (7472, 908) est -5.0 min, loss 13 m, gap 13 m -> cov 92.73% score 729.8 repeat 54.5 km uturns 59
+   omit (1372,) est -6.6 min, loss 207 m, gap 79 m -> cov 92.46% score 723.2 repeat 54.3 km uturns 58
+   omit (2126,) est -0.4 min, loss 26 m, gap 26 m -> cov 92.42% score 722.8 repeat 54.2 km uturns 58
+   omit (7461,) est -6.0 min, loss 133 m, gap 67 m -> cov 92.25% score 716.8 repeat 54.1 km uturns 57
+   omit (8483, 3875) est -5.5 min, loss 81 m, gap 48 m -> cov 92.15% score 711.3 repeat 54.0 km uturns 56
+   omit (4207,) est -6.1 min, loss 157 m, gap 105 m -> cov 91.94% score 705.2 repeat 53.9 km uturns 55
+   omit (4041,) est -6.0 min, loss 148 m, gap 65 m -> cov 91.75% score 699.2 repeat 53.7 km uturns 54
+   omit (1654,) est -5.6 min, loss 65 m, gap 44 m -> cov 91.66% score 693.5 repeat 53.7 km uturns 53
+   omit (7427, 374) est -6.4 min, loss 165 m, gap 65 m -> cov 91.45% score 687.1 repeat 53.5 km uturns 52
+   omit (1755,) est -5.4 min, loss 30 m, gap 30 m -> cov 91.41% score 681.7 repeat 53.5 km uturns 51
+   omit (8413, 8527) est -5.9 min, loss 112 m, gap 112 m -> cov 91.26% score 675.8 repeat 53.3 km uturns 50
+   omit (6263,) est -5.9 min, loss 130 m, gap 65 m -> cov 91.09% score 669.9 repeat 53.2 km uturns 49
+   omit (5897,) est -6.1 min, loss 165 m, gap 82 m -> cov 90.88% score 663.7 repeat 53.1 km uturns 48
+   omit (646,) est -6.1 min, loss 122 m, gap 95 m -> cov 90.72% score 657.6 repeat 52.9 km uturns 47
+   omit (5406,) est -0.3 min, loss 33 m, gap 0 m -> cov 90.72% score 657.6 repeat 52.9 km uturns 47
+   omit (3599,) est -6.5 min, loss 184 m, gap 88 m -> cov 90.48% score 651.1 repeat 52.7 km uturns 46
+   omit (5944,) est -5.6 min, loss 91 m, gap 89 m -> cov 90.36% score 645.5 repeat 52.7 km uturns 45
+   omit (7396, 278) est -5.8 min, loss 125 m, gap 125 m -> cov 90.20% score 639.7 repeat 52.5 km uturns 44
+   omit (8372, 903) est -5.9 min, loss 108 m, gap 53 m -> cov 90.06% score 633.8 repeat 52.4 km uturns 43
+   omit (1781,) est -0.4 min, loss 26 m, gap 26 m -> cov 90.02% score 633.3 repeat 52.4 km uturns 43
+   omit (3593,) est -5.0 min, loss 9 m, gap 9 m -> cov 90.01% score 628.3 repeat 52.4 km uturns 42
+   omit (1552,) est -5.2 min, loss 6 m, gap 6 m -> cov 90.00% score 623.1 repeat 52.4 km uturns 41
+   -> {'scenario': '90% floor (repeat-ranked)', 'coverage_floor': 0.9, 'required_km': 76.75482466798168, 'covered_km': 69.08117164029599, 'coverage_pct': 90.00238348419188, 'omitted_km': 7.673653027685688, 'omitted_pct': 9.997616515808103, 'route_km': 165.26779205495043, 'repeated_km': 51.83215321935541, 'km_driven_3plus_times': 7.31960203839723, 'outside_km': 53.186790375288275, 'uturns': 41, 'uturn_allowance_min': 205.0, 'repeat_surcharge_min': 84.69030396446792, 'estimated_driving_time_min': 534.4055658995991, 'score_min': 619.0958698640669, 'time_saved_min': 329.78071832196395, 'time_saved_pct': 38.16083688704016, 'score_saved_min': 367.10511351282696, 'min_saved_per_km_omitted': 42.97571406110645, 'runtime_s': 630.3859026432037, 'ranking': 'repeated km removed per km lost', 'floor_met': True, 'legality_errors': 0, 'greedy_s': 30.113200187683105}
+  [2026-12-14T17:13:07] full_paired: stage '5 omission scenario 90% floor (repeat-ranked)' done in 632s greedy 30s + rerun limit 600s
+                 scenario       divided_roads                                           ranking  coverage_floor  required_km  covered_km  coverage_pct  route_km  repeated_km  km_driven_3plus_times  outside_km  uturns  uturn_allowance_min  repeat_surcharge_min  estimated_driving_time_min  score_min floor_met  legality_errors  runtime_s
+       previous: baseline both sides required                                               NaN             NaN        86.41       86.41        100.00    221.22        85.56                    NaN       80.52      94                470.0                135.87                      899.28    1035.15       NaN              NaN     600.11
+      previous: 99% floor both sides required                                               NaN            0.99        86.41       85.56         99.01    205.55        71.79                    NaN       68.83      74                370.0                114.39                      767.52     881.91      True              0.0     606.69
+      previous: 95% floor both sides required                                               NaN            0.95        86.41       82.18         95.10    191.11        61.47                    NaN       66.63      40                200.0                 99.78                      572.01     671.78      True              0.0     612.41
+                 baseline     one side covers                                                               NaN        76.75       76.75        100.00    191.76        69.93                  11.27       61.01      94                470.0                122.01                      864.19     986.20       NaN              NaN     600.13
+                99% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.99        76.75       75.99         99.00    180.99        58.76                   8.47       54.21      75                375.0                103.22                      747.37     850.59      True              0.0     602.08
+                95% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.95        76.75       72.94         95.03    176.06        58.01                   7.52       55.14      41                205.0                 97.21                      559.52     656.73      True              0.0     603.30
+                90% floor     one side covers score saved per km lost (drive + U-turn + repeat)            0.90        76.75       69.11         90.03    163.75        49.81                   8.32       51.50      21                105.0                 82.89                      433.28     516.17      True              0.0     604.49
+90% floor (repeat-ranked)     one side covers                   repeated km removed per km lost            0.90        76.75       69.08         90.00    165.27        51.83                   7.32       53.19      41                205.0                 84.69                      534.41     619.10      True              0.0     630.39
+  [2026-12-14T17:13:13] full_paired: stage '3 exceptions table + maps' done in 6s 
+  [2026-12-14T17:13:13] full_paired: stage 'total' done in 3087s whole run
+done in 3087s -> D:\Routing_walltowall\outputs\full_paired

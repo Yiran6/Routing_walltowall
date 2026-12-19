@@ -1,0 +1,114 @@
+{
+  "STUDY_CORNERS_LATLON": [
+    [
+      47.541207,
+      -122.344042
+    ],
+    [
+      47.54546,
+      -122.297118
+    ],
+    [
+      47.522632,
+      -122.284814
+    ],
+    [
+      47.519037,
+      -122.342225
+    ]
+  ],
+  "SLIDE_AREA_KM2": 10.02,
+  "SLIDE_PERIMETER_KM": 13.05,
+  "CRS_M": "EPSG:32610",
+  "CRS_LL": "EPSG:4326",
+  "CONNECTOR_BUFFER_M": 1500,
+  "WIDE_BUFFER_M": 3000,
+  "DOWNLOAD_BUFFER_M": 3200,
+  "ELIGIBLE_HIGHWAY": [
+    "living_street",
+    "motorway",
+    "motorway_link",
+    "primary",
+    "primary_link",
+    "residential",
+    "road",
+    "secondary",
+    "secondary_link",
+    "tertiary",
+    "tertiary_link",
+    "trunk",
+    "trunk_link",
+    "unclassified"
+  ],
+  "REVIEW_HIGHWAY": [
+    "service"
+  ],
+  "RESTRICTED_ACCESS": [
+    "agricultural",
+    "customers",
+    "delivery",
+    "destination",
+    "emergency",
+    "forestry",
+    "military",
+    "no",
+    "permit",
+    "private"
+  ],
+  "EXCLUDED_STATUS_HIGHWAY": [
+    "abandoned",
+    "construction",
+    "disused",
+    "proposed",
+    "razed"
+  ],
+  "DEFAULT_SPEED_MPH": {
+    "motorway": 60,
+    "motorway_link": 35,
+    "trunk": 45,
+    "trunk_link": 30,
+    "primary": 30,
+    "primary_link": 25,
+    "secondary": 30,
+    "secondary_link": 25,
+    "tertiary": 25,
+    "tertiary_link": 25,
+    "unclassified": 25,
+    "residential": 20,
+    "living_street": 10,
+    "road": 20,
+    "service": 10
+  },
+  "URBAN_SPEED_FACTOR": 0.75,
+  "FREEWAY_SPEED_FACTOR": 0.9,
+  "FREEWAY_CLASSES": [
+    "motorway",
+    "trunk"
+  ],
+  "TURN_DELAY_S": {
+    "straight": 0.0,
+    "right": 5.0,
+    "left": 10.0,
+    "sharp_left": 15.0
+  },
+  "UTURN_ALLOWANCE_S": 300.0,
+  "UTURN_OK_HIGHWAY": [
+    "living_street",
+    "primary",
+    "residential",
+    "road",
+    "secondary",
+    "tertiary",
+    "unclassified"
+  ],
+  "REPEAT_SURCHARGE": 1.0,
+  "COVERAGE_FLOORS": [
+    0.99,
+    0.95
+  ],
+  "NEARBY_M": 150.0,
+  "GRID_CELL_M": 250.0,
+  "MIN_CELL_RETAIN": 0.5,
+  "MIN_CELL_KM": 0.3,
+  "TIME_LIMIT_S": 600
+}

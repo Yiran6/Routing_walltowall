@@ -1,0 +1,152 @@
+  [2026-12-14T12:22:58] full: run started (search limit 600s, omissions=True, resume=False)
+[1] network + audit
+  reachability: {'buffer_1500m': {'segments': 4261, 'required': 808, 'unreachable_required': 24, 'unreachable_km': 9.220000936966336, 'unreachable_ids': [24, 30, 506, 1117, 1136, 1197, 1346, 1890, 1896, 1897, 1898, 2242, 2469, 2470, 2492, 2785, 2786, 2802, 2806, 2929, 2931, 2936, 2937, 4216]}, 'buffer_3000m': {'segments': 8561, 'required': 808, 'unreachable_required': 0, 'unreachable_km': 0.0, 'unreachable_ids': []}, 'chosen_buffer_m': 3000}
+  [2026-12-14T12:23:35] full: stage '1 network build, reachability, audit' done in 37s 
+[2] baseline route (limit 600s, 808 required segments)
+  iter 1: covered 86.414 km, score 1090.5 min, est 927.2 min (1s)
+  iter 2: covered 86.414 km, score 1087.4 min, est 927.0 min (1s)
+  iter 5: covered 86.414 km, score 1087.2 min, est 929.7 min (3s)
+  iter 7: covered 86.414 km, score 1085.5 min, est 926.6 min (4s)
+  iter 8: covered 86.414 km, score 1085.0 min, est 925.5 min (5s)
+  iter 9: covered 86.414 km, score 1083.7 min, est 925.3 min (5s)
+  iter 17: covered 86.414 km, score 1077.5 min, est 921.4 min (10s)
+  iter 19: covered 86.414 km, score 1070.9 min, est 919.6 min (10s)
+  iter 20: covered 86.414 km, score 1064.6 min, est 916.3 min (11s)
+  iter 21: covered 86.414 km, score 1062.9 min, est 915.2 min (11s)
+  iter 23: covered 86.414 km, score 1058.6 min, est 910.9 min (12s)
+  iter 27: covered 86.414 km, score 1057.4 min, est 910.2 min (14s)
+  iter 30: covered 86.414 km, score 1057.1 min, est 910.1 min (16s)
+  iter 50: covered 86.414 km, score 1054.9 min, est 910.3 min (27s)
+  iter 51: covered 86.414 km, score 1054.1 min, est 909.3 min (27s)
+  iter 54: covered 86.414 km, score 1047.8 min, est 905.8 min (29s)
+  iter 62: covered 86.414 km, score 1047.2 min, est 904.6 min (33s)
+  iter 64: covered 86.414 km, score 1045.7 min, est 903.6 min (35s)
+  iter 69: covered 86.414 km, score 1044.4 min, est 902.5 min (38s)
+  iter 81: covered 86.414 km, score 1043.2 min, est 901.6 min (43s)
+  iter 82: covered 86.414 km, score 1042.6 min, est 901.2 min (43s)
+  iter 84: covered 86.414 km, score 1042.4 min, est 902.1 min (44s)
+  iter 115: covered 86.414 km, score 1042.3 min, est 902.1 min (60s)
+  iter 141: covered 86.414 km, score 1041.2 min, est 902.0 min (74s)
+  iter 155: covered 86.414 km, score 1039.9 min, est 901.4 min (81s)
+  iter 167: covered 86.414 km, score 1038.0 min, est 900.4 min (87s)
+  iter 178: covered 86.414 km, score 1036.7 min, est 899.6 min (91s)
+  iter 188: covered 86.414 km, score 1036.1 min, est 898.8 min (96s)
+  iter 293: covered 86.414 km, score 1035.9 min, est 898.8 min (152s)
+  iter 341: covered 86.414 km, score 1035.2 min, est 898.3 min (175s)
+  iter 640: covered 86.414 km, score 1035.2 min, est 899.2 min (337s)
+  iter 882: covered 86.414 km, score 1035.1 min, est 899.3 min (461s)
+  baseline: {'n_arcs': 1933, 'required_km': 86.41374012405367, 'covered_km': 86.41374012405367, 'coverage_pct': 100.0, 'n_required': 808, 'n_covered': 808, 'route_km': 221.21946914546643, 'repeated_km': 85.56200064036925, 'repeated_time_min': 135.87207808489478, 'outside_km': 80.51966188543565, 'outside_time_min': 120.64780313921382, 'uturns': 94, 'base_traversal_min': 375.110903240184, 'turn_delay_min': 54.166666666666664, 'uturn_allowance_min': 470.0, 'base_driving_time_min': 429.27756990685066, 'estimated_driving_time_min': 899.2775699068505, 'repeat_surcharge_min': 135.87207808489478, 'score_min': 1035.1496479917453}  legal=True
+  [2026-12-14T12:33:43] full: stage '2 baseline route + validation' done in 608s search limit 600s
+[2b] 1x repeat cost and open-route comparisons
+  [2026-12-14T12:43:47] full: stage '2b 1x repeat-cost run' done in 605s search limit 600s
+  [2026-12-14T12:48:52] full: stage '2c open-route run' done in 305s search limit 300s
+  [2026-12-14T12:53:57] full: stage '2d no-freeway scope run' done in 305s search limit 300s
+  1x run: {'run': 'optimized with 1x repeat cost', 'covered_km': 86.41374012405367, 'coverage_pct': 100.0, 'route_km': 222.1186517709129, 'repeated_km': 87.81712642670583, 'repeated_time_min': 137.12174090568047, 'uturns': 94, 'estimated_driving_time_min': 894.124186418109, 'score_2x_min': 1031.2459273237896, 'score_1x_min': 894.124186418109, 'runtime_s': 600.0128264427185}
+  no-freeway scope: req 64.45 km, est 803.4 min
+  open route: est 892.5 vs round trip 899.3
+[4] handoff
+  [2026-12-14T12:53:59] full: stage '4 driver handoff (GPX, maneuvers, maps)' done in 2s 
+[3/5] exceptions
+[5] omission scenarios
+  scenario 99% floor
+   omit (1999,) est -4.8 min, loss 4 m, gap 4 m -> cov 100.00% score 1031.3
+   omit (1547,) est -5.0 min, loss 6 m, gap 6 m -> cov 99.99% score 1026.3
+   omit (4138,) est -21.2 min, loss 36 m, gap 0 m -> cov 99.95% score 1016.1
+   omit (3575,) est -5.2 min, loss 9 m, gap 9 m -> cov 99.94% score 1010.9
+   omit (1079,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.92% score 1006.3
+   omit (7425,) est -5.0 min, loss 12 m, gap 12 m -> cov 99.91% score 1001.3
+   omit (5869,) est -3.2 min, loss 8 m, gap 0 m -> cov 99.90% score 999.4
+   omit (7420, 905) est -5.0 min, loss 13 m, gap 13 m -> cov 99.88% score 994.3
+   omit (5055,) est -11.4 min, loss 47 m, gap 7 m -> cov 99.83% score 982.9
+   omit (3585, 7632) est -5.3 min, loss 24 m, gap 24 m -> cov 99.80% score 980.5
+   omit (3436,) est -9.4 min, loss 44 m, gap 22 m -> cov 99.75% score 982.9
+   omit (1776,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.72% score 977.5
+   omit (2121,) est -5.1 min, loss 26 m, gap 26 m -> cov 99.69% score 972.4
+   omit (1063,) est -11.7 min, loss 59 m, gap 12 m -> cov 99.62% score 960.7
+   omit (1750,) est -5.3 min, loss 30 m, gap 8 m -> cov 99.59% score 952.1
+   omit (4898,) est -5.2 min, loss 33 m, gap 21 m -> cov 99.55% score 946.9
+   omit (6603,) est -5.5 min, loss 38 m, gap 38 m -> cov 99.51% score 941.5
+   omit (3607,) est -5.2 min, loss 39 m, gap 39 m -> cov 99.46% score 936.3
+   omit (1223,) est -5.4 min, loss 46 m, gap 46 m -> cov 99.41% score 930.8
+   omit (6787,) est -5.3 min, loss 45 m, gap 23 m -> cov 99.36% score 925.6
+   omit (869,) est -5.5 min, loss 49 m, gap 49 m -> cov 99.30% score 920.1
+   omit (908,) est -6.7 min, loss 62 m, gap 71 m -> cov 99.23% score 913.6
+   omit (1548,) est -5.6 min, loss 52 m, gap 52 m -> cov 99.17% score 908.1
+   omit (866,) est -5.3 min, loss 53 m, gap 53 m -> cov 99.11% score 902.8
+   omit (187,) est -5.6 min, loss 56 m, gap 54 m -> cov 99.04% score 897.2
+   omit (6808,) est -0.1 min, loss 8 m, gap 0 m -> cov 99.03% score 897.1
+   omit (6802,) est -0.1 min, loss 8 m, gap 0 m -> cov 99.02% score 896.9
+   omit (6797,) est -0.1 min, loss 7 m, gap 0 m -> cov 99.02% score 896.8
+   omit (6791,) est -0.1 min, loss 7 m, gap 0 m -> cov 99.01% score 896.7
+   -> {'scenario': '99% floor', 'coverage_floor': 0.99, 'required_km': 86.41374012405367, 'covered_km': 85.55543532180121, 'coverage_pct': 99.00674961988649, 'omitted_km': 0.8583048022524622, 'omitted_pct': 0.9932503801135081, 'route_km': 205.54613352442516, 'repeated_km': 71.79473566675118, 'outside_km': 68.83439517976143, 'uturns': 74, 'estimated_driving_time_min': 767.5215641524849, 'score_min': 881.9087483844552, 'time_saved_min': 131.75600575436567, 'time_saved_pct': 14.651316808448062, 'score_saved_min': 153.2408996072901, 'min_saved_per_km_omitted': 153.50724522173988, 'runtime_s': 606.6906976699829, 'floor_met': True, 'legality_errors': 0, 'greedy_s': 6.435089111328125}
+  [2026-12-14T13:04:08] full: stage '5 omission scenario 99% floor' done in 608s greedy 6s + rerun limit 600s
+  scenario 95% floor
+   omit (1999,) est -4.8 min, loss 4 m, gap 4 m -> cov 100.00% score 1031.3
+   omit (1547,) est -5.0 min, loss 6 m, gap 6 m -> cov 99.99% score 1026.3
+   omit (4138,) est -21.2 min, loss 36 m, gap 0 m -> cov 99.95% score 1016.1
+   omit (3575,) est -5.2 min, loss 9 m, gap 9 m -> cov 99.94% score 1010.9
+   omit (1079,) est -5.2 min, loss 11 m, gap 11 m -> cov 99.92% score 1006.3
+   omit (7425,) est -5.0 min, loss 12 m, gap 12 m -> cov 99.91% score 1001.3
+   omit (5869,) est -3.2 min, loss 8 m, gap 0 m -> cov 99.90% score 999.4
+   omit (7420, 905) est -5.0 min, loss 13 m, gap 13 m -> cov 99.88% score 994.3
+   omit (5055,) est -11.4 min, loss 47 m, gap 7 m -> cov 99.83% score 982.9
+   omit (3585, 7632) est -5.3 min, loss 24 m, gap 24 m -> cov 99.80% score 980.5
+   omit (3436,) est -9.4 min, loss 44 m, gap 22 m -> cov 99.75% score 982.9
+   omit (1776,) est -5.4 min, loss 26 m, gap 11 m -> cov 99.72% score 977.5
+   omit (2121,) est -5.1 min, loss 26 m, gap 26 m -> cov 99.69% score 972.4
+   omit (1063,) est -11.7 min, loss 59 m, gap 12 m -> cov 99.62% score 960.7
+   omit (1750,) est -5.3 min, loss 30 m, gap 8 m -> cov 99.59% score 952.1
+   omit (4898,) est -5.2 min, loss 33 m, gap 21 m -> cov 99.55% score 946.9
+   omit (6603,) est -5.5 min, loss 38 m, gap 38 m -> cov 99.51% score 941.5
+   omit (3607,) est -5.2 min, loss 39 m, gap 39 m -> cov 99.46% score 936.3
+   omit (1223,) est -5.4 min, loss 46 m, gap 46 m -> cov 99.41% score 930.8
+   omit (6787,) est -5.3 min, loss 45 m, gap 23 m -> cov 99.36% score 925.6
+   omit (869,) est -5.5 min, loss 49 m, gap 49 m -> cov 99.30% score 920.1
+   omit (908,) est -6.7 min, loss 62 m, gap 71 m -> cov 99.23% score 913.6
+   omit (1548,) est -5.6 min, loss 52 m, gap 52 m -> cov 99.17% score 908.1
+   omit (866,) est -5.3 min, loss 53 m, gap 53 m -> cov 99.11% score 902.8
+   omit (187,) est -5.6 min, loss 56 m, gap 54 m -> cov 99.04% score 897.2
+   omit (6805,) est -5.6 min, loss 58 m, gap 58 m -> cov 98.97% score 891.6
+   omit (1741,) est -5.5 min, loss 59 m, gap 59 m -> cov 98.90% score 886.1
+   omit (3330,) est -4.1 min, loss 45 m, gap 44 m -> cov 98.85% score 881.9
+   omit (6604,) est -5.4 min, loss 58 m, gap 29 m -> cov 98.79% score 876.6
+   omit (4203,) est -3.7 min, loss 41 m, gap 13 m -> cov 98.74% score 877.9
+   omit (1649,) est -5.8 min, loss 65 m, gap 44 m -> cov 98.66% score 872.0
+   omit (1819,) est -5.8 min, loss 67 m, gap 38 m -> cov 98.59% score 866.2
+   omit (7994,) est -5.4 min, loss 64 m, gap 64 m -> cov 98.51% score 860.8
+   omit (6208,) est -5.7 min, loss 70 m, gap 46 m -> cov 98.43% score 855.1
+   omit (8425, 3857) est -6.4 min, loss 81 m, gap 48 m -> cov 98.34% score 852.9
+   omit (8265, 1341) est -5.6 min, loss 73 m, gap 41 m -> cov 98.25% score 847.3
+   omit (1871,) est -5.8 min, loss 76 m, gap 50 m -> cov 98.16% score 841.4
+   omit (5053,) est -9.0 min, loss 118 m, gap 30 m -> cov 98.03% score 841.9
+   omit (3103,) est -8.7 min, loss 122 m, gap 16 m -> cov 97.89% score 833.3
+   omit (1740,) est -5.8 min, loss 82 m, gap 59 m -> cov 97.79% score 828.2
+   omit (642,) est -5.7 min, loss 85 m, gap 85 m -> cov 97.69% score 822.4
+   omit (7341,) est -5.5 min, loss 82 m, gap 42 m -> cov 97.60% score 816.9
+   omit (3758,) est -5.7 min, loss 88 m, gap 88 m -> cov 97.50% score 811.2
+   omit (7419, 8240, 192) est -5.6 min, loss 86 m, gap 76 m -> cov 97.40% score 805.6
+   omit (5541,) est -5.4 min, loss 87 m, gap 76 m -> cov 97.30% score 799.6
+   omit (3856,) est -5.6 min, loss 89 m, gap 44 m -> cov 97.20% score 794.0
+   omit (4140,) est -4.8 min, loss 76 m, gap 14 m -> cov 97.11% score 789.2
+   omit (5897,) est -5.6 min, loss 91 m, gap 89 m -> cov 97.00% score 783.6
+   omit (3580,) est -5.6 min, loss 96 m, gap 48 m -> cov 96.89% score 778.0
+   omit (702,) est -5.6 min, loss 96 m, gap 48 m -> cov 96.78% score 772.4
+   omit (551,) est -5.6 min, loss 97 m, gap 97 m -> cov 96.67% score 766.7
+   omit (930,) est -5.6 min, loss 98 m, gap 50 m -> cov 96.55% score 761.1
+   omit (2116,) est -5.7 min, loss 100 m, gap 60 m -> cov 96.44% score 755.4
+   omit (3613,) est -4.3 min, loss 77 m, gap 69 m -> cov 96.35% score 751.1
+   omit (3608,) est -6.0 min, loss 107 m, gap 107 m -> cov 96.22% score 743.9
+   omit (835,) est -5.8 min, loss 106 m, gap 82 m -> cov 96.10% score 738.1
+   omit (8314, 900) est -5.9 min, loss 108 m, gap 53 m -> cov 95.98% score 732.2
+   omit (1182,) est -5.7 min, loss 105 m, gap 77 m -> cov 95.85% score 726.6
+   omit (7456,) est -5.8 min, loss 115 m, gap 115 m -> cov 95.72% score 720.8
+   omit (3403,) est -4.7 min, loss 98 m, gap 67 m -> cov 95.61% score 714.8
+   omit (1127,) est -6.0 min, loss 124 m, gap 72 m -> cov 95.46% score 708.7
+   omit (7345, 276) est -5.8 min, loss 125 m, gap 125 m -> cov 95.32% score 702.9
+   omit (6212,) est -6.1 min, loss 130 m, gap 65 m -> cov 95.17% score 696.8
+   omit (2399, 3710) est -6.6 min, loss 143 m, gap 75 m -> cov 95.00% score 690.3
+   -> {'scenario': '95% floor', 'coverage_floor': 0.95, 'required_km': 86.41374012405367, 'covered_km': 82.17964384760799, 'coverage_pct': 95.1002048165404, 'omitted_km': 4.234096276445683, 'omitted_pct': 4.899795183459607, 'route_km': 191.1065906703802, 'repeated_km': 61.472365082762444, 'outside_km': 66.62744458433176, 'uturns': 40, 'estimated_driving_time_min': 572.006741030071, 'score_min': 671.7818816204007, 'time_saved_min': 327.27082887677955, 'time_saved_pct': 36.39263780488588, 'score_saved_min': 363.3677663713446, 'min_saved_per_km_omitted': 77.29413964849836, 'runtime_s': 612.414124250412, 'floor_met': True, 'legality_errors': 0, 'greedy_s': 12.19515347480774}
+  [2026-12-14T13:14:21] full: stage '5 omission scenario 95% floor' done in 614s greedy 12s + rerun limit 600s
+  [2026-12-14T13:14:24] full: stage '3 exceptions table + maps' done in 3s 
+  [2026-12-14T13:14:24] full: stage 'total' done in 3086s whole run
+done in 3086s -> D:\Routing_walltowall\outputs\full

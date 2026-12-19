@@ -1,0 +1,20 @@
+{
+  "legality_errors": [],
+  "matches_solver_metrics": {
+    "route_km": "True",
+    "repeated_km": "True",
+    "repeat_surcharge": "True",
+    "covered_km": true,
+    "uturns": true,
+    "gpx_vs_utm_route_km_rel_diff": 0.0003687673074589747
+  },
+  "independent": {
+    "route_km_from_arcs": 45.12917097236512,
+    "repeated_km_from_arcs": 15.21285471882474,
+    "repeat_surcharge_min_from_arcs": 23.114067979000037,
+    "outside_km_from_arcs": 25.246003110872792,
+    "covered_km_from_arcs": 13.826196432438993,
+    "route_km_from_gpx_geodesic": 45.14581313523237,
+    "uturns_from_maneuvers": 20
+  }
+}

@@ -1,0 +1,42 @@
+[2026-12-14T12:12:38] pilot: run started (search limit 120s, omissions=True, resume=False)
+[2026-12-14T12:12:45] pilot: stage '1 network build, reachability, audit' done in 7s 
+[2026-12-14T12:14:47] pilot: stage '2 baseline route + validation' done in 121s search limit 120s
+[2026-12-14T12:16:47] pilot: stage '2b 1x repeat-cost run' done in 121s search limit 120s
+[2026-12-14T12:17:48] pilot: stage '2c open-route run' done in 61s search limit 60s
+[2026-12-14T12:18:48] pilot: stage '2d no-freeway scope run' done in 60s search limit 60s
+[2026-12-14T12:18:50] pilot: stage '4 driver handoff (GPX, maneuvers, maps)' done in 1s 
+[2026-12-14T12:20:51] pilot: stage '5 omission scenario 99% floor' done in 121s greedy 0s + rerun limit 120s
+[2026-12-14T12:22:53] pilot: stage '5 omission scenario 95% floor' done in 121s greedy 1s + rerun limit 120s
+[2026-12-14T12:22:55] pilot: stage '3 exceptions table + maps' done in 3s 
+[2026-12-14T12:22:55] pilot: stage 'total' done in 617s whole run
+[2026-12-14T12:22:58] full: run started (search limit 600s, omissions=True, resume=False)
+[2026-12-14T12:23:35] full: stage '1 network build, reachability, audit' done in 37s 
+[2026-12-14T12:33:43] full: stage '2 baseline route + validation' done in 608s search limit 600s
+[2026-12-14T12:43:47] full: stage '2b 1x repeat-cost run' done in 605s search limit 600s
+[2026-12-14T12:48:52] full: stage '2c open-route run' done in 305s search limit 300s
+[2026-12-14T12:53:57] full: stage '2d no-freeway scope run' done in 305s search limit 300s
+[2026-12-14T12:53:59] full: stage '4 driver handoff (GPX, maneuvers, maps)' done in 2s 
+[2026-12-14T13:04:08] full: stage '5 omission scenario 99% floor' done in 608s greedy 6s + rerun limit 600s
+[2026-12-14T13:14:21] full: stage '5 omission scenario 95% floor' done in 614s greedy 12s + rerun limit 600s
+[2026-12-14T13:14:24] full: stage '3 exceptions table + maps' done in 3s 
+[2026-12-14T13:14:24] full: stage 'total' done in 3086s whole run
+[2026-12-14T16:11:24] pilot_paired: run started (search limit 120s, omissions=True, resume=False, divided roads paired=True)
+[2026-12-14T16:11:31] pilot_paired: stage '1 network build, reachability, audit' done in 7s 
+[2026-12-14T16:13:32] pilot_paired: stage '2 baseline route + validation' done in 121s search limit 120s
+[2026-12-14T16:13:33] pilot_paired: stage '4 driver handoff (GPX, maneuvers, maps)' done in 1s 
+[2026-12-14T16:15:34] pilot_paired: stage '5 omission scenario 99% floor' done in 121s greedy 0s + rerun limit 120s
+[2026-12-14T16:17:36] pilot_paired: stage '5 omission scenario 95% floor' done in 121s greedy 0s + rerun limit 120s
+[2026-12-14T16:19:37] pilot_paired: stage '5 omission scenario 90% floor' done in 121s greedy 0s + rerun limit 120s
+[2026-12-14T16:21:38] pilot_paired: stage '5 omission scenario 90% floor (repeat-ranked)' done in 121s greedy 0s + rerun limit 120s
+[2026-12-14T16:21:43] pilot_paired: stage '3 exceptions table + maps' done in 5s 
+[2026-12-14T16:21:43] pilot_paired: stage 'total' done in 619s whole run
+[2026-12-14T16:21:46] full_paired: run started (search limit 600s, omissions=True, resume=False, divided roads paired=True)
+[2026-12-14T16:22:15] full_paired: stage '1 network build, reachability, audit' done in 29s 
+[2026-12-14T16:32:18] full_paired: stage '2 baseline route + validation' done in 603s search limit 600s
+[2026-12-14T16:32:20] full_paired: stage '4 driver handoff (GPX, maneuvers, maps)' done in 2s 
+[2026-12-14T16:42:24] full_paired: stage '5 omission scenario 99% floor' done in 604s greedy 2s + rerun limit 600s
+[2026-12-14T16:52:29] full_paired: stage '5 omission scenario 95% floor' done in 604s greedy 3s + rerun limit 600s
+[2026-12-14T17:02:35] full_paired: stage '5 omission scenario 90% floor' done in 606s greedy 4s + rerun limit 600s
+[2026-12-14T17:13:07] full_paired: stage '5 omission scenario 90% floor (repeat-ranked)' done in 632s greedy 30s + rerun limit 600s
+[2026-12-14T17:13:13] full_paired: stage '3 exceptions table + maps' done in 6s 
+[2026-12-14T17:13:13] full_paired: stage 'total' done in 3087s whole run

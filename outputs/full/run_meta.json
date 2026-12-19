@@ -1,0 +1,41 @@
+{
+  "run_at": "2026-12-14T13:14:24",
+  "area": "full",
+  "osm_extract": {
+    "downloaded": "2026-12-11",
+    "osm_base_timestamp": "2026-12-12T00:38:47Z",
+    "bbox_s_w_n_e": [
+      47.49024527949829,
+      -122.38652293748278,
+      47.57423347762857,
+      -122.24233526478903
+    ],
+    "buffer_m": 3200,
+    "roads_file": "osm_roads_20261211.json",
+    "water_file": "osm_water_20261211.json",
+    "n_elements_roads": 177548,
+    "n_elements_water": 45
+  },
+  "seattle_streets": {
+    "downloaded": "2026-12-11",
+    "file": "seattle_streets_20261211.geojson",
+    "n_features": 1204,
+    "source": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Streets_1/FeatureServer/0/query"
+  },
+  "network": {
+    "connector_buffer_m": 3000,
+    "include_review": false,
+    "n_segments": 8561,
+    "n_required": 808,
+    "n_arcs": 15034,
+    "n_states": 15051,
+    "n_restrictions": 584,
+    "n_restrictions_applied": 376,
+    "n_blocking_barriers_on_network": 21,
+    "barrier_source": "barrier_nodes.json"
+  },
+  "time_limit_s": 600.0,
+  "total_runtime_s": 3086.3486897945404,
+  "python": "3.12.3",
+  "staging": "8th Ave S & S Cloverdale St, South Park (OSM node 53184641) - provisional"
+}

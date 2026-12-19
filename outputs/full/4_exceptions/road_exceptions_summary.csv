@@ -1,0 +1,6 @@
+scenario,category,n,km
+95% floor,deliberate scenario omission,62,4.234096276445676
+99% floor,deliberate scenario omission,29,0.8583048022524534
+all,scope or access exclusion,1287,104.61689163346216
+all,unresolved map or search gap,3,0.24728805143801486
+baseline,costly covered road,40,7.78927857629517
